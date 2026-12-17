@@ -55,12 +55,28 @@ jobs:
             adb shell cmd locale set-app-locales com.chisefrk.musikita --locales id-ID || true
             adb shell settings put system system_locales id-ID || true
             adb shell cmd locale get-app-locales com.chisefrk.musikita || true
+            adb shell cmd uimode night yes || true
+            adb shell input keyevent 3
+            sleep 3
+            adb shell input swipe 540 1800 540 700 300
+            sleep 3
+            adb exec-out screencap -p > shots/00-app-drawer.png || true
+            adb shell input keyevent 3
             adb shell monkey -p com.chisefrk.musikita -c android.intent.category.LAUNCHER 1
             sleep 25
             adb exec-out screencap -p > shots/01-onboarding.png
             adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml shots/01-ui.xml || true
             python3 scripts/gate_tap_through.py || true
             adb exec-out screencap -p > shots/09-after-tap-through.png
+            adb shell am force-stop com.chisefrk.musikita
+            sleep 2
+            adb shell monkey -p com.chisefrk.musikita -c android.intent.category.LAUNCHER 1
+            sleep 15
+            adb exec-out screencap -p > shots/14-restart-home.png || true
+            adb shell input swipe 540 0 540 1200 300
+            sleep 2
+            adb exec-out screencap -p > shots/15-notification-shade.png || true
+            adb shell input keyevent 4
             adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml shots/09-ui.xml || true
             adb logcat -d -t 400 > shots/logcat-tail.txt || true
             adb shell dumpsys activity activities | grep -A2 -i musikita | head -20 || true
