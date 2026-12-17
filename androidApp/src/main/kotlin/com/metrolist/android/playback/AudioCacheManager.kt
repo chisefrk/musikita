@@ -6,6 +6,7 @@
 package com.metrolist.android.playback
 
 import android.annotation.SuppressLint
+import android.content.ContentUris
 import android.content.ContentValues
 import android.content.Context
 import android.database.sqlite.SQLiteFullException
@@ -610,8 +611,130 @@ class AudioCacheManager(
         }
     }
 
+    // Moves audio and artist photos published under the pre-rebrand shared folders
+    // into the Musikita folders, updating stored paths so entries survive the rename.
+    private suspend fun migrateLegacyBrandDirectories() {
+        try {
+            storageLock.all {
+                moveLegacyDirectoryFiles(
+                    legacySharedDirectory(KIND_DOWNLOAD),
+                    sharedMediaDirectory(KIND_DOWNLOAD),
+                    KIND_DOWNLOAD,
+                )
+                moveLegacyDirectoryFiles(
+                    legacySharedDirectory(KIND_CACHE),
+                    sharedMediaDirectory(KIND_CACHE),
+                    KIND_CACHE,
+                )
+                retargetLegacyMediaStorePaths()
+            }
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (error: Exception) {
+            Timber.tag(TAG).w(error, "Failed to migrate legacy shared directories")
+        }
+    }
+
+    @Suppress("DEPRECATION")
+    private fun legacySharedDirectory(kind: String): File {
+        if (kind == KIND_DOWNLOAD) {
+            return File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC), LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR)
+        }
+        val base = context.externalMediaDirs.firstOrNull { it != null } ?: context.getExternalFilesDir(Environment.DIRECTORY_MUSIC)
+        return File(base ?: internalDirectory(kind), LEGACY_SHARED_CACHE_RELATIVE_DIR)
+    }
+
+    private suspend fun moveLegacyDirectoryFiles(
+        legacyDir: File,
+        targetDir: File,
+        kind: String,
+    ) {
+        if (!legacyDir.isDirectory || legacyDir == targetDir) return
+        targetDir.mkdirs()
+        val entriesByPath = database.dao().cachedAudioByLastAccessed(kind).associateBy { it.filePath }
+        legacyDir.listFiles()?.forEach { file ->
+            if (!file.isFile) return@forEach
+            val target = File(targetDir, file.name)
+            if (target.exists()) return@forEach
+            val moved = file.renameTo(target) || runCatching {
+                file.copyTo(target, overwrite = false)
+                file.delete()
+            }.getOrDefault(false)
+            if (!moved) return@forEach
+            entriesByPath[file.absolutePath]?.let { entry ->
+                database.dao().upsert(entry.copy(filePath = target.absolutePath))
+            }
+        }
+        if (legacyDir.listFiles().isNullOrEmpty()) {
+            legacyDir.delete()
+            legacyDir.parentFile?.takeIf { it.listFiles().isNullOrEmpty() }?.delete()
+        }
+    }
+
+    private fun retargetLegacyMediaStorePaths() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
+            @Suppress("DEPRECATION")
+            val legacyPictures = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES), "Metrolist")
+            if (legacyPictures.isDirectory) {
+                @Suppress("DEPRECATION")
+                val targetPictures = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES), "Musikita")
+                targetPictures.mkdirs()
+                legacyPictures.listFiles()?.forEach { file ->
+                    if (!file.isFile) return@forEach
+                    val target = File(targetPictures, file.name)
+                    if (!target.exists() && (file.renameTo(target) || runCatching { file.copyTo(target); file.delete() }.getOrDefault(false))) {
+                        MediaScannerConnection.scanFile(context, arrayOf(target.absolutePath), null, null)
+                    }
+                }
+                if (legacyPictures.listFiles().isNullOrEmpty()) legacyPictures.delete()
+            }
+            return
+        }
+        retargetMediaStoreRelativePath(
+            MediaStore.Audio.Media.EXTERNAL_CONTENT_URI,
+            "${Environment.DIRECTORY_MUSIC}/$LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR",
+            "${Environment.DIRECTORY_MUSIC}/$SHARED_DOWNLOAD_RELATIVE_DIR",
+        )
+        retargetMediaStoreRelativePath(
+            MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
+            "${Environment.DIRECTORY_PICTURES}/Metrolist",
+            "${Environment.DIRECTORY_PICTURES}/Musikita",
+        )
+    }
+
+    private fun retargetMediaStoreRelativePath(
+        collection: Uri,
+        legacyRelativePath: String,
+        targetRelativePath: String,
+    ) {
+        val resolver = context.contentResolver
+        val ids =
+            runCatching {
+                resolver.query(
+                    collection,
+                    arrayOf(MediaStore.MediaColumns._ID),
+                    "${MediaStore.MediaColumns.RELATIVE_PATH} IN (?, ?)",
+                    arrayOf(legacyRelativePath, "$legacyRelativePath/"),
+                    null,
+                )?.use { cursor ->
+                    buildList { while (cursor.moveToNext()) add(cursor.getLong(0)) }
+                }.orEmpty()
+            }.getOrDefault(emptyList())
+        ids.forEach { id ->
+            runCatching {
+                resolver.update(
+                    ContentUris.withAppendedId(collection, id),
+                    ContentValues().apply { put(MediaStore.MediaColumns.RELATIVE_PATH, targetRelativePath) },
+                    null,
+                    null,
+                )
+            }
+        }
+    }
+
     suspend fun reconcileStorage() =
         withContext(Dispatchers.IO) {
+            migrateLegacyBrandDirectories()
             val legacyImportFailure =
                 try {
                     importLegacyDownloads()
@@ -1567,7 +1690,7 @@ class AudioCacheManager(
             return File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC), SHARED_DOWNLOAD_RELATIVE_DIR)
         }
         val base = context.externalMediaDirs.firstOrNull { it != null } ?: context.getExternalFilesDir(Environment.DIRECTORY_MUSIC)
-        return File(base ?: internalDirectory(kind), "Metrolist/Cache")
+        return File(base ?: internalDirectory(kind), SHARED_CACHE_RELATIVE_DIR)
     }
 
     private fun audioLocation(kind: String): String =
@@ -1858,7 +1981,10 @@ class AudioCacheManager(
                 }
             }.getOrDefault(uriString)
 
-        private const val SHARED_DOWNLOAD_RELATIVE_DIR = "Metrolist/Downloads"
+        private const val SHARED_DOWNLOAD_RELATIVE_DIR = "Musikita/Downloads"
+        private const val SHARED_CACHE_RELATIVE_DIR = "Musikita/Cache"
+        private const val LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR = "Metrolist/Downloads"
+        private const val LEGACY_SHARED_CACHE_RELATIVE_DIR = "Metrolist/Cache"
         private const val DOWNLOAD_BUFFER_BYTES = 64 * 1024
         private const val MIN_RANGE_CHUNK_BYTES = 1024 * 1024L
         private const val PARALLEL_RANGE_DOWNLOADS = 4
