@@ -1,0 +1,14 @@
+# Install-over proof v5 -> v7
+install v5 attempt 1: rc=0 Performing Streamed Install / Success
+install previous build: True
+v5 onboarding completed: False
+version after v5 install: 5.0.0
+PASS data recorded on v5: False
+install v7 attempt 1: rc=0 Performing Streamed Install / Success
+install-over v7: True
+version after install-over: 7.0.0
+PASS version is 7.0.0: True
+PASS onboarding not repeated: False
+PASS home reached after upgrade: False
+PASS switch choice retained: False (v5=None, v7=None)
+FAIL icon picker not reached
