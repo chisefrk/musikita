@@ -27,7 +27,7 @@ SETTINGS = ["settings", "pengaturan"]
 APPEARANCE = ["appearance", "tampilan", "theme", "tema"]
 LIBRARY = ["koleksi", "library"]
 SEARCH = ["cari", "search"]
-ABOUT = ["tentang", "about"]
+ABOUT = ["tentang noctone", "about noctone"]
 APP_ICON = ["ikon aplikasi", "app icon"]
 
 
