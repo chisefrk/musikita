@@ -218,7 +218,7 @@ private fun OnboardingPageLayout(
                                     modifier =
                                         Modifier
                                             .size(42.dp)
-                                            .noctoneClay(RoundedCornerShape(14.dp), NoctoneClayVariant.INDIGO, elevation = 6.dp),
+                                            .noctoneClay(RoundedCornerShape(14.dp), NoctoneClayVariant.MIDNIGHT, elevation = 6.dp),
                                     contentAlignment = Alignment.Center,
                                 ) {
                                     welcomeContent(Modifier.size(26.dp))
@@ -231,8 +231,8 @@ private fun OnboardingPageLayout(
                                     )
                                     Text(
                                         stringResource(Res.string.onboarding_tagline),
-                                        style = MaterialTheme.typography.bodyMedium,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        style = MaterialTheme.typography.bodyMedium.copy(letterSpacing = 2.sp),
+                                        color = MaterialTheme.colorScheme.tertiary,
                                     )
                                 }
                                 Spacer(Modifier.weight(1f))

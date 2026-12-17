@@ -23,7 +23,6 @@ import androidx.compose.ui.graphics.Outline
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathFillType
-import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.unit.Dp
@@ -40,25 +39,26 @@ import androidx.compose.ui.unit.dp
  * edge, over a 145 degree body gradient with a soft drop shadow.
  */
 object NoctoneClay {
-    // Night palette: indigo and plum carry the surfaces, lime is the accent only.
-    val Midnight = Color(0xFF0B0A23)
-    val Indigo = Color(0xFF23205E)
-    val Violet = Color(0xFF6D5DF6)
-    val Moonmist = Color(0xFFC7C2FF)
+    // Night palette: deep navy carries the surfaces, lime is the signature accent only.
+    val Midnight = Color(0xFF0B1026)
+    val Moonlight = Color(0xFFA8D8FF)
+    val MintHush = Color(0xFFB8F1D4)
+    val LavenderDusk = Color(0xFFCDB4F0)
+    val Starlight = Color(0xFFFFF3D6)
 
     val Accent = Color(0xFFC6F542)
     val LimeLight = Color(0xFFDFF57A)
     val LimeDark = Color(0xFFA8E63A)
     val OnLime = Color(0xFF22300A)
 
-    val ClayTop = Color(0xFF332C6E)
-    val ClayMid = Color(0xFF282257)
-    val ClayBottom = Color(0xFF1F1A45)
-    val SoftTop = Color(0xFF3B3478)
-    val SoftMid = Color(0xFF2E2862)
-    val SoftBottom = Color(0xFF241E4F)
-    val InsetTop = Color(0xFF17133A)
-    val InsetBottom = Color(0xFF120E30)
+    val ClayTop = Color(0xFF1E2A52)
+    val ClayMid = Color(0xFF182242)
+    val ClayBottom = Color(0xFF121A38)
+    val SoftTop = Color(0xFF26335E)
+    val SoftMid = Color(0xFF1D2850)
+    val SoftBottom = Color(0xFF16203F)
+    val InsetTop = Color(0xFF0E1531)
+    val InsetBottom = Color(0xFF0A0F28)
 
     val CardRadius = 24.dp
     val LargeRadius = 28.dp
@@ -84,10 +84,10 @@ private fun clayPaint(
     dark: Boolean,
 ): ClayPaint =
     when (variant) {
-        NoctoneClayVariant.INDIGO -> {
+        NoctoneClayVariant.MIDNIGHT -> {
             ClayPaint(
-                body = listOf(Color(0xFF37317A), NoctoneClay.Indigo, Color(0xFF17133A)),
-                highlight = NoctoneClay.Moonmist.copy(alpha = 0.35f),
+                body = listOf(Color(0xFF1B2650), NoctoneClay.Midnight, Color(0xFF070B1C)),
+                highlight = NoctoneClay.Moonlight.copy(alpha = 0.28f),
                 innerShadow = Color.Black.copy(alpha = 0.55f),
                 dropShadow = Color.Black.copy(alpha = 0.5f),
             )
@@ -106,13 +106,13 @@ private fun clayPaint(
             if (dark) {
                 ClayPaint(
                     body = listOf(NoctoneClay.InsetTop, NoctoneClay.InsetBottom),
-                    highlight = NoctoneClay.Moonmist.copy(alpha = 0.12f),
+                    highlight = NoctoneClay.Moonlight.copy(alpha = 0.12f),
                     innerShadow = Color.Black.copy(alpha = 0.65f),
                     dropShadow = Color.Black.copy(alpha = 0.3f),
                 )
             } else {
                 ClayPaint(
-                    body = listOf(Color(0xFFE6E6DA), Color(0xFFDEDECF)),
+                    body = listOf(Color(0xFFE3EAF8), Color(0xFFD8E2F4)),
                     highlight = Color.White.copy(alpha = 0.7f),
                     innerShadow = Color.Black.copy(alpha = 0.14f),
                     dropShadow = Color.Black.copy(alpha = 0.12f),
@@ -124,13 +124,13 @@ private fun clayPaint(
             if (dark) {
                 ClayPaint(
                     body = listOf(NoctoneClay.SoftTop, NoctoneClay.SoftMid, NoctoneClay.SoftBottom),
-                    highlight = NoctoneClay.Moonmist.copy(alpha = 0.18f),
+                    highlight = NoctoneClay.Moonlight.copy(alpha = 0.18f),
                     innerShadow = Color.Black.copy(alpha = 0.5f),
                     dropShadow = Color.Black.copy(alpha = 0.42f),
                 )
             } else {
                 ClayPaint(
-                    body = listOf(Color(0xFFF7F7F0), Color(0xFFEDEDE2), Color(0xFFE2E2D6)),
+                    body = listOf(Color(0xFFFBFCFF), Color(0xFFF0F4FF), Color(0xFFE3EBFB)),
                     highlight = Color.White.copy(alpha = 0.8f),
                     innerShadow = Color.Black.copy(alpha = 0.14f),
                     dropShadow = Color.Black.copy(alpha = 0.14f),
@@ -142,13 +142,13 @@ private fun clayPaint(
             if (dark) {
                 ClayPaint(
                     body = listOf(NoctoneClay.ClayTop, NoctoneClay.ClayMid, NoctoneClay.ClayBottom),
-                    highlight = NoctoneClay.Moonmist.copy(alpha = 0.22f),
+                    highlight = NoctoneClay.Moonlight.copy(alpha = 0.22f),
                     innerShadow = Color.Black.copy(alpha = 0.55f),
                     dropShadow = Color.Black.copy(alpha = 0.5f),
                 )
             } else {
                 ClayPaint(
-                    body = listOf(Color.White, Color(0xFFF2F2EA), Color(0xFFE4E4DA)),
+                    body = listOf(Color.White, Color(0xFFF4F7FF), Color(0xFFE6EDFA)),
                     highlight = Color.White.copy(alpha = 0.9f),
                     innerShadow = Color.Black.copy(alpha = 0.16f),
                     dropShadow = Color.Black.copy(alpha = 0.16f),
@@ -305,31 +305,31 @@ fun ColorScheme.noctoneClay(dark: Boolean): ColorScheme =
         copy(
             primary = NoctoneClay.Accent,
             onPrimary = NoctoneClay.OnLime,
-            primaryContainer = NoctoneClay.Indigo,
-            onPrimaryContainer = NoctoneClay.Moonmist,
+            primaryContainer = Color(0xFF1B2650),
+            onPrimaryContainer = NoctoneClay.Starlight,
             inversePrimary = Color(0xFF4A7A12),
-            secondary = NoctoneClay.Violet,
-            onSecondary = Color.White,
-            secondaryContainer = Color(0xFF2E2A6B),
-            onSecondaryContainer = Color(0xFFE3E0FF),
-            tertiary = NoctoneClay.Moonmist,
-            onTertiary = Color(0xFF23205E),
-            tertiaryContainer = Color(0xFF3A3478),
-            onTertiaryContainer = Color(0xFFF0EEFF),
+            secondary = NoctoneClay.Moonlight,
+            onSecondary = Color(0xFF0B1026),
+            secondaryContainer = Color(0xFF1E2A52),
+            onSecondaryContainer = NoctoneClay.Moonlight,
+            tertiary = NoctoneClay.LavenderDusk,
+            onTertiary = Color(0xFF241640),
+            tertiaryContainer = Color(0xFF2A2350),
+            onTertiaryContainer = Color(0xFFF1E9FF),
             background = NoctoneClay.Midnight,
-            onBackground = Color(0xFFF2F0FF),
-            surface = Color(0xFF17133A),
-            onSurface = Color(0xFFF2F0FF),
+            onBackground = NoctoneClay.Starlight,
+            surface = Color(0xFF101736),
+            onSurface = NoctoneClay.Starlight,
             surfaceVariant = NoctoneClay.ClayMid,
-            onSurfaceVariant = Color(0xFFCFC9F5),
-            surfaceTint = NoctoneClay.Violet,
-            inverseSurface = Color(0xFFF2F0FF),
-            inverseOnSurface = Color(0xFF17133A),
-            outline = Color(0xFF5A5490),
-            outlineVariant = Color(0xFF332E66),
+            onSurfaceVariant = Color(0xFFC9C4E8),
+            surfaceTint = NoctoneClay.Moonlight,
+            inverseSurface = NoctoneClay.Starlight,
+            inverseOnSurface = Color(0xFF101736),
+            outline = Color(0xFF4A5588),
+            outlineVariant = Color(0xFF26305A),
             surfaceBright = NoctoneClay.SoftTop,
-            surfaceDim = Color(0xFF0D0B2A),
-            surfaceContainerLowest = Color(0xFF08071D),
+            surfaceDim = Color(0xFF0A0F28),
+            surfaceContainerLowest = Color(0xFF060A1E),
             surfaceContainerLow = NoctoneClay.ClayBottom,
             surfaceContainer = NoctoneClay.ClayMid,
             surfaceContainerHigh = NoctoneClay.SoftTop,
@@ -337,44 +337,45 @@ fun ColorScheme.noctoneClay(dark: Boolean): ColorScheme =
         )
     } else {
         copy(
-            primary = Color(0xFF4B3FD1),
+            primary = Color(0xFF2F5AA8),
             onPrimary = Color.White,
-            primaryContainer = Color(0xFFE3E0FF),
-            onPrimaryContainer = NoctoneClay.Indigo,
-            inversePrimary = NoctoneClay.Moonmist,
-            secondary = Color(0xFF5C8A1E),
+            primaryContainer = Color(0xFFDCEBFF),
+            onPrimaryContainer = Color(0xFF0B1026),
+            inversePrimary = NoctoneClay.Moonlight,
+            secondary = Color(0xFF1F7A4D),
             onSecondary = Color.White,
-            secondaryContainer = Color(0xFFEFF7D2),
-            onSecondaryContainer = NoctoneClay.OnLime,
-            tertiary = Color(0xFF6D5DF6),
+            secondaryContainer = NoctoneClay.MintHush,
+            onSecondaryContainer = Color(0xFF0B2A1A),
+            tertiary = Color(0xFF6A4FB0),
             onTertiary = Color.White,
-            tertiaryContainer = Color(0xFFE9E6FF),
-            onTertiaryContainer = NoctoneClay.Indigo,
-            background = Color(0xFFF5F3FF),
-            onBackground = Color(0xFF17133A),
-            surface = Color(0xFFFBFAFF),
-            onSurface = Color(0xFF17133A),
-            surfaceVariant = Color(0xFFE7E3FF),
-            onSurfaceVariant = Color(0xFF45406E),
-            surfaceTint = NoctoneClay.Violet,
-            inverseSurface = Color(0xFF17133A),
-            inverseOnSurface = Color(0xFFF2F0FF),
-            outline = Color(0xFF8B86B8),
-            outlineVariant = Color(0xFFD9D5F5),
+            tertiaryContainer = Color(0xFFF0E7FF),
+            onTertiaryContainer = Color(0xFF241640),
+            background = Color(0xFFF4F7FF),
+            onBackground = Color(0xFF0B1026),
+            surface = Color(0xFFFBFCFF),
+            onSurface = Color(0xFF0B1026),
+            surfaceVariant = Color(0xFFE3EAF8),
+            onSurfaceVariant = Color(0xFF3D4A6E),
+            surfaceTint = NoctoneClay.Moonlight,
+            inverseSurface = Color(0xFF0B1026),
+            inverseOnSurface = NoctoneClay.Starlight,
+            outline = Color(0xFF7E8DB8),
+            outlineVariant = Color(0xFFD3DDF2),
             surfaceBright = Color.White,
-            surfaceDim = Color(0xFFE7E3FF),
+            surfaceDim = Color(0xFFE3EAF8),
             surfaceContainerLowest = Color.White,
-            surfaceContainerLow = Color(0xFFF3F1FF),
-            surfaceContainer = Color(0xFFECE9FF),
-            surfaceContainerHigh = Color(0xFFE3E0FF),
-            surfaceContainerHighest = Color(0xFFD9D5FF),
+            surfaceContainerLow = Color(0xFFF0F4FF),
+            surfaceContainer = Color(0xFFE9EFFF),
+            surfaceContainerHigh = Color(0xFFDFE9FF),
+            surfaceContainerHighest = Color(0xFFD3E0FA),
         )
     }
 
 /**
- * The Noctone mark: a lime crescent cradling a lime dot, with a short
- * sound wave running through the hollow. Drawn on a 108-unit grid so the
- * launcher icon and in-app tiles share one geometry.
+ * The Noctone mark, flat: a Starlight crescent beside three equalizer
+ * bars in Moonlight and Mint Hush, with the lime dot above the tallest
+ * bar. Drawn on a 108-unit grid so the launcher icon and in-app tiles
+ * share one geometry.
  */
 @Composable
 fun NoctoneMark(modifier: Modifier = Modifier) {
@@ -384,23 +385,26 @@ fun NoctoneMark(modifier: Modifier = Modifier) {
         val crescent =
             Path().apply {
                 fillType = PathFillType.EvenOdd
-                addOval(Rect(u(20f), u(28f), u(72f), u(80f)))
-                addOval(Rect(u(36f), u(20f), u(84f), u(68f)))
+                addOval(Rect(u(14f), u(32f), u(62f), u(80f)))
+                addOval(Rect(u(29f), u(28f), u(69f), u(68f)))
             }
-        drawPath(crescent, color = NoctoneClay.Accent)
-        drawCircle(color = NoctoneClay.Accent, radius = u(5f), center = Offset(u(76f), u(70f)))
-        val wave =
-            Path().apply {
-                moveTo(u(50f), u(62f))
-                cubicTo(u(56f), u(52f), u(60f), u(52f), u(64f), u(62f))
-                cubicTo(u(68f), u(72f), u(72f), u(72f), u(76f), u(62f))
-                cubicTo(u(79f), u(55f), u(82f), u(55f), u(85f), u(60f))
-            }
-        drawPath(
-            wave,
-            color = NoctoneClay.Moonmist,
-            style = Stroke(width = u(3.5f), cap = StrokeCap.Round),
-        )
+        drawPath(crescent, color = NoctoneClay.Starlight)
+        fun bar(
+            centerX: Float,
+            top: Float,
+            color: Color,
+        ) {
+            drawRoundRect(
+                color = color,
+                topLeft = Offset(u(centerX - 3.75f), u(top)),
+                size = Size(u(7.5f), u(76f - top)),
+                cornerRadius = CornerRadius(u(3.75f), u(3.75f)),
+            )
+        }
+        bar(58f, 52f, NoctoneClay.Moonlight)
+        bar(69f, 42f, NoctoneClay.MintHush)
+        bar(80f, 48f, NoctoneClay.Moonlight)
+        drawCircle(color = NoctoneClay.Accent, radius = u(4.5f), center = Offset(u(69f), u(32f)))
     }
 }
 

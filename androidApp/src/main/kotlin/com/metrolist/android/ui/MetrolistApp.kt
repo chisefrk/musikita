@@ -2236,7 +2236,7 @@ private fun NoctoneWordmark(showWarning: Boolean) {
             modifier =
                 Modifier
                     .size(32.dp)
-                    .noctoneClay(RoundedCornerShape(11.dp), NoctoneClayVariant.INDIGO, elevation = 5.dp),
+                    .noctoneClay(RoundedCornerShape(11.dp), NoctoneClayVariant.MIDNIGHT, elevation = 5.dp),
             contentAlignment = Alignment.Center,
         ) {
             NoctoneMark(Modifier.size(22.dp))
