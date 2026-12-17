@@ -69,7 +69,7 @@ enum class NoctoneClayVariant {
     SOFT,
     INSET,
     LIME,
-    INDIGO,
+    MIDNIGHT,
 }
 
 private data class ClayPaint(
