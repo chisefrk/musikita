@@ -147,6 +147,12 @@ class YouTubeUrlParsingTest {
     }
 
     @Test
+    fun parsesNoctoneCustomScheme() {
+        val parsed = parseYouTubeUrl("noctone://watch?v=R93xV3v718s")
+        assertEquals("R93xV3v718s", assertIs<YouTubeUrlParser.ParsedUrl.Video>(parsed).id)
+    }
+
+    @Test
     fun decodesCustomOpenTargetBeforeParsing() {
         val target = "https://music.youtube.com/watch?v=R93xV3v718s&t=143s"
         val encoded = "https%3A%2F%2Fmusic.youtube.com%2Fwatch%3Fv%3DR93xV3v718s%26t%3D143s"
@@ -155,7 +161,7 @@ class YouTubeUrlParsingTest {
             "METROLIST://OPEN?url=$encoded&source=share",
             "metrolist://open?source=share&url=$encoded",
         )) {
-            assertEquals(target, normalizeMetrolistShareUrl(link), link)
+            assertEquals(target, normalizeAppShareUrl(link), link)
             assertEquals("R93xV3v718s", assertIs<YouTubeUrlParser.ParsedUrl.Video>(parseYouTubeUrl(link)).id)
         }
     }
@@ -194,7 +200,7 @@ class YouTubeUrlParsingTest {
                 "channel/UC1234567890abcdef",
             )) {
                 val url = "https://$host/$path"
-                assertEquals(url, normalizeMetrolistShareUrl(url))
+                assertEquals(url, normalizeAppShareUrl(url))
                 assertNull(parseYouTubeUrl(url), url)
                 assertNull(parseYouTubePodcastId(url), url)
                 assertNull(resolveMobileDeepLink(url), url)

@@ -7,19 +7,25 @@ private val youtubeVideoId = Regex("^[A-Za-z0-9_-]+$")
 private val listenTogetherRoomCode = Regex("^[A-Za-z0-9]{8}$")
 private val partyCodePattern = Regex("^[A-Za-z0-9_-]{1,64}$")
 
-fun normalizeMetrolistShareUrl(text: String): String {
+// App deep-link schemes: noctone is current, metrolist stays readable for legacy links.
+internal val appLinkSchemes = listOf("noctone", "metrolist")
+
+internal fun appSchemeOf(text: String): String? = appLinkSchemes.firstOrNull { text.startsWith("$it://", ignoreCase = true) }
+
+fun normalizeAppShareUrl(text: String): String {
     val trimmed = text.trim()
-    if (trimmed.startsWith("metrolist://", ignoreCase = true)) {
-        val afterScheme = trimmed.substring("metrolist://".length).trimStart('/')
+    val scheme = appSchemeOf(trimmed)
+    if (scheme != null) {
+        val afterScheme = trimmed.substring(scheme.length + 3).trimStart('/')
         if (afterScheme.startsWith("open?", ignoreCase = true)) {
             val decoded =
                 runCatching {
-                    Url("https://metrolist.internal/?${afterScheme.substringAfter('?')}").parameters["url"]
+                    Url("https://noctone.internal/?${afterScheme.substringAfter('?')}").parameters["url"]
                 }.getOrNull() ?: afterScheme.substringAfter("url=")
-            return normalizeMetrolistShareUrl(decoded)
+            return normalizeAppShareUrl(decoded)
         }
         if (afterScheme.startsWith("http://", ignoreCase = true) || afterScheme.startsWith("https://", ignoreCase = true)) {
-            return normalizeMetrolistShareUrl(afterScheme)
+            return normalizeAppShareUrl(afterScheme)
         }
         if (afterScheme.startsWith("artist/", ignoreCase = true)) {
             return "https://music.youtube.com/channel/${afterScheme.substring("artist/".length)}"
@@ -36,15 +42,15 @@ fun normalizeMetrolistShareUrl(text: String): String {
         }.getOrNull() ?: return trimmed
 
     val host = url.host.lowercase().removeSuffix(".")
-    val isMetrolistHost =
+    val isAppHost =
         host == "metrolist.cc" || host.endsWith(".metrolist.cc")
 
-    if (isMetrolistHost) {
+    if (isAppHost) {
         val path = url.encodedPath
         when {
             path == "/open" -> {
                 val target = url.parameters["url"]
-                if (target != null) return normalizeMetrolistShareUrl(target)
+                if (target != null) return normalizeAppShareUrl(target)
             }
 
             path == "/watch" -> {
@@ -88,7 +94,7 @@ fun extractListenTogetherRoomCode(value: String?): String? {
     if (trimmed.isEmpty()) return null
 
     val target =
-        if (trimmed.startsWith("metrolist://open?", ignoreCase = true)) {
+        if (appLinkSchemes.any { trimmed.startsWith("$it://open?", ignoreCase = true) }) {
             val query = trimmed.substringAfter('?')
             val encoded = query.substringAfter("url=", "")
             runCatching { Url("https://internal/?$query").parameters["url"] }.getOrNull()
@@ -100,8 +106,8 @@ fun extractListenTogetherRoomCode(value: String?): String? {
     val url =
         runCatching {
             Url(
-                if (target.startsWith("metrolist://", ignoreCase = true)) {
-                    target.replaceFirst(Regex("^metrolist://", RegexOption.IGNORE_CASE), "https://metrolist.cc/")
+                if (appSchemeOf(target) != null) {
+                    target.replaceFirst(Regex("^(noctone|metrolist)://", RegexOption.IGNORE_CASE), "https://metrolist.cc/")
                 } else if (!target.contains("://")) {
                     "https://$target"
                 } else {
@@ -112,10 +118,10 @@ fun extractListenTogetherRoomCode(value: String?): String? {
 
     if (url != null) {
         val host = url.host.lowercase().removeSuffix(".")
-        val isMetrolistHost =
+        val isAppHost =
             host == "metrolist.cc" || host.endsWith(".metrolist.cc")
 
-        if (isMetrolistHost) {
+        if (isAppHost) {
             val path = url.encodedPath.trim('/')
             val rParam = url.parameters["r"] ?: url.parameters["code"]
             if (path == "party" || path.startsWith("party/")) {
@@ -129,8 +135,9 @@ fun extractListenTogetherRoomCode(value: String?): String? {
         }
     }
 
-    if (target.startsWith("metrolist://", ignoreCase = true)) {
-        val afterScheme = target.substring("metrolist://".length).trimStart('/')
+    val targetScheme = appSchemeOf(target)
+    if (targetScheme != null) {
+        val afterScheme = target.substring(targetScheme.length + 3).trimStart('/')
         val path = afterScheme.substringBefore('?')
         val query = afterScheme.substringAfter('?', "")
         val rParam =
@@ -151,7 +158,7 @@ fun extractListenTogetherRoomCode(value: String?): String? {
 fun isListenTogetherUrl(value: String?): Boolean = extractListenTogetherRoomCode(value) != null
 
 fun parseYouTubePodcastId(value: String): String? {
-    val normalized = normalizeMetrolistShareUrl(value)
+    val normalized = normalizeAppShareUrl(value)
     val url = runCatching { Url(if (normalized.contains("://")) normalized else "https://$normalized") }.getOrNull() ?: return null
     val host = url.host.lowercase().removeSuffix(".")
     if (url.protocol.name !in setOf("http", "https") || (host != "youtube.com" && !host.endsWith(".youtube.com"))) return null
@@ -162,7 +169,7 @@ fun parseYouTubePodcastId(value: String): String? {
 
 fun parseYouTubeUrl(value: String): YouTubeUrlParser.ParsedUrl? {
     val text = value.trim()
-    val normalized = normalizeMetrolistShareUrl(text)
+    val normalized = normalizeAppShareUrl(text)
     YouTubeUrlParser.parse(normalized)?.let { return it }
 
     val url =
@@ -195,7 +202,7 @@ fun parseYouTubeUrl(value: String): YouTubeUrlParser.ParsedUrl? {
 
 fun parseYouTubeStartPositionMs(value: String): Long {
     if (parseYouTubeUrl(value) !is YouTubeUrlParser.ParsedUrl.Video) return 0L
-    val text = normalizeMetrolistShareUrl(value)
+    val text = normalizeAppShareUrl(value)
     val url = runCatching { Url(if (text.contains("://")) text else "https://$text") }.getOrNull() ?: return 0L
     val timestamp =
         url.parameters["t"] ?: url.parameters["start"]

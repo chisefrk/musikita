@@ -1109,7 +1109,7 @@ class MusicService :
             val wakeLock =
                 castWakeLock
                     ?: getSystemService(PowerManager::class.java)
-                        ?.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Metrolist:CastPlayback")
+                        ?.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Noctone:CastPlayback")
                         ?.apply { setReferenceCounted(false) }
                         ?.also { castWakeLock = it }
             if (wakeLock != null && !wakeLock.isHeld) {
@@ -1128,7 +1128,7 @@ class MusicService :
                                 @Suppress("DEPRECATION")
                                 WifiManager.WIFI_MODE_FULL_HIGH_PERF
                             },
-                            "Metrolist:CastPlayback",
+                            "Noctone:CastPlayback",
                         )?.apply { setReferenceCounted(false) }
                         ?.also { castWifiLock = it }
             if (wifiLock != null && !wifiLock.isHeld) {
