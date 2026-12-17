@@ -120,6 +120,13 @@ def main():
         root = dump()
         if root is None:
             break
+        labels = " ".join(
+            (el.attrib.get("text") or "") + " " + (el.attrib.get("content-desc") or "")
+            for el in root.iter("node")
+        ).lower()
+        if "beranda" in labels and "koleksi" in labels:
+            print("home reached (bottom nav visible)")
+            break
         c, label = find(root, PERMISSION)
         if c is None:
             c, label = find(root, ADVANCE)
@@ -141,6 +148,17 @@ def main():
     root = dump()
     if root is not None:
         c, label = find(root, SETTINGS, clickable_only=False)
+        if c is None:
+            # Profile avatar top-right opens the account/settings menu.
+            out = sh("adb", "shell", "wm", "size")
+            m = re.search(r"(\d+)x(\d+)", out.stdout)
+            w = int(m.group(1)) if m else 1080
+            tap((w - 80, 215), "profile-avatar")
+            shot(f"{step:02d}-profile-menu.png")
+            step += 1
+            root = dump()
+            if root is not None:
+                c, label = find(root, SETTINGS, clickable_only=False)
         if c:
             tap(c, label)
             shot(f"{step:02d}-settings.png")
