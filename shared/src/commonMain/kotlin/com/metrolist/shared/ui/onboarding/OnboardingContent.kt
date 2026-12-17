@@ -490,7 +490,7 @@ private fun WelcomeBackdrop(
                 center = Offset(size.width * fx, size.height * fy),
             )
         }
-        val waveY = size.height * (0.60f + progress * 0.01f)
+        val waveY = size.height * (0.84f + progress * 0.01f)
         val wave =
             Path().apply {
                 moveTo(-size.width * 0.05f, waveY)

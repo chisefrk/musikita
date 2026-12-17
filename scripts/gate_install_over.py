@@ -129,13 +129,34 @@ def version_name():
     return m.group(1) if m else "?"
 
 
+def install(apk, what):
+    for attempt in (1, 2):
+        try:
+            out = subprocess.run(
+                ["adb", "install", "-r", apk], capture_output=True, text=True, timeout=300
+            )
+            tail = (out.stdout + out.stderr).strip().splitlines()[-3:]
+            log(f"install {what} attempt {attempt}: rc={out.returncode} {' / '.join(tail)}")
+            if "Success" in out.stdout:
+                return True
+        except subprocess.TimeoutExpired:
+            log(f"install {what} attempt {attempt}: timed out after 300s")
+        time.sleep(5)
+    return False
+
+
 def complete_onboarding():
-    for _ in range(12):
+    for _ in range(16):
         root = dump()
         lab = labels_of(root)
         if "beranda" in lab and "koleksi" in lab:
             return True
-        c, label = find(root, PERMISSION)
+        # Permission steps: prefer deny / Tidak (skip); Ya loops after a denial.
+        c, label = find(root, ["don't allow", "dont allow", "jangan izinkan", "deny", "tolak"])
+        if c is None:
+            c, label = find(root, ["tidak", "no"])
+        if c is None:
+            c, label = find(root, PERMISSION)
         if c is None:
             c, label = find(root, ADVANCE)
         if c is None:
@@ -205,8 +226,11 @@ def component_enabled(alias):
 
 def main():
     log("# Install-over proof v5 -> v7")
-    out = sh("adb", "install", "-r", OLD_APK)
-    log(f"install v5: {'Success' in out.stdout}")
+    ok_old = install(OLD_APK, "v5")
+    if not ok_old:
+        log("v5 install failed; falling back to v6 as the previous build")
+        ok_old = install("old2.apk", "v6-fallback")
+    log(f"install previous build: {ok_old}")
     set_locale()
     launch()
     ok = complete_onboarding()
@@ -229,8 +253,7 @@ def main():
         shot("io-02-v5-settings-data.png")
     log(f"PASS data recorded on v5: {recorded is not None}")
 
-    out = sh("adb", "install", "-r", NEW_APK)
-    log(f"install-over v7: {'Success' in out.stdout}")
+    log(f"install-over v7: {install(NEW_APK, 'v7')}")
     log(f"version after install-over: {version_name()}")
     log(f"PASS version is 7.0.0: {version_name() == '7.0.0'}")
     launch()

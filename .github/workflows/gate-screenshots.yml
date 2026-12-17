@@ -43,6 +43,10 @@ jobs:
           gh release download v5 --pattern '*.apk' --dir apk-old || true
           cp apk-old/*.apk old.apk 2>/dev/null || echo "no v5 apk downloaded"
           ls -lh old.apk 2>/dev/null || true
+          mkdir -p apk-old2
+          gh release download v6 --pattern '*.apk' --dir apk-old2 || true
+          cp apk-old2/*.apk old2.apk 2>/dev/null || echo "no v6 apk downloaded"
+          ls -lh old2.apk 2>/dev/null || true
 
       - name: Run emulator and capture screenshots
         uses: reactivecircus/android-emulator-runner@v2

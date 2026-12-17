@@ -186,6 +186,17 @@ def first_card(root):
                 best = ((x1 + x2) // 2, y1, (y1 + y2) // 2)
     if best:
         return (best[0], best[2])
+    # Fallback: a wide song row.
+    for el in root.iter("node"):
+        a = el.attrib
+        if a.get("clickable") != "true":
+            continue
+        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", a.get("bounds") or "")
+        if not m:
+            continue
+        x1, y1, x2, y2 = map(int, m.groups())
+        if x2 - x1 > 600 and 70 < y2 - y1 < 220 and 450 < y1 < 1750:
+            return ((x1 + x2) // 2, (y1 + y2) // 2)
     return None
 
 
@@ -219,34 +230,71 @@ def write_smoke_report(note):
     print("smoke report written")
 
 
+def onboarding_step(root):
+    """One onboarding tap. Permission steps offer Ya/Tidak: Ya opens the
+    system dialog and, once denied, loops forever, so prefer Tidak (skip)
+    whenever both are present."""
+    lab = labels_of(root)
+    if "isn't responding" in lab or "isnt responding" in lab:
+        c, label = find(root, ["wait", "tunggu"], clickable_only=False)
+        if c:
+            tap(c, "anr-wait")
+            time.sleep(10)
+            return "anr-wait"
+    c, label = find(root, ["don't allow", "dont allow", "jangan izinkan", "deny", "tolak"])
+    if c:
+        tap(c, label)
+        return label
+    c, label = find(root, ["tidak", "no"])
+    if c:
+        tap(c, label)
+        return label
+    c, label = find(root, PERMISSION)
+    if c is None:
+        c, label = find(root, ADVANCE)
+    if c is None:
+        c, label = fallback_cta(root)
+    if c is None:
+        return None
+    tap(c, label)
+    return label
+
+
+def ensure_home():
+    """Relaunch if needed and finish onboarding until the bottom nav shows."""
+    for _ in range(16):
+        root = dump()
+        lab = labels_of(root)
+        if "beranda" in lab and "koleksi" in lab:
+            return True
+        if root is None or ("mulai penyiapan" not in lab and "langkah" not in lab and "step" not in lab):
+            sh("adb", "shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+            time.sleep(12)
+            root = dump()
+            lab = labels_of(root)
+            if "beranda" in lab and "koleksi" in lab:
+                return True
+        if onboarding_step(root) is None:
+            time.sleep(5)
+    root = dump()
+    lab = labels_of(root)
+    return "beranda" in lab and "koleksi" in lab
+
+
 def main():
     step = 2
-    for _ in range(10):
+    for _ in range(16):
         root = dump()
         if root is None:
             break
-        labels = " ".join(
-            (el.attrib.get("text") or "") + " " + (el.attrib.get("content-desc") or "")
-            for el in root.iter("node")
-        ).lower()
+        labels = labels_of(root)
         if "beranda" in labels and "koleksi" in labels:
             print("home reached (bottom nav visible)")
             break
-        if "isn't responding" in labels or "isnt responding" in labels:
-            c, label = find(root, ["wait", "tunggu"], clickable_only=False)
-            if c:
-                tap(c, "anr-wait")
-                time.sleep(10)
-                continue
-        c, label = find(root, PERMISSION)
-        if c is None:
-            c, label = find(root, ADVANCE)
-        if c is None:
-            c, label = fallback_cta(root)
-        if c is None:
+        label = onboarding_step(root)
+        if label is None:
             print("no advance button found; onboarding likely done")
             break
-        tap(c, label)
         shot(f"{step:02d}-after-{re.sub(r'[^a-z0-9]+', '-', label.lower())[:24]}.png")
         step += 1
 
@@ -291,9 +339,8 @@ def main():
             print("settings entry not found on home screen")
 
     # --- Expanded gate surfaces (v7) ---
-    # Back to home, then library empty state.
-    back()
-    back()
+    # Return home reliably (backs from home would exit the app).
+    ensure_home()
     root = dump()
     if root is not None:
         c, label = find(root, LIBRARY, clickable_only=False)
@@ -316,15 +363,17 @@ def main():
             back()
             back()
     # Player / mini-player smoke attempt from home.
-    root = dump()
-    if root is not None:
-        c, label = find(root, ["beranda", "home"], clickable_only=False)
-        if c:
-            tap(c, label)
+    ensure_home()
+    time.sleep(12)
     root = dump()
     played = False
     if root is not None:
         card = first_card(root)
+        if card is None:
+            swipe_up()
+            time.sleep(8)
+            root = dump()
+            card = first_card(root) if root is not None else None
         if card:
             tap(card, "home-card")
             time.sleep(10)
