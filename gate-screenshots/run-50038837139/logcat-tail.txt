@@ -1,0 +1,431 @@
+--------- beginning of main
+12-17 11:19:30.981  7753  7769 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+--------- beginning of system
+12-17 11:19:30.997  2374  3346 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-17 11:19:30.998  7753  7776 W System.err: SLF4J(W): No SLF4J providers were found.
+12-17 11:19:31.010  7753  7776 W System.err: SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+12-17 11:19:31.010  7753  7776 W System.err: SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+12-17 11:19:31.020  7753  7753 W HWUI    : Unknown dataspace 0
+12-17 11:19:31.026  2590  2590 D TileServices: Couldn't find tile for ComponentInfo{com.chisefrk.musikita/com.metrolist.android.quicksettings.MusicRecognizerTileService}(0)
+12-17 11:19:31.027  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.027  2374  2633 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-17 11:19:31.028  2374  2633 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.029  2374  2633 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-17 11:19:31.029  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.029  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.033  2374  2856 D CoreBackPreview: Window{19075e4 u0 com.chisefrk.musikita/com.metrolist.android.MainActivityOriginal}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6d10c50, mPriority=-1, mIsAnimationCallback=false}
+12-17 11:19:31.039  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.039  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.039  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.042  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.042  2374  2856 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-17 11:19:31.133  7753  7753 I WindowExtensionsImpl: Initializing Window Extensions, vendor API level=6, activity embedding enabled=true
+12-17 11:19:31.233  2374  2856 D CoreBackPreview: Window{19075e4 u0 com.chisefrk.musikita/com.metrolist.android.MainActivityOriginal}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4b5aa67, mPriority=0, mIsAnimationCallback=true}
+12-17 11:19:31.259  7753  7777 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-17 11:19:31.259  7753  7777 I EGL_emulation: Opening libGLESv2_emulation.so
+12-17 11:19:31.302  7753  7777 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 11:19:31.336   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 11:19:31.336  7753  7777 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+12-17 11:19:31.555     0     0 I servicemanager: Caller(pid=7753,uid=10209,sid=u:r:untrusted_app:s0:c209,c256,c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-17 11:19:31.431  2315  7791 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-17 11:19:31.431  2315  7793 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 11:19:31.432  2315  7792 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 11:19:31.432  2315  7794 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-17 11:19:31.433  2315  7796 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 11:19:31.434  2315  7795 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 11:19:31.435  2315  7792 I resolv  : res_nsend: used send_dg 259 terrno: 0
+12-17 11:19:31.435  2315  7792 I resolv  : doQuery: rcode=0, ancount=8, return value=259
+12-17 11:19:31.435  2315  7795 I resolv  : res_nsend: used send_dg 259 terrno: 0
+12-17 11:19:31.435  2315  7795 I resolv  : resolv_cache_add: ALREADY IN CACHE (0x7d17e9468310) ? IGNORING ADD
+12-17 11:19:31.435  2315  7795 I resolv  : doQuery: rcode=0, ancount=8, return value=259
+12-17 11:19:31.436  2315  7793 I resolv  : res_nsend: used send_dg 163 terrno: 0
+12-17 11:19:31.436  2315  7793 I resolv  : doQuery: rcode=0, ancount=8, return value=163
+12-17 11:19:31.436  2315  7796 I resolv  : res_nsend: used send_dg 163 terrno: 0
+12-17 11:19:31.436  2315  7796 I resolv  : resolv_cache_add: ALREADY IN CACHE (0x7d1899466e50) ? IGNORING ADD
+12-17 11:19:31.436  2315  7796 I resolv  : doQuery: rcode=0, ancount=8, return value=163
+12-17 11:19:31.438  7753  7798 D TrafficStats: tagSocket(127) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:31.439  7753  7797 D TrafficStats: tagSocket(131) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:31.442  7753  7798 D TrafficStats: tagSocket(127) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:31.449  7753  7797 D TrafficStats: tagSocket(128) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:31.477  7753  7753 I NoctoneStartup: splash released elapsedMs=466 home=true cacheReady=true avatarReady=true recovery=false restore=false
+12-17 11:19:32.262  2720  2720 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=571019 mSleepTimeMs=0 mIdleTimeMs=570978 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-17 11:19:32.479  7753  7799 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivityOriginal]#0) as ready
+12-17 11:19:32.480  7753  7799 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivityOriginal]#1) as ready
+12-17 11:19:32.484  2374  2396 I ActivityTaskManager: Displayed com.chisefrk.musikita/com.metrolist.android.MainActivityOriginal for user 0: +1s995ms
+12-17 11:19:32.502  2374  2633 W InputManager-JNI: Input channel object '7c652bb Splash Screen com.chisefrk.musikita (client)' was disposed without first being removed with the input manager!
+12-17 11:19:32.504  2313  2446 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:32.509  2832  2832 D BaseDepthController: setSurface:
+12-17 11:19:32.509  2832  2832 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-17 11:19:32.509  2832  2832 D BaseDepthController: 	mSurface: null
+12-17 11:19:32.519  2315  2336 I netd    : tetherGetStats() -> {[]} <0.60ms>
+12-17 11:19:32.519  2832  2832 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-17 11:19:32.520  2832  2832 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-17 11:19:32.520  2832  2832 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-17 11:19:32.520  2832  2832 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-17 11:19:32.520  2832  2832 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-17 11:19:32.520  2832  2832 D StatsLog: LAUNCHER_ONSTOP
+12-17 11:19:32.520  2374  2856 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-17 11:19:32.521  2832  3500 D OneSearchSuggestProvider: Shut down the binder channel
+12-17 11:19:32.521  2832  3249 I IPCThreadState: oneway function results for code 2 on binder at 0x71080655d0f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-17 11:19:32.522  2832  2832 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-17 11:19:33.120  2374  4114 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-17 11:19:33.671  7753  7764 I HWUI    : Davey! duration=2179ms; Flags=1, FrameTimelineVsyncId=35326, IntendedVsync=570220542801, Vsync=570220542801, InputEventId=0, HandleInputStart=570220750355, AnimationStart=570220751195, PerformTraversalsStart=570235461508, DrawStart=570236736259, FrameDeadline=570237209467, FrameInterval=570220747790, FrameStartTime=16666666, SyncQueued=570385975696, SyncStart=570386176710, IssueDrawCommandsStart=570386598905, SwapBuffers=572308428273, FrameCompleted=572400443796, DequeueBufferDuration=2916, QueueBufferDuration=254487, GpuCompleted=572400370487, SwapBuffersCompleted=572400443796, DisplayPresentTime=0, CommandSubmissionCompleted=572308428273, 
+12-17 11:19:33.673  2374  2633 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_IGNORE_REQUESTED_ORIENTATION
+12-17 11:19:33.673  2374  2633 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_IGNORING_ORIENTATION_REQUEST_WHEN_LOOP_DETECTED
+12-17 11:19:33.689  7753  7814 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 11:19:33.791  2374  2482 I ImeTracker: com.chisefrk.musikita:d3ae0cbb: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-17 11:19:33.791  2374  2482 I ImeTracker: com.chisefrk.musikita:d3ae0cbb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 11:19:33.813  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-17 11:19:33.814  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-17 11:19:33.814  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.chisefrk.musikita, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-17 11:19:33.814  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-17 11:19:33.815  3024  3024 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-17 11:19:33.815  2374  2856 W PackageConfigPersister: App-specific configuration not found for packageName: com.chisefrk.musikita and userId: 0
+12-17 11:19:33.823  7753  7759 W isefrk.musikita: Suspending all threads took: 11.121ms
+12-17 11:19:34.004  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 29MB AllocSpace bytes, 84(23MB) LOS objects, 49% free, 20MB/41MB, paused 13.333ms,14.159ms total 339.111ms
+12-17 11:19:34.017  7753  7758 I isefrk.musikita: Compiler allocated 6791KB to compile java.lang.Object com.metrolist.android.ui.MetrolistAppKt$$ExternalSyntheticLambda234.invoke(java.lang.Object, java.lang.Object)
+12-17 11:19:34.086  7753  7758 I isefrk.musikita: Compiler allocated 7659KB to compile java.util.ArrayList androidx.tracing.Trace.build-d8LSEHM(com.metrolist.shared.viewmodels.HomeViewModel$HomeUiState, com.metrolist.shared.ui.screens.HomeContentText, boolean)
+12-17 11:19:34.180  2315  7818 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-17 11:19:34.181  2315  7820 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 11:19:34.181  2315  7820 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7d17e9469b90
+12-17 11:19:34.181  2315  7820 I resolv  : doQuery: rcode=0, ancount=8, return value=267
+12-17 11:19:34.181  2315  7821 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 11:19:34.186  2315  7817 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-17 11:19:34.186  2315  7819 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10209 0}
+12-17 11:19:34.186  2315  7823 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 11:19:34.186  2315  7824 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 11:19:34.186  2315  7822 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 11:19:34.186  2315  7824 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7d17e9469b90
+12-17 11:19:34.186  2315  7824 I resolv  : doQuery: rcode=0, ancount=8, return value=267
+12-17 11:19:34.186  2315  7822 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7d17e9469b90
+12-17 11:19:34.186  2315  7822 I resolv  : doQuery: rcode=0, ancount=8, return value=267
+12-17 11:19:34.186  2315  7825 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 11:19:34.186  2315  7825 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-17 11:19:34.188  2315  7821 I resolv  : res_nsend: used send_dg 171 terrno: 0
+12-17 11:19:34.188  2315  7825 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7d1899466fb0
+12-17 11:19:34.188  2315  7825 I resolv  : doQuery: rcode=0, ancount=8, return value=171
+12-17 11:19:34.188  2315  7821 I resolv  : doQuery: rcode=0, ancount=8, return value=171
+12-17 11:19:34.193  2315  7823 I resolv  : res_nsend: used send_dg 171 terrno: 0
+12-17 11:19:34.193  2315  7823 I resolv  : resolv_cache_add: ALREADY IN CACHE (0x7d1899466fb0) ? IGNORING ADD
+12-17 11:19:34.193  2315  7823 I resolv  : doQuery: rcode=0, ancount=8, return value=171
+12-17 11:19:34.198  7753  7797 D TrafficStats: tagSocket(142) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.202  7753  7801 D TrafficStats: tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.203  7753  7797 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.205  7753  7797 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.210  7753  7828 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.211  7753  7797 D TrafficStats: tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.211  7753  7801 D TrafficStats: tagSocket(142) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.211  7753  7829 D TrafficStats: tagSocket(143) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.214  7753  7830 D TrafficStats: tagSocket(164) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.222  7753  7831 D TrafficStats: tagSocket(164) with statsTag=0xffffffff, statsUid=-1
+12-17 11:19:34.694  7753  7758 I isefrk.musikita: Compiler allocated 10191KB to compile void com.metrolist.shared.ui.player.TvQueueMenuKt.PlayerScreen(com.metrolist.shared.viewmodels.PlayerViewModel, com.metrolist.shared.ui.components.BottomSheetState, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, androidx.compose.ui.Modifier, boolean, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, boolean, boolean, boolean, androidx.compose.runtime.GapComposer, int)
+12-17 11:19:34.713  7753  7758 I isefrk.musikita: Compiler allocated 5754KB to compile void com.metrolist.shared.ui.components.YTItemCardsKt.YTGridItem-nB3x1JU(com.metrolist.shared.model.YTItem, kotlin.jvm.functions.Function0, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, float, androidx.compose.ui.Modifier, java.lang.Float, androidx.compose.material3.carousel.CarouselItemDrawInfoImpl, java.lang.String, boolean, boolean, boolean, boolean, boolean, boolean, boolean, kotlin.jvm.functions.Function0, java.lang.String, boolean, androidx.emoji2.text.EmojiProcessor, boolean, androidx.compose.runtime.GapComposer, int, int, int, int)
+12-17 11:19:35.033  2374  2411 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:35.214  7753  7758 I isefrk.musikita: Compiler allocated 5182KB to compile void coil3.util.FileSystemsKt.MiniPlayer(boolean, boolean, androidx.compose.ui.Modifier, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, com.metrolist.shared.ui.components.BottomSheetState, androidx.compose.ui.focus.FocusRequester, androidx.compose.runtime.GapComposer, int)
+12-17 11:19:35.244  7753  7777 D EGL_emulation: app_time_stats: avg=200.18ms min=86.01ms max=517.04ms count=8
+12-17 11:19:35.374  2315  2336 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-17 11:19:35.424  2315  2336 I netd    : bandwidthSetGlobalAlert(2097152) <0.19ms>
+12-17 11:19:35.533  7753  7758 I isefrk.musikita: Compiler allocated 5732KB to compile java.lang.Object com.metrolist.shared.ui.player.PlayerScreenKt$$ExternalSyntheticLambda16.invoke(java.lang.Object, java.lang.Object, java.lang.Object)
+12-17 11:19:35.755  7753  7758 I isefrk.musikita: Compiler allocated 4187KB to compile java.lang.Object com.metrolist.android.ui.menu.PlayerMenuKt$$ExternalSyntheticLambda22.invoke(java.lang.Object, java.lang.Object, java.lang.Object)
+12-17 11:19:36.118  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 22MB AllocSpace bytes, 8(772KB) LOS objects, 49% free, 20MB/41MB, paused 441us,1.742ms total 311.261ms
+12-17 11:19:36.177  7753  7834 D ProfileInstaller: Skipping profile installation for com.chisefrk.musikita
+12-17 11:19:36.322  7753  7777 D EGL_emulation: app_time_stats: avg=87.57ms min=57.71ms max=103.72ms count=12
+12-17 11:19:36.398  7753  7758 W isefrk.musikita: Missing inline cache for void androidx.navigationevent.NavigationEventProcessor.updateEnabledHandlerInfo$androidx_navigationevent_navigationevent(androidx.navigationevent.NavigationEventHandler)
+12-17 11:19:37.005  7753  7758 I isefrk.musikita: Compiler allocated 5101KB to compile java.lang.Object com.metrolist.shared.ui.player.PlayerScreenKt$$ExternalSyntheticLambda19.invoke(java.lang.Object, java.lang.Object)
+12-17 11:19:37.258  7753  7758 W isefrk.musikita: Missing inline cache for boolean androidx.compose.material3.carousel.KeylineList.equals(java.lang.Object)
+12-17 11:19:37.395  7753  7777 D EGL_emulation: app_time_stats: avg=88.25ms min=66.90ms max=103.05ms count=12
+12-17 11:19:37.399  2720  2720 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=576157 mSleepTimeMs=0 mIdleTimeMs=576113 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-17 11:19:37.585  7753  7758 W isefrk.musikita: Missing inline cache for boolean androidx.compose.runtime.CompositionImpl.observesAnyOf(androidx.compose.runtime.collection.ScatterSetWrapper)
+12-17 11:19:38.374  3179  3752 I WorkerManager: dispose()
+12-17 11:19:38.374  3179  3752 W A       : (REDACTED) Queue length for executor %s is now %d. Perhaps some tasks are too long, or the pool is too small.
+12-17 11:19:38.430  2374  2463 D ActivityManager: freezing 7303 com.android.musicfx
+12-17 11:19:38.431  2374  2515 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-17 11:19:38.431  2374  2515 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-17 11:19:38.431  2374  2515 D InetDiagMessage: Destroyed live tcp sockets for uids={10094} in 1ms
+12-17 11:19:38.454  7753  7777 D EGL_emulation: app_time_stats: avg=82.07ms min=61.74ms max=105.12ms count=12
+12-17 11:19:38.776  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 22MB AllocSpace bytes, 16(320KB) LOS objects, 50% free, 19MB/39MB, paused 4.148ms,2.547ms total 100.978ms
+12-17 11:19:39.499  7753  7777 D EGL_emulation: app_time_stats: avg=76.75ms min=60.37ms max=97.37ms count=13
+12-17 11:19:40.496  2374  2399 W ActivityTaskManager: Launch timeout has expired, giving up wake lock!
+12-17 11:19:40.555  7753  7777 D EGL_emulation: app_time_stats: avg=77.91ms min=62.56ms max=91.75ms count=13
+12-17 11:19:41.006  2374  2399 D OomAdjuster: Not killing cached processes
+12-17 11:19:41.386  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 21MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 19MB/39MB, paused 2.717ms,2.921ms total 336.985ms
+12-17 11:19:41.496   167  7774 I keystore2: system/security/keystore2/watchdog/src/lib.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+12-17 11:19:41.624  7753  7777 D EGL_emulation: app_time_stats: avg=79.32ms min=60.48ms max=109.67ms count=13
+12-17 11:19:42.538  2374  2463 D ActivityManager: freezing 3179 com.google.android.googlequicksearchbox:search
+12-17 11:19:42.542  2374  2463 D ActivityManager: freezing 4983 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-17 11:19:42.681  2374  2515 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-17 11:19:42.681  2374  2515 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-17 11:19:42.681  2374  2515 D InetDiagMessage: Destroyed live tcp sockets for uids={99000} in 1ms
+12-17 11:19:42.689  7753  7777 D EGL_emulation: app_time_stats: avg=77.88ms min=64.99ms max=84.72ms count=13
+12-17 11:19:43.751  7753  7777 D EGL_emulation: app_time_stats: avg=79.14ms min=66.65ms max=92.14ms count=13
+12-17 11:19:44.078  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 21MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 20MB/40MB, paused 318us,2.446ms total 410.349ms
+12-17 11:19:44.215  4888  4888 W TimedProcessReaper: Memory state is: 125
+12-17 11:19:44.215  4888  4888 D TimedProcessReaper: Attempted to reap process, but was too important
+12-17 11:19:44.773  7753  7777 D EGL_emulation: app_time_stats: avg=83.95ms min=67.75ms max=99.80ms count=12
+12-17 11:19:45.832  7753  7777 D EGL_emulation: app_time_stats: avg=78.38ms min=58.57ms max=102.83ms count=13
+12-17 11:19:45.905  7836  7836 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 11:19:45.905  7836  7836 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 11:19:46.176     0     0 I servicemanager: Caller(pid=7836,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-17 11:19:45.972   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 11:19:45.972  7836  7838 I Gralloc4: mapper 4.x is not supported
+12-17 11:19:46.381  3095  3242 I BistoHotwordHelper: (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-17 11:19:46.845  7753  7777 D EGL_emulation: app_time_stats: avg=90.08ms min=62.30ms max=106.30ms count=11
+12-17 11:19:46.960  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 21MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 21MB/42MB, paused 246us,3.121ms total 465.681ms
+12-17 11:19:47.875  7753  7777 D EGL_emulation: app_time_stats: avg=79.80ms min=64.46ms max=92.04ms count=12
+12-17 11:19:48.306  2374  3346 D CoreBackPreview: Window{ed05a84 u0 NotificationShade}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e85755, mPriority=0, mIsAnimationCallback=false}
+12-17 11:19:48.402  2832  3220 D EGL_emulation: app_time_stats: avg=17615.99ms min=17615.99ms max=17615.99ms count=1
+12-17 11:19:48.422  2374  3346 D OomAdjuster: Not killing cached processes
+12-17 11:19:48.430  2313  2446 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:48.446  2315  2336 I netd    : tetherGetStats() -> {[]} <0.35ms>
+12-17 11:19:48.744  2590  2590 D ZenModeController: Added callback class com.android.systemui.qs.tiles.DndTile$3
+12-17 11:19:48.744  2590  2590 D ZenModeController: Removed callback class com.android.systemui.qs.tiles.DndTile$3
+12-17 11:19:48.792  2590  2688 D EGL_emulation: app_time_stats: avg=48637.73ms min=48637.73ms max=48637.73ms count=1
+12-17 11:19:48.896  7753  7777 D EGL_emulation: app_time_stats: avg=101.73ms min=72.94ms max=157.69ms count=10
+12-17 11:19:48.978  2590  2639 W Looper  : Slow delivery took 41ms wmshell.main h=android.os.Handler c=com.android.wm.shell.pip.phone.PipController$PipImpl$$ExternalSyntheticLambda0@ff92993 m=0
+12-17 11:19:48.999  2590  2590 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.back.domain.interactor.BackActionInteractor$callback$2@b5d55db
+12-17 11:19:49.021  2374  2392 D CoreBackPreview: Window{ed05a84 u0 NotificationShade}: Setting back callback null
+12-17 11:19:49.029  2313  2446 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:49.043  2374  2482 I ImeTracker: com.chisefrk.musikita:ee2f91ff: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+12-17 11:19:49.043  2374  2482 I ImeTracker: com.chisefrk.musikita:ee2f91ff: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 11:19:49.124  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-17 11:19:49.131  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-17 11:19:49.132  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.chisefrk.musikita, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-17 11:19:49.135  3024  3024 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-17 11:19:49.135  3024  3024 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-17 11:19:49.135  2374  2856 W PackageConfigPersister: App-specific configuration not found for packageName: com.chisefrk.musikita and userId: 0
+12-17 11:19:49.959  7753  7777 D EGL_emulation: app_time_stats: avg=87.41ms min=63.64ms max=133.55ms count=12
+12-17 11:19:50.108  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 24MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 19MB/39MB, paused 5.559ms,8.427ms total 367.175ms
+12-17 11:19:50.950  7847  7847 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 11:19:50.950  7847  7847 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 11:19:50.991   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 11:19:50.991  7847  7848 I Gralloc4: mapper 4.x is not supported
+12-17 11:19:51.207     0     0 I servicemanager: Caller(pid=7847,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-17 11:19:51.053  7753  7777 D EGL_emulation: app_time_stats: avg=81.59ms min=61.73ms max=107.12ms count=13
+12-17 11:19:52.143  7753  7777 D EGL_emulation: app_time_stats: avg=81.24ms min=59.52ms max=105.28ms count=13
+12-17 11:19:53.190  7753  7777 D EGL_emulation: app_time_stats: avg=84.04ms min=59.58ms max=105.26ms count=12
+12-17 11:19:53.218  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 23MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 21MB/42MB, paused 2.561ms,2.499ms total 680.137ms
+12-17 11:19:53.397  2374  2397 D AutofillManagerService: onBackKeyPressed()
+12-17 11:19:53.610  7855  7855 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 11:19:53.626  7855  7855 I AndroidRuntime: Using default boot image
+12-17 11:19:53.629  7855  7855 I AndroidRuntime: Leaving lock profiling enabled
+12-17 11:19:53.635  7855  7855 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 11:19:53.637  7855  7855 I app_process: Using CollectorTypeCMC GC.
+12-17 11:19:53.833  7855  7855 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 11:19:53.849  7855  7855 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 11:19:53.858  7855  7855 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+12-17 11:19:53.858  7855  7855 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+12-17 11:19:53.859  7855  7855 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 11:19:53.860  7855  7855 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 11:19:53.861  7855  7855 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 11:19:53.861  7855  7855 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-17 11:19:53.863  7855  7855 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+12-17 11:19:53.863  7855  7855 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+12-17 11:19:53.879  7855  7855 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-17 11:19:53.879  7855  7855 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 11:19:53.886  7855  7855 D UiAutomationConnection: Created on user UserHandle{0}
+12-17 11:19:53.886  7855  7855 I UiAutomation: Initialized for user 0 on display 0
+12-17 11:19:53.886  7855  7855 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-17 11:19:53.891  2374  2856 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-17 11:19:53.892  2374  2856 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-17 11:19:53.893  2374  2856 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.894  7855  7868 V UiAutomation: Init UiAutomation@db95d10[id=57, displayId=0, flags=0]
+12-17 11:19:53.896  2374  2856 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.896  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.897  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.897  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.897  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.897  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.897  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.898  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.899  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:19:53.900  2374  2374 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-17 11:19:53.901  3071  5203 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 11:19:53.901  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:19:53.901  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:19:53.901  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:19:53.901  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.904  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.904  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:19:53.904  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:19:53.904  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:19:53.904  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:19:53.904  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.904  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.904  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:19:53.904  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:19:53.904  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:19:53.904  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:19:53.904  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.905  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.905  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:19:53.905  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0 (types=[])
+12-17 11:19:53.911  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 11:19:53.912  2590  2590 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-17 11:19:53.912  2590  2590 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 11:19:53.912  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 11:19:53.912  2832  2832 D SsBaseTemplateCard: No text view can be set up
+12-17 11:19:53.912  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:19:53.912  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:19:53.912  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:19:53.912  2832  2832 I SsBaseTemplateCard: Secondary card pane is null
+12-17 11:19:53.913  3071  5203 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 11:19:53.913  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:19:53.913  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:19:53.913  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:19:53.913  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.913  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.913  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:19:53.913  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0 (types=[])
+12-17 11:19:53.917  2590  2590 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-17 11:19:53.917  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:19:53.917  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:19:53.917  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:19:53.917  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.918  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.918  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:19:53.918  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:19:53.918  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:19:53.918  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:19:53.918  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.918  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:19:53.918  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:19:53.918  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 11:19:53.918  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 11:19:53.918  2590  2590 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 11:19:53.918  2832  2832 D SsBaseTemplateCard: No text view can be set up
+12-17 11:19:53.918  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:19:53.918  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:19:53.918  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:19:53.918  2832  2832 I SsBaseTemplateCard: Secondary card pane is null
+12-17 11:19:54.225  7753  7777 D EGL_emulation: app_time_stats: avg=88.54ms min=61.64ms max=138.26ms count=11
+12-17 11:19:55.309  7753  7777 D EGL_emulation: app_time_stats: avg=81.11ms min=62.17ms max=88.26ms count=13
+12-17 11:19:55.779  2374  2856 W InputManager-JNI: Input channel object 'acf9627 Toast (client)' was disposed without first being removed with the input manager!
+12-17 11:19:55.785  2374  2633 W NotificationService: Toast already killed. pkg=com.chisefrk.musikita token=android.os.BinderProxy@8582435
+12-17 11:19:56.020  7753  7759 I isefrk.musikita: Background concurrent mark compact GC freed 23MB AllocSpace bytes, 0(0B) LOS objects, 50% free, 21MB/42MB, paused 3.115ms,2.684ms total 301.670ms
+12-17 11:19:56.363  7753  7777 D EGL_emulation: app_time_stats: avg=77.31ms min=63.83ms max=92.99ms count=13
+12-17 11:19:57.405  7753  7777 D EGL_emulation: app_time_stats: avg=73.71ms min=60.88ms max=89.09ms count=13
+12-17 11:19:58.460  7753  7777 D EGL_emulation: app_time_stats: avg=79.27ms min=72.11ms max=95.46ms count=13
+12-17 11:19:59.524  7753  7777 D EGL_emulation: app_time_stats: avg=79.75ms min=65.91ms max=104.66ms count=13
+12-17 11:19:59.766  7855  7855 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8aa0; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(0, 0 - 1080, 2400); boundsInWindow: Rect(0, 0 - 1080, 2400); packageName: com.chisefrk.musikita; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-17 11:20:00.036  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:20:00.042  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:20:00.042  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:20:00.042  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.042  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.042  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:20:00.042  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:20:00.042  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:20:00.042  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:20:00.042  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.042  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.042  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:20:00.042  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 11:20:00.043  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 11:20:00.043  2832  2832 D SsBaseTemplateCard: No text view can be set up
+12-17 11:20:00.043  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:20:00.043  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:20:00.043  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:20:00.043  2832  2832 I SsBaseTemplateCard: Secondary card pane is null
+12-17 11:20:00.053  7855  7855 W AccessibilityNodeInfoDumper: Fetch time: 4798ms
+12-17 11:20:00.073  2374  2392 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 11:20:00.073  2374  2392 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 11:20:00.074  2374  2374 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-17 11:20:00.079  7855  7855 D AndroidRuntime: Shutting down VM
+12-17 11:20:00.083  2590  2590 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 11:20:00.084  3071  3792 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 11:20:00.087  2590  2639 W Looper  : Drained
+12-17 11:20:00.088  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:20:00.089  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:20:00.089  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:20:00.089  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.091  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.096  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:20:00.096  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:20:00.097  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:20:00.097  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:20:00.097  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.097  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.097  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:20:00.097  3071  3138 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 11:20:00.097  3071  3138 I AiAiEcho: EchoTargets: 
+12-17 11:20:00.097  3071  3138 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 11:20:00.097  3071  3138 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.097  3071  3138 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 11:20:00.097  3071  3138 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 11:20:00.098  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0 (types=[])
+12-17 11:20:00.098  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 11:20:00.098  2590  2590 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-17 11:20:00.099  3071  3138 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 11:20:00.099  2590  2590 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 11:20:00.099  2832  2832 D SsBaseTemplateCard: No text view can be set up
+12-17 11:20:00.099  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:20:00.099  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:20:00.099  2832  2832 D SsBaseTemplateCard: Passed-in item info is null
+12-17 11:20:00.099  2832  2832 I SsBaseTemplateCard: Secondary card pane is null
+12-17 11:20:00.172  2590  2688 D EGL_emulation: app_time_stats: avg=11380.01ms min=11380.01ms max=11380.01ms count=1
+12-17 11:20:00.576  7753  7777 D EGL_emulation: app_time_stats: avg=78.39ms min=58.51ms max=100.62ms count=13
