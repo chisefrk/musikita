@@ -5,6 +5,12 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Scale into the adaptive-icon safe zone (center 72 of 108) so launcher masks do not clip the mark. -->
+    <group
+        android:scaleX="0.78"
+        android:scaleY="0.78"
+        android:pivotX="54"
+        android:pivotY="54">
     <path
         android:strokeColor="#B8F1D4"
         android:strokeWidth="7"
@@ -20,4 +26,5 @@
     <path
         android:fillColor="#FFF3D6"
         android:pathData="M93,49L94.6,54.4L100,56L94.6,57.6L93,63L91.4,57.6L86,56L91.4,54.4Z" />
+    </group>
 </vector>
