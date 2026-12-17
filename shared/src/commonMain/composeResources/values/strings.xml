@@ -178,9 +178,9 @@
     <!-- Translators: Confirmation before canceling every download in the queue. Completed downloads are kept. -->
     <string name="download_cancel_all_confirmation">Cancel all queued downloads? Completed downloads will be kept.</string>
     <!-- Translators: Empty-state message shown on the downloads screen when nothing is downloading. -->
-    <string name="downloads_empty">No downloads in progress</string>
+    <string name="downloads_empty">Nothing downloading right now</string>
     <!-- Translators: Empty-state guidance shown on the downloads screen when nothing is downloading. -->
-    <string name="downloads_empty_hint">Songs you save for offline listening will appear here while they download.</string>
+    <string name="downloads_empty_hint">Songs you save for offline listening will pass through here on their way in.</string>
     <!-- Translators: Imperative action label for remove download in the multiple app screens. -->
     <string name="remove_download">Remove download</string>
     <!-- Translators: Removes every download from the Downloaded collection after confirmation. -->
@@ -999,7 +999,7 @@
     <!-- Translators: Supporting text beneath the no results option in the settings. %1$s is the search query. -->
     <string name="settings_search_no_results_desc">No matches for "%1$s"</string>
     <!-- Translators: Empty-state message for no results in the search. -->
-    <string name="search_no_results">No results found</string>
+    <string name="search_no_results">Nothing turned up. Try another title or artist.</string>
     <!-- Translators: Label for back in the multiple app screens. -->
     <string name="back">Back</string>
 
@@ -2371,7 +2371,7 @@
     <string name="history_deleting_title">Deleting history item</string>
     <!-- Translators: Heading for edit metadata; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Empty-state message for empty in the listening history. -->
-    <string name="history_empty">No play history yet</string>
+    <string name="history_empty">No listening history yet. Press play and your songs will gather here.</string>
     <!-- Translators: Label for just now in the listening history. -->
     <string name="history_just_now">just now</string>
     <!-- Translators: Heading for listening; retained for translation compatibility but not currently referenced by app code. -->
@@ -2899,9 +2899,9 @@
     <!-- Translators: Label for sort updated in the Library. -->
     <string name="library_sort_updated">Updated</string>
     <!-- Translators: Empty-state message for empty in the Library. -->
-    <string name="library_empty">Your library is empty</string>
+    <string name="library_empty">No songs here yet. Find a favorite and save it here.</string>
     <!-- Translators: Empty-state message on the Library Albums page when the Liked filter has no albums. "Library" is the filter chip name. -->
-    <string name="library_albums_liked_empty">No liked albums. Select Library to see albums from your library songs.</string>
+    <string name="library_albums_liked_empty">No liked albums yet. Like an album and it will wait for you here.</string>
     <!-- Translators: Label for new playlist in the Library. -->
     <string name="new_playlist">New playlist</string>
     <!-- Translators: Field or option label for new in the Home and browse screens. -->
@@ -3569,6 +3569,7 @@
 
     <!-- Temporary onboarding design lab -->
     <!-- Translators: Label for tagline in the onboarding. -->
+    <string name="onboarding_tagline">Your music, your way.</string>
     <!-- Translators: Supporting text beneath the welcome option in the onboarding. -->
     <string name="onboarding_welcome_description">Set up privacy and system permissions before your first listen.</string>
     <string name="onboarding_welcome_privacy_description">Set up your privacy preferences before your first listen.</string>
@@ -4651,41 +4652,41 @@
     <!-- Translators: Supporting label for liked songs subtitle in the playlist screen. -->
     <string name="liked_songs_subtitle">Your favorite songs</string>
     <!-- Translators: Empty-state message for liked songs empty in the playlist screen. -->
-    <string name="liked_songs_empty">No liked songs</string>
+    <string name="liked_songs_empty">No liked songs yet</string>
     <!-- Translators: Empty-state guidance for liked songs in the playlist screen. -->
-    <string name="liked_songs_empty_hint">Songs you like will appear here.\nTap the heart icon on any song to add it to your liked songs.</string>
+    <string name="liked_songs_empty_hint">Tap the heart on any song and it will live here.</string>
     <!-- Translators: Heading for top playlist in the playlist screen. -->
     <string name="top_playlist_title">My top 100</string>
     <!-- Translators: Supporting label for top playlist subtitle in the playlist screen. -->
     <string name="top_playlist_subtitle">Based on your play history</string>
     <!-- Translators: Empty-state message for top playlist empty in the playlist screen. -->
-    <string name="top_playlist_empty">No songs yet</string>
+    <string name="top_playlist_empty">Nothing here yet</string>
     <!-- Translators: Empty-state guidance for top playlist in the playlist screen. -->
-    <string name="top_playlist_empty_hint">Play some music to build your top 100.</string>
+    <string name="top_playlist_empty_hint">Play what you love and your top 100 builds itself.</string>
     <!-- Translators: Heading for downloaded songs in the playlist screen and settings. -->
     <string name="downloaded_songs_title">Downloaded songs</string>
     <!-- Translators: Supporting label for downloaded songs subtitle in the playlist screen. -->
     <string name="downloaded_songs_subtitle">Available offline</string>
     <!-- Translators: Empty-state message for downloaded songs empty in the playlist screen. -->
-    <string name="downloaded_songs_empty">No downloaded songs</string>
+    <string name="downloaded_songs_empty">No downloads yet</string>
     <!-- Translators: Empty-state guidance for downloaded songs in the playlist screen. -->
-    <string name="downloaded_songs_empty_hint">Click the download button on any song to save it for offline playback.</string>
+    <string name="downloaded_songs_empty_hint">Save a song for offline listening and it will wait for you here.</string>
     <!-- Translators: Heading for cached songs in the playlist screen. -->
     <string name="cached_songs_title">Cached songs</string>
     <!-- Translators: Supporting label for cached songs subtitle in the playlist screen. %1$s is the cache size in megabytes. -->
     <string name="cached_songs_subtitle">%1$s MB cached while streaming</string>
     <!-- Translators: Empty-state message for cached songs empty in the playlist screen. -->
-    <string name="cached_songs_empty">No cached songs</string>
+    <string name="cached_songs_empty">Nothing cached yet</string>
     <!-- Translators: Empty-state guidance for cached songs in the playlist screen. -->
-    <string name="cached_songs_empty_hint">Songs cached during playback will appear here.</string>
+    <string name="cached_songs_empty_hint">Songs you play gather here quietly while they stream.</string>
     <!-- Translators: Heading for uploaded songs in the playlist screen. -->
     <string name="uploaded_songs_title">Uploaded songs</string>
     <!-- Translators: Supporting label for uploaded songs subtitle in the playlist screen. -->
     <string name="uploaded_songs_subtitle">Songs you\u0027ve uploaded to YouTube Music</string>
     <!-- Translators: Empty-state message for uploaded songs empty in the playlist screen. -->
-    <string name="uploaded_songs_empty">No uploaded songs</string>
+    <string name="uploaded_songs_empty">No uploads yet</string>
     <!-- Translators: Empty-state guidance for uploaded songs in the playlist screen. -->
-    <string name="uploaded_songs_empty_hint">Songs you upload to YouTube Music will appear here.</string>
+    <string name="uploaded_songs_empty_hint">Songs you upload to YouTube Music will settle here.</string>
     <!-- Translators: Imperative action label for upload in the song upload. -->
     <string name="upload_action">Upload</string>
     <!-- Translators: Progress or status message for uploading in the playlist screen. -->
@@ -5489,7 +5490,7 @@
     <string name="recognition_history_save_failed">This song could not be saved to recognition history.</string>
     <string name="device_connect_server_failed">Device Connect could not start. Check your network and try again.</string>
     <string name="device_connect_discovery_failed">Device discovery failed. Check local-network access and rescan.</string>
-    <string name="home_offline_empty">You are offline and no Home content is saved. Connect to the internet and refresh to load recommendations.</string>
+    <string name="home_offline_empty">You are offline and nothing is saved here yet. Reconnect and refresh, and your recommendations will be back.</string>
     <string name="home_load_failed">Could not load Home. Check your connection and try again.</string>
     <string name="library_load_failed">Could not load your library. Check your connection and try again.</string>
     <string name="recognition_microphone_permission_description">Allow microphone access to recognize music. If the permission prompt no longer appears, enable it in app settings.</string>
