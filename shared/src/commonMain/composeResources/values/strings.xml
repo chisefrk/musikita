@@ -1048,6 +1048,7 @@
     <!-- Translators: Option or section label for palette neutral in the Appearance settings. -->
     <string name="theme_palette_neutral">Neutral</string>
     <!-- Translators: Name of the app’s original icon in the icon picker. -->
+    <string name="app_icon_noctone_alt">Noctone Alt</string>
     <string name="app_icon_original">Original</string>
     <!-- Translators: Name of an alternate app icon in the icon picker. -->
     <string name="app_icon_aurum_dark">Aurum Dark</string>

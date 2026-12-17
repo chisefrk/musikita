@@ -22,6 +22,7 @@ import com.metrolist.shared.generated.resources.app_icon_leap_light
 import com.metrolist.shared.generated.resources.app_icon_metromallow
 import com.metrolist.shared.generated.resources.app_icon_neural_aero
 import com.metrolist.shared.generated.resources.app_icon_neural_synth
+import com.metrolist.shared.generated.resources.app_icon_noctone_alt
 import com.metrolist.shared.generated.resources.app_icon_original
 import com.metrolist.shared.generated.resources.app_icon_rainbow_aurora
 import com.metrolist.shared.generated.resources.app_icon_rainbow_spectrum
@@ -49,6 +50,12 @@ enum class AppIcon(
         previewRes = R.drawable.ic_launcher_foreground,
         previewBackgroundRes = R.drawable.app_icon_original_background,
         enabledByDefault = true,
+    ),
+    NOCTONE_ALT(
+        aliasName = "MainActivityNoctoneAlt",
+        labelRes = Res.string.app_icon_noctone_alt,
+        previewRes = R.drawable.noctone_alt_foreground,
+        previewBackgroundRes = R.drawable.noctone_background,
     ),
     AURUM_DARK(
         aliasName = "MainActivityAurumDark",

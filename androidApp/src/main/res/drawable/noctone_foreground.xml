@@ -1,24 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Noctone mark, flat: Starlight crescent, Moonlight/Mint equalizer bars, lime dot. -->
+<!-- Noctone mark, flat: Moonlight crescent, Mint Hush ribbon wave, Starlight sparkle. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
     <path
-        android:fillColor="#FFF3D6"
-        android:fillType="evenOdd"
-        android:pathData="M14,56a24,24 0 1,0 48,0a24,24 0 1,0 -48,0M29,48a20,20 0 1,0 40,0a20,20 0 1,0 -40,0" />
+        android:strokeColor="#B8F1D4"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M26,44C38,34 52,36 59,46" />
     <path
         android:fillColor="#A8D8FF"
-        android:pathData="M54.25,55.75a3.75,3.75 0 0,1 7.5,0v16.5a3.75,3.75 0 0,1 -7.5,0z" />
+        android:fillType="evenOdd"
+        android:pathData="M16,56a28,28 0 1,0 56,0a28,28 0 1,0 -56,0M35,46a23,23 0 1,0 46,0a23,23 0 1,0 -46,0" />
     <path
         android:fillColor="#B8F1D4"
-        android:pathData="M65.25,45.75a3.75,3.75 0 0,1 7.5,0v26.5a3.75,3.75 0 0,1 -7.5,0z" />
+        android:pathData="M15,58C28,70 44,74 54,66C58,54 62,48 66,56C70,66 74,66 78,57C81,51 84,51 87,55L91,56L87,60C83,64 79,63 76,58C72,70 66,72 61,63C57,56 53,56 49,66C40,78 24,74 15,66Z" />
     <path
-        android:fillColor="#A8D8FF"
-        android:pathData="M76.25,51.75a3.75,3.75 0 0,1 7.5,0v20.5a3.75,3.75 0 0,1 -7.5,0z" />
-    <path
-        android:fillColor="#C6F542"
-        android:pathData="M64.5,32a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0" />
+        android:fillColor="#FFF3D6"
+        android:pathData="M93,49L94.6,54.4L100,56L94.6,57.6L93,63L91.4,57.6L86,56L91.4,54.4Z" />
 </vector>
