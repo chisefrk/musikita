@@ -340,7 +340,7 @@ class BackupRestoreManager(
                     } ?: error("Could not open backup")
 
                     if (!foundDb && !foundSettings && !foundLegacySettings && aliasJson == null) {
-                        error("Backup does not contain Musikita data")
+                        error("Backup does not contain Noctone data")
                     }
                     check(!stagedWal.exists() || foundDb) { "Backup WAL has no database" }
                     manifest?.requireSupportedFormat()

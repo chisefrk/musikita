@@ -32,7 +32,7 @@ internal fun buildListenTogetherDebugReport(
     val logs = manager.logs.value
 
     return buildString {
-        appendLine("=== Musikita Listen Together debug report ===")
+        appendLine("=== Noctone Listen Together debug report ===")
         appendLine()
 
         appendLine("-- Report --")

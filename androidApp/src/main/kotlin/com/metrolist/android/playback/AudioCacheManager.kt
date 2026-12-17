@@ -612,20 +612,24 @@ class AudioCacheManager(
     }
 
     // Moves audio and artist photos published under the pre-rebrand shared folders
-    // into the Musikita folders, updating stored paths so entries survive the rename.
+    // into the Noctone folders, updating stored paths so entries survive the rename.
     private suspend fun migrateLegacyBrandDirectories() {
         try {
             storageLock.all {
-                moveLegacyDirectoryFiles(
-                    legacySharedDirectory(KIND_DOWNLOAD),
-                    sharedMediaDirectory(KIND_DOWNLOAD),
-                    KIND_DOWNLOAD,
-                )
-                moveLegacyDirectoryFiles(
-                    legacySharedDirectory(KIND_CACHE),
-                    sharedMediaDirectory(KIND_CACHE),
-                    KIND_CACHE,
-                )
+                listOf(LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR, MUSIKITA_SHARED_DOWNLOAD_RELATIVE_DIR).forEach { legacyDir ->
+                    moveLegacyDirectoryFiles(
+                        legacySharedDirectory(KIND_DOWNLOAD, legacyDir),
+                        sharedMediaDirectory(KIND_DOWNLOAD),
+                        KIND_DOWNLOAD,
+                    )
+                }
+                listOf(LEGACY_SHARED_CACHE_RELATIVE_DIR, MUSIKITA_SHARED_CACHE_RELATIVE_DIR).forEach { legacyDir ->
+                    moveLegacyDirectoryFiles(
+                        legacySharedDirectory(KIND_CACHE, legacyDir),
+                        sharedMediaDirectory(KIND_CACHE),
+                        KIND_CACHE,
+                    )
+                }
                 retargetLegacyMediaStorePaths()
             }
         } catch (cancelled: CancellationException) {
@@ -636,12 +640,15 @@ class AudioCacheManager(
     }
 
     @Suppress("DEPRECATION")
-    private fun legacySharedDirectory(kind: String): File {
+    private fun legacySharedDirectory(
+        kind: String,
+        relativeDir: String,
+    ): File {
         if (kind == KIND_DOWNLOAD) {
-            return File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC), LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR)
+            return File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC), relativeDir)
         }
         val base = context.externalMediaDirs.firstOrNull { it != null } ?: context.getExternalFilesDir(Environment.DIRECTORY_MUSIC)
-        return File(base ?: internalDirectory(kind), LEGACY_SHARED_CACHE_RELATIVE_DIR)
+        return File(base ?: internalDirectory(kind), relativeDir)
     }
 
     private suspend fun moveLegacyDirectoryFiles(
@@ -673,11 +680,12 @@ class AudioCacheManager(
 
     private fun retargetLegacyMediaStorePaths() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
-            @Suppress("DEPRECATION")
-            val legacyPictures = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES), "Metrolist")
-            if (legacyPictures.isDirectory) {
+            listOf("Metrolist", "Musikita").forEach { legacyBrand ->
                 @Suppress("DEPRECATION")
-                val targetPictures = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES), "Musikita")
+                val legacyPictures = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES), legacyBrand)
+                if (!legacyPictures.isDirectory) return@forEach
+                @Suppress("DEPRECATION")
+                val targetPictures = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES), "Noctone")
                 targetPictures.mkdirs()
                 legacyPictures.listFiles()?.forEach { file ->
                     if (!file.isFile) return@forEach
@@ -690,16 +698,20 @@ class AudioCacheManager(
             }
             return
         }
-        retargetMediaStoreRelativePath(
-            MediaStore.Audio.Media.EXTERNAL_CONTENT_URI,
-            "${Environment.DIRECTORY_MUSIC}/$LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR",
-            "${Environment.DIRECTORY_MUSIC}/$SHARED_DOWNLOAD_RELATIVE_DIR",
-        )
-        retargetMediaStoreRelativePath(
-            MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
-            "${Environment.DIRECTORY_PICTURES}/Metrolist",
-            "${Environment.DIRECTORY_PICTURES}/Musikita",
-        )
+        listOf(LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR, MUSIKITA_SHARED_DOWNLOAD_RELATIVE_DIR).forEach { legacyDir ->
+            retargetMediaStoreRelativePath(
+                MediaStore.Audio.Media.EXTERNAL_CONTENT_URI,
+                "${Environment.DIRECTORY_MUSIC}/$legacyDir",
+                "${Environment.DIRECTORY_MUSIC}/$SHARED_DOWNLOAD_RELATIVE_DIR",
+            )
+        }
+        listOf("Metrolist", "Musikita").forEach { legacyBrand ->
+            retargetMediaStoreRelativePath(
+                MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
+                "${Environment.DIRECTORY_PICTURES}/$legacyBrand",
+                "${Environment.DIRECTORY_PICTURES}/Noctone",
+            )
+        }
     }
 
     private fun retargetMediaStoreRelativePath(
@@ -1981,10 +1993,12 @@ class AudioCacheManager(
                 }
             }.getOrDefault(uriString)
 
-        private const val SHARED_DOWNLOAD_RELATIVE_DIR = "Musikita/Downloads"
-        private const val SHARED_CACHE_RELATIVE_DIR = "Musikita/Cache"
+        private const val SHARED_DOWNLOAD_RELATIVE_DIR = "Noctone/Downloads"
+        private const val SHARED_CACHE_RELATIVE_DIR = "Noctone/Cache"
         private const val LEGACY_SHARED_DOWNLOAD_RELATIVE_DIR = "Metrolist/Downloads"
         private const val LEGACY_SHARED_CACHE_RELATIVE_DIR = "Metrolist/Cache"
+        private const val MUSIKITA_SHARED_DOWNLOAD_RELATIVE_DIR = "Musikita/Downloads"
+        private const val MUSIKITA_SHARED_CACHE_RELATIVE_DIR = "Musikita/Cache"
         private const val DOWNLOAD_BUFFER_BYTES = 64 * 1024
         private const val MIN_RANGE_CHUNK_BYTES = 1024 * 1024L
         private const val PARALLEL_RANGE_DOWNLOADS = 4
