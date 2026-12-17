@@ -14,7 +14,7 @@ internal object LiveInnerTubeSuite {
     private const val CLIENT_TEST_ENV = "RUN_LIVE_INNERTUBE_CLIENT_TESTS"
     private const val TOKEN_PROPERTY = "innerTubeTokenBase64"
     private const val TOKEN_ENV = "INNERTUBE_TOKEN_BASE64"
-    private const val METROLIST_TOKEN_ENV = "METROLIST_INNERTUBE_TOKEN_BASE64"
+    private const val NOCTONE_TOKEN_ENV = "NOCTONE_INNERTUBE_TOKEN_BASE64"
     private const val TOKEN_FILE_PROPERTY = "innerTubeTokenFile"
     private const val TOKEN_FILE_ENV = "INNERTUBE_TOKEN_FILE"
     private const val DESKTOP_SESSION_ENV = "INNERTUBE_USE_DESKTOP_SESSION"
@@ -99,10 +99,10 @@ internal object LiveInnerTubeSuite {
                 firstNonBlank(
                     System.getProperty(TOKEN_PROPERTY),
                     System.getenv(TOKEN_ENV),
-                    System.getenv(METROLIST_TOKEN_ENV),
+                    System.getenv(NOCTONE_TOKEN_ENV),
                     readLocalProperty(TOKEN_PROPERTY),
                     readLocalProperty(TOKEN_ENV),
-                    readLocalProperty(METROLIST_TOKEN_ENV),
+                    readLocalProperty(NOCTONE_TOKEN_ENV),
                     readLocalTokenFile(),
                 )
             },

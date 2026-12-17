@@ -36,7 +36,7 @@ def main():
     xcconfig_path = repository / "iosApp/Configuration/Config.xcconfig"
     xcconfig = xcconfig_path.read_text()
     inherited_settings = {
-        "PRODUCT_NAME": "Metrolist",
+        "PRODUCT_NAME": "Noctone",
         "PRODUCT_BUNDLE_IDENTIFIER": "com.metrolist.MetrolistApp",
         "CODE_SIGN_ENTITLEMENTS": "Configuration/iosApp.entitlements",
         "SWIFT_VERSION": "5.9",
@@ -49,9 +49,9 @@ def main():
     assert "./gradlew :shared:embedAndSignAppleFrameworkForXcode" in framework_phase
     assert "sourceRevision" not in framework_phase, "The Xcode archive must use the real commit revision"
     assert "bash scripts/ios_version.sh" in framework_phase
-    assert '"$(DERIVED_FILE_DIR)/MetrolistVersion.h"' in framework_phase
+    assert '"$(DERIVED_FILE_DIR)/NoctoneVersion.h"' in framework_phase
     assert "INFOPLIST_PREPROCESS = YES" in xcconfig
-    assert "INFOPLIST_PREFIX_HEADER = $(DERIVED_FILE_DIR)/MetrolistVersion.h" in xcconfig
+    assert "INFOPLIST_PREFIX_HEADER = $(DERIVED_FILE_DIR)/NoctoneVersion.h" in xcconfig
     for setting, value in inherited_settings.items():
         assert f"{setting} = {value}" in xcconfig, setting
         assert f"{setting} =" not in xcode_project, setting
@@ -135,7 +135,7 @@ def main():
             (root / "gradle.properties").write_text(f"appVersion={version}\n")
             header = root / "version.h"
             subprocess.run(["bash", str(root / "scripts/ios_version.sh"), str(header)], env=env, check=True)
-            assert header.read_text() == "#define METROLIST_VERSION 14.0.0\n"
+            assert header.read_text() == "#define NOCTONE_VERSION 14.0.0\n"
             plist = subprocess.run(
                 ["cpp", "-P", "-traditional-cpp", "-include", str(header),
                  str(repository / "iosApp/Configuration/Info.plist")],
@@ -163,7 +163,7 @@ def main():
         (root / "gradle.properties").write_text("appVersion=15.0.0\n")
         override_env = dict(env, ORG_GRADLE_PROJECT_appVersion="14.0.0+abcdef0")
         subprocess.run(["bash", str(root / "scripts/ios_version.sh"), str(header)], env=override_env, check=True)
-        assert header.read_text() == "#define METROLIST_VERSION 14.0.0\n"
+        assert header.read_text() == "#define NOCTONE_VERSION 14.0.0\n"
         result = subprocess.run(["bash", str(script), "--ipa"], env=override_env, capture_output=True, text=True)
         assert result.returncode == 77, (result.stdout, result.stderr)
         args = args_file.read_text().splitlines()

@@ -221,7 +221,7 @@ tasks.matching { it.name == "proguardReleaseJars" }.configureEach {
                 }
             }
             // Compose unpacks skiko-* JARs for the host; cross-target natives are already loose packaging inputs.
-            val target = if (isSkikoRuntime) File(jar.parentFile, "metrolist-${jar.name}") else jar
+            val target = if (isSkikoRuntime) File(jar.parentFile, "noctone-${jar.name}") else jar
             Files.move(stripped.toPath(), target.toPath(), StandardCopyOption.REPLACE_EXISTING)
             if (target != jar) jar.delete()
         }
@@ -496,8 +496,8 @@ tasks.withType<JavaExec>().configureEach {
             !providers.environmentVariable("WAYLAND_DISPLAY").orNull.isNullOrBlank() ||
                 (!runtimeDir.isNullOrBlank() && File(runtimeDir, "wayland-0").exists())
         val wantsWayland =
-            providers.environmentVariable("METROLIST_USE_WAYLAND").orNull == "1" ||
-                providers.environmentVariable("METROLIST_USE_WAKEFIELD").orNull == "1"
+            providers.environmentVariable("NOCTONE_USE_WAYLAND").orNull == "1" ||
+                providers.environmentVariable("NOCTONE_USE_WAKEFIELD").orNull == "1"
         val gdkBackend =
             providers.environmentVariable("GDK_BACKEND").orNull
                 ?: when {
@@ -619,7 +619,7 @@ tasks.withType<JavaExec>().configureEach {
             }
             detectCursorSize()?.let { size ->
                 environment("XCURSOR_SIZE", size)
-                environment("METROLIST_CURSOR_CONFIGURED", "1")
+                environment("NOCTONE_CURSOR_CONFIGURED", "1")
             }
         }
     }
@@ -820,9 +820,9 @@ compose.desktop {
                 "-Dorg.slf4j.simpleLogger.log.org.freedesktop.dbus=warn",
                 "-XX:ErrorFile=${
                     when (platform) {
-                        "linux" -> "\$METROLIST_JVM_ERROR_FILE"
-                        "win" -> "\$USERPROFILE/.local/state/metrolist/logs/hs_err_pid%p.log"
-                        else -> "\$HOME/.local/state/metrolist/logs/hs_err_pid%p.log"
+                        "linux" -> "\$NOCTONE_JVM_ERROR_FILE"
+                        "win" -> "\$USERPROFILE/.local/state/noctone/logs/hs_err_pid%p.log"
+                        else -> "\$HOME/.local/state/noctone/logs/hs_err_pid%p.log"
                     }
                 }",
             ) + desktopModuleJvmArgs + desktopMemoryJvmArgs
@@ -906,6 +906,7 @@ compose.desktop {
                                 <string>Noctone URL</string>
                                 <key>CFBundleURLSchemes</key>
                                 <array>
+                                    <string>noctone</string>
                                     <string>metrolist</string>
                                     <string>metrolist-auth</string>
                                 </array>
@@ -925,7 +926,7 @@ val cdsCache =
     when (platform) {
         "win" -> "\$LOCALAPPDATA/Noctone/cache"
         "mac" -> "\$HOME/Library/Caches/com.noctone.desktop"
-        else -> "\$METROLIST_CDS_CACHE"
+        else -> "\$NOCTONE_CDS_CACHE"
     }
 // Compose assigns launcherJvmArgs while registering its tasks after project evaluation.
 afterEvaluate {

@@ -21,7 +21,7 @@ class DeviceDiscoveryCpuMeasurementTest {
     @Test
     fun measureIdleDiscovery() {
         // Opt in locally. This opens real multicast sockets and takes about a minute.
-        assumeTrue(System.getenv("METROLIST_MEASURE_DISCOVERY") == "1")
+        assumeTrue(System.getenv("NOCTONE_MEASURE_DISCOVERY") == "1")
         println("mDNS addresses: ${deviceConnectLanAddresses().map { it.hostAddress }}")
         println("mDNS selected addresses: ${desktopDeviceConnectDiscoveryAddresses().map { it.hostAddress }}")
         measure("off")

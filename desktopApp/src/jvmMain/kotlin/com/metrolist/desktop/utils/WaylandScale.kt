@@ -143,7 +143,7 @@ object WaylandScale {
     ): Boolean {
         if (properties.getProperty("metrolist.useWayland") == "false") return false
         if (properties.getProperty("metrolist.useWakefield") == "false") return false
-        if (environment["METROLIST_USE_WAYLAND"] == "0" || environment["METROLIST_USE_WAKEFIELD"] == "0") return false
+        if (environment["NOCTONE_USE_WAYLAND"] == "0" || environment["NOCTONE_USE_WAKEFIELD"] == "0") return false
         return waylandDisplayAvailable
     }
 
@@ -155,11 +155,11 @@ object WaylandScale {
         environment: MutableMap<String, String>,
         resetWaylandFallback: Boolean,
     ) {
-        environment.remove("METROLIST_WAYLAND_SUPERVISOR_PID")
-        environment.remove("METROLIST_WAYLAND_ATTEMPT_FILE")
+        environment.remove("NOCTONE_WAYLAND_SUPERVISOR_PID")
+        environment.remove("NOCTONE_WAYLAND_ATTEMPT_FILE")
         if (resetWaylandFallback) {
-            environment.remove("METROLIST_WAYLAND_FALLBACK")?.let { original ->
-                if (original.isEmpty()) environment.remove("METROLIST_USE_WAYLAND") else environment["METROLIST_USE_WAYLAND"] = original
+            environment.remove("NOCTONE_WAYLAND_FALLBACK")?.let { original ->
+                if (original.isEmpty()) environment.remove("NOCTONE_USE_WAYLAND") else environment["NOCTONE_USE_WAYLAND"] = original
             }
         }
         if (!gdkBackendOverridden) return
@@ -169,12 +169,12 @@ object WaylandScale {
 
     fun stopLauncherRecovery() {
         if (!hasLauncherSupervisor()) return
-        runCatching { System.getenv("METROLIST_WAYLAND_ATTEMPT_FILE")?.let { File(it).writeText("") } }
+        runCatching { System.getenv("NOCTONE_WAYLAND_ATTEMPT_FILE")?.let { File(it).writeText("") } }
             .onFailure { System.err.println("[WaylandScale] Could not stop launcher recovery: ${it.javaClass.simpleName}") }
     }
 
     fun hasLauncherSupervisor(): Boolean {
-        val supervisorPid = System.getenv("METROLIST_WAYLAND_SUPERVISOR_PID")?.toLongOrNull() ?: return false
+        val supervisorPid = System.getenv("NOCTONE_WAYLAND_SUPERVISOR_PID")?.toLongOrNull() ?: return false
         return ProcessHandle
             .current()
             .parent()
@@ -189,7 +189,7 @@ object WaylandScale {
         // Keep AWT headless so accidental Swing/AWT lookups never attempt an X11 connection.
         System.setProperty("java.awt.headless", "true")
         if (hasLauncherSupervisor()) {
-            System.getenv("METROLIST_WAYLAND_ATTEMPT_FILE")?.let { File(it).writeText("1") }
+            System.getenv("NOCTONE_WAYLAND_ATTEMPT_FILE")?.let { File(it).writeText("1") }
         }
         if (System.getenv("GDK_BACKEND") != "wayland") {
             val previous = System.getenv("GDK_BACKEND")
@@ -231,7 +231,7 @@ object WaylandScale {
     }
 
     private fun forcedScale(): Float? =
-        parseScale(System.getProperty("metrolist.forceScale")) ?: parseScale(System.getenv("METROLIST_FORCE_SCALE"))
+        parseScale(System.getProperty("noctone.forceScale")) ?: parseScale(System.getenv("NOCTONE_FORCE_SCALE"))
 
     fun isWayland(): Boolean {
         val sessionType = System.getenv("XDG_SESSION_TYPE")
@@ -553,7 +553,7 @@ object WaylandScale {
         val needsTheme = environment["XCURSOR_THEME"].isNullOrBlank()
         val needsSize = environment["XCURSOR_SIZE"].isNullOrBlank()
         if (!needsTheme && !needsSize) return null to null
-        val alreadyProbed = environment["METROLIST_CURSOR_CONFIGURED"] == "1"
+        val alreadyProbed = environment["NOCTONE_CURSOR_CONFIGURED"] == "1"
         var theme = if (needsTheme && !alreadyProbed) query("cursor-theme")?.trim()?.removeSurrounding("'") else null
         var size =
             if (needsSize && !alreadyProbed) {

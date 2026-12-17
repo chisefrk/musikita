@@ -13,7 +13,7 @@ import kotlin.test.assertTrue
 object LinuxSecretServiceProbe {
     @JvmStatic
     fun main(args: Array<String>) {
-        val root = File(requireNotNull(System.getenv("METROLIST_CREDENTIAL_TEST_ROOT")))
+        val root = File(requireNotNull(System.getenv("NOCTONE_CREDENTIAL_TEST_ROOT")))
         check(System.getenv("HOME") == root.path)
         check(System.getenv("XDG_DATA_HOME") == File(root, "data").path)
         val file = File(root, "profile/secrets.properties")
@@ -99,7 +99,7 @@ object LinuxSecretServiceProbe {
                 settings.putString("lyricsDeepLApiKey", "fake-tool-recovery")
                 Files.createSymbolicLink(
                     File(root, "without-secret-tool/secret-tool").toPath(),
-                    File(requireNotNull(System.getenv("METROLIST_CREDENTIAL_TEST_SECRET_TOOL"))).toPath(),
+                    File(requireNotNull(System.getenv("NOCTONE_CREDENTIAL_TEST_SECRET_TOOL"))).toPath(),
                 )
                 assertEquals(true, settings.recoverSecrets())
                 assertEquals("SAPISID=fake-cookie", settings.getStringOrNull("innerTubeCookie"))

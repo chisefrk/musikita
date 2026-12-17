@@ -20,7 +20,7 @@ val currentOperatingSystem =
     org.gradle.internal.os.OperatingSystem
         .current()
 val isArm64 =
-    providers.gradleProperty("metrolist.desktop.arch").orElse(System.getProperty("os.arch")).get().lowercase().let {
+    providers.gradleProperty("noctone.desktop.arch").orElse(System.getProperty("os.arch")).get().lowercase().let {
         it.contains("aarch64") || it.contains("arm64")
     }
 val platform =
@@ -88,7 +88,7 @@ abstract class PatchDmgAppearanceTask : DefaultTask() {
     ) {
         val workDir =
             Files
-                .createTempDirectory(dmgFile.parentFile.toPath(), "metrolist-bg-")
+                .createTempDirectory(dmgFile.parentFile.toPath(), "noctone-bg-")
                 .toFile()
         val rwDmg = File(workDir, "writable.dmg")
         val patchedDmg = File(workDir, "patched.dmg")
@@ -133,7 +133,7 @@ abstract class PatchDmgAppearanceTask : DefaultTask() {
                       set icon size of theViewOptions to 128
                       set background picture of theViewOptions to POSIX file "$bgTiffPath"
                       -- Positions match the artwork blob centres (left app, right Applications).
-                      set position of item "Metrolist.app" of targetDisk to {163, 200}
+                      set position of item "Noctone.app" of targetDisk to {163, 200}
                       set position of item "Applications" of targetDisk to {497, 189}
                       update targetDisk without registering applications
                       delay 5
@@ -236,13 +236,13 @@ private class VerifyReleaseDistributableAction(
         check(listOf(baseArchive, windowsBaseArchive).any { it.isFile && it.length() > 0 }) {
             "Release distributable must contain a base CDS archive"
         }
-        val launcherConfig = root.walkTopDown().single { it.name == "Metrolist.cfg" }.readText()
+        val launcherConfig = root.walkTopDown().single { it.name == "Noctone.cfg" }.readText()
         listOf(
             "-Xshare:auto",
             "-XX:+VerifySharedSpaces",
             "-XX:+AutoCreateSharedArchive",
             "-XX:SharedArchiveFile=",
-            "-Dmetrolist.cds.cache=",
+            "-Dnoctone.cds.cache=",
         ).forEach { option ->
             check(launcherConfig.contains("java-options=$option")) { "Release launcher is missing $option" }
         }

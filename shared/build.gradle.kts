@@ -57,7 +57,7 @@ val jdkVendor =
     }
 
 val ffmpegVersion = "8.1.2-1.5.14"
-val cachedFfmpegJar = providers.environmentVariable("METROLIST_FFMPEG_JAR").orNull?.let(::File)
+val cachedFfmpegJar = providers.environmentVariable("NOCTONE_FFMPEG_JAR").orNull?.let(::File)
 val isCi = providers.environmentVariable("CI").orNull == "true"
 val useBytedecoFfmpeg = cachedFfmpegJar == null && !isCi
 val javacppPlatform =
@@ -65,7 +65,7 @@ val javacppPlatform =
         val osName = System.getProperty("os.name").lowercase()
         val osArch =
             providers
-                .gradleProperty("metrolist.desktop.arch")
+                .gradleProperty("noctone.desktop.arch")
                 .orElse(System.getProperty("os.arch"))
                 .get()
                 .lowercase()
@@ -130,12 +130,12 @@ val windowsArm64FfmpegNatives =
             )
             doFirst {
                 environment(
-                    "METROLIST_FFMPEG_JAVA",
+                    "NOCTONE_FFMPEG_JAVA",
                     java
                         .get()
                         .executablePath.asFile.absolutePath,
                 )
-                environment("METROLIST_FFMPEG_CLASSPATH", classpath.asPath)
+                environment("NOCTONE_FFMPEG_CLASSPATH", classpath.asPath)
             }
         }
     }
@@ -144,10 +144,10 @@ val desktopFfmpegNatives =
         // JavaCPP caches natives by JAR name; keep old cached audio libraries out of the new extraction directory.
         val audioSuffix = if (javacppPlatform.startsWith("linux-")) "-system-audio" else ""
         check(cachedFfmpegJar != null || !isCi) {
-            "CI desktop jobs must run the .github/actions/desktop-ffmpeg action before Gradle to set METROLIST_FFMPEG_JAR"
+            "CI desktop jobs must run the .github/actions/desktop-ffmpeg action before Gradle to set NOCTONE_FFMPEG_JAR"
         }
         if (cachedFfmpegJar != null) {
-            check(cachedFfmpegJar.isFile) { "METROLIST_FFMPEG_JAR does not point to a file: $cachedFfmpegJar" }
+            check(cachedFfmpegJar.isFile) { "NOCTONE_FFMPEG_JAR does not point to a file: $cachedFfmpegJar" }
         }
         val cacheSuffix =
             cachedFfmpegJar
@@ -529,10 +529,10 @@ val reflectionFreeTestSuites =
 
 tasks.named<Test>("desktopTest") {
     filter { reflectionFreeTestSuites.forEach(::excludeTestsMatching) }
-    systemProperty("metrolist.test.withoutReflection", "true")
+    systemProperty("noctone.test.withoutReflection", "true")
     systemProperty("io.ktor.development", "true")
     // Track opt-in flags so cached test environments cannot silently enable or skip LAN tests.
-    listOf("METROLIST_MEASURE_DISCOVERY", "METROLIST_TEST_IPV6_DISCOVERY").forEach { flag ->
+    listOf("NOCTONE_MEASURE_DISCOVERY", "NOCTONE_TEST_IPV6_DISCOVERY").forEach { flag ->
         val value = providers.environmentVariable(flag).orElse("0")
         inputs.property(flag, value)
         environment(flag, value.get())
@@ -684,9 +684,9 @@ val generateBuildConfig =
                     (name.contains("package", ignoreCase = true) && !name.contains("Debug", ignoreCase = true)) ||
                     name.contains("Distributable", ignoreCase = true)
             }
-        val metrolistDebugProp =
+        val noctoneDebugProp =
             providers
-                .gradleProperty("metrolist.debug")
+                .gradleProperty("noctone.debug")
                 .orNull
                 ?.toBooleanStrictOrNull()
         val xcodeDebug =
@@ -694,7 +694,7 @@ val generateBuildConfig =
                 .environmentVariable("CONFIGURATION")
                 .orNull
                 ?.let { !it.equals("Release", ignoreCase = true) }
-        val debugValue: Boolean = metrolistDebugProp ?: xcodeDebug ?: !isReleaseTask
+        val debugValue: Boolean = noctoneDebugProp ?: xcodeDebug ?: !isReleaseTask
         val lyprioBaseUrl =
             providers
                 .gradleProperty("LYPRIO_BASE_URL")
@@ -738,7 +738,7 @@ val generateBuildConfig =
         inputs.property("lyprioHmacKey", buildsFoss.map { if (it) "" else lyprioHmacKey })
         val sourceRevision =
             providers
-                .gradleProperty("metrolist.sourceRevision")
+                .gradleProperty("noctone.sourceRevision")
                 .orElse(providers.environmentVariable("GITHUB_SHA"))
                 .map(String::trim)
                 .filter { it.matches(Regex("[0-9a-fA-F]{40}")) }
@@ -748,7 +748,7 @@ val generateBuildConfig =
         inputs.property("sourceRevision", sourceRevision)
         inputs.property("bundledLanguageTags", bundledLanguageTags.joinToString(","))
 
-        inputs.property("debug", buildsFoss.map { metrolistDebugProp ?: xcodeDebug ?: (!it && !isReleaseTask) })
+        inputs.property("debug", buildsFoss.map { noctoneDebugProp ?: xcodeDebug ?: (!it && !isReleaseTask) })
 
         outputs.dir(outputDir)
         outputs.cacheIf { false }
@@ -1102,7 +1102,7 @@ val testServerWithoutReflection =
                 .get()
                 .asFile.absolutePath,
         )
-        systemProperty("metrolist.test.withoutReflection", "true")
+        systemProperty("noctone.test.withoutReflection", "true")
         systemProperty("io.ktor.development", "true")
         filter {
             reflectionFreeTestSuites.forEach(::includeTestsMatching)

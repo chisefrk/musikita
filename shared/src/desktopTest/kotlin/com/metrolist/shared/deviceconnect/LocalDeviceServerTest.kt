@@ -23,7 +23,7 @@ import kotlin.time.Duration.Companion.milliseconds
 class LocalDeviceServerTest {
     @BeforeTest
     fun verifyReflectionFreeRuntime() {
-        if (System.getProperty("metrolist.test.withoutReflection") == "true") {
+        if (System.getProperty("noctone.test.withoutReflection") == "true") {
             assertFailsWith<ClassNotFoundException> {
                 Class.forName("kotlin.reflect.jvm.internal.ReflectionFactoryImpl")
             }

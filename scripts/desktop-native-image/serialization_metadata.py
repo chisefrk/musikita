@@ -12,7 +12,7 @@ SERIALIZABLE = 'Lkotlinx/serialization/Serializable;'
 POLYMORPHIC = 'Lkotlinx/serialization/Polymorphic;'
 NAMED_COMPANION = 'Lkotlinx/serialization/internal/NamedCompanion;'
 PROTOBUF_LITE_MESSAGE = 'com/google/protobuf/GeneratedMessageLite'
-MANIFEST = 'metrolist-serialization-types.tsv'
+MANIFEST = 'noctone-serialization-types.tsv'
 
 
 class Reader:

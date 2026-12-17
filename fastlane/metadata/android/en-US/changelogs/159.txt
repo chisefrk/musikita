@@ -1,0 +1,4 @@
+v8.0.0
+Noctone brand cleanup across every surface and language.
+Backups and desktop data move to Noctone folders with automatic migration.
+Play-all button now uses the Moonlight surface with a lime play accent.

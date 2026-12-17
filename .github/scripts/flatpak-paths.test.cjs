@@ -28,7 +28,7 @@ test('changed paths use NUL separators', () => {
 });
 
 test('moving a manifest outside flatpak still runs validation', t => {
-  const root = mkdtempSync(join(tmpdir(), 'metrolist-flatpak-'));
+  const root = mkdtempSync(join(tmpdir(), 'noctone-flatpak-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));
   const git = args => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8' }).trim();
   git(['init', '--quiet']);

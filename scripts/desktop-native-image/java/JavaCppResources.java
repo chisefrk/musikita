@@ -17,7 +17,7 @@ final class JavaCppResources {
     private static final Set<String> NAMES = load();
 
     private static Set<String> load() {
-        try (InputStream input = ClassLoader.getSystemResourceAsStream("metrolist-javacpp-resources.txt")) {
+        try (InputStream input = ClassLoader.getSystemResourceAsStream("noctone-javacpp-resources.txt")) {
             if (input == null) return null;
             Set<String> names = new HashSet<>();
             try (BufferedReader reader = new BufferedReader(new InputStreamReader(input, StandardCharsets.UTF_8))) {

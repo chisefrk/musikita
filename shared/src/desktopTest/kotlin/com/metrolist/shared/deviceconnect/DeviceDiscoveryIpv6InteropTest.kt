@@ -25,7 +25,7 @@ import kotlin.test.assertTrue
 class DeviceDiscoveryIpv6InteropTest {
     @Test
     fun dualStackControllerAndIpv6OnlyPeerDiscoverEachOther() {
-        assumeTrue(System.getenv("METROLIST_TEST_IPV6_DISCOVERY") == "1")
+        assumeTrue(System.getenv("NOCTONE_TEST_IPV6_DISCOVERY") == "1")
         val addresses = desktopDeviceConnectDiscoveryAddresses()
         assumeTrue("Needs a dual-stack LAN", addresses.any { it is Inet4Address } && addresses.any { it is Inet6Address })
         val ipv6 = addresses.filterIsInstance<Inet6Address>().first()

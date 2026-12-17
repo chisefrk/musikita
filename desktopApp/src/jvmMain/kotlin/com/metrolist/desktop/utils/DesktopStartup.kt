@@ -17,7 +17,7 @@ internal class DesktopStartup {
     var initialized = false
         private set
 
-    private val traceEnabled = System.getenv("METROLIST_STARTUP_TRACE") == "1"
+    private val traceEnabled = System.getenv("NOCTONE_STARTUP_TRACE") == "1"
 
     suspend fun initialize(initialize: suspend () -> Unit) {
         currentCoroutineContext().ensureActive()

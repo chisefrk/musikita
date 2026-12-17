@@ -7,7 +7,7 @@ export SKIKO_WAYLAND="${SKIKO_WAYLAND:-1}"
 # Embedded GTK login windows are X11 children of AWT windows; use Wayland when X11 is absent or native Wayland is requested.
 if [ -n "${WAYLAND_DISPLAY:-}" ] || [ -S "${XDG_RUNTIME_DIR:-}/wayland-0" ]; then has_wayland=1; else has_wayland=0; fi
 if [ -z "${GDK_BACKEND:-}" ]; then
-    if [ "$has_wayland" = "1" ] && { [ "${METROLIST_USE_WAYLAND:-0}" = "1" ] || [ "${METROLIST_USE_WAKEFIELD:-0}" = "1" ]; }; then
+    if [ "$has_wayland" = "1" ] && { [ "${NOCTONE_USE_WAYLAND:-0}" = "1" ] || [ "${NOCTONE_USE_WAKEFIELD:-0}" = "1" ]; }; then
         export GDK_BACKEND=wayland
     elif [ -n "${DISPLAY:-}" ]; then
         export GDK_BACKEND=x11
@@ -80,18 +80,18 @@ if [ -z "$XCURSOR_SIZE" ]; then
 fi
 
 if [ -n "$XCURSOR_SIZE" ]; then
-    export METROLIST_CURSOR_CONFIGURED=1
+    export NOCTONE_CURSOR_CONFIGURED=1
 fi
 
 DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 export NOCTONE_DESKTOP_LAUNCHER="$DIR/Noctone"
 # Supervise Wayland so Java exceptions and native process failures can retry once through XWayland.
-if [ "$has_wayland" = "1" ] && [ "${METROLIST_USE_WAYLAND:-}" != "0" ] &&
-    [ "${METROLIST_USE_WAKEFIELD:-}" != "0" ] &&
+if [ "$has_wayland" = "1" ] && [ "${NOCTONE_USE_WAYLAND:-}" != "0" ] &&
+    [ "${NOCTONE_USE_WAKEFIELD:-}" != "0" ] &&
     { [ -n "${DISPLAY:-}" ] || [ -f "${XDG_RUNTIME_DIR:-}/x11-display" ]; }; then
     attempt_file="$(mktemp "${TMPDIR:-/tmp}/noctone-wayland.XXXXXX")" || exec "$DIR/../lib/native/Noctone" "$@"
-    export METROLIST_WAYLAND_SUPERVISOR_PID="$$"
-    export METROLIST_WAYLAND_ATTEMPT_FILE="$attempt_file"
+    export NOCTONE_WAYLAND_SUPERVISOR_PID="$$"
+    export NOCTONE_WAYLAND_ATTEMPT_FILE="$attempt_file"
     trap 'rm -f -- "$attempt_file"' EXIT
     (
         # Reset SIGINT for the background process and its restarts. Ubuntu ships GNU env as gnuenv.
@@ -112,9 +112,9 @@ if [ "$has_wayland" = "1" ] && [ "${METROLIST_USE_WAYLAND:-}" != "0" ] &&
     case "$status" in 129|130|137|143) exit "$status" ;; esac
     if [ "$status" -ne 0 ] && [ -s "$attempt_file" ]; then
         printf '%s\n' 'Noctone Wayland failed, retrying with XWayland' >&2
-        export METROLIST_WAYLAND_FALLBACK="${METROLIST_USE_WAYLAND-}"
-        export METROLIST_USE_WAYLAND=0 GDK_BACKEND=x11
-        unset METROLIST_WAYLAND_SUPERVISOR_PID METROLIST_WAYLAND_ATTEMPT_FILE
+        export NOCTONE_WAYLAND_FALLBACK="${NOCTONE_USE_WAYLAND-}"
+        export NOCTONE_USE_WAYLAND=0 GDK_BACKEND=x11
+        unset NOCTONE_WAYLAND_SUPERVISOR_PID NOCTONE_WAYLAND_ATTEMPT_FILE
         rm -f -- "$attempt_file"
         trap - EXIT TERM INT HUP
         exec "$DIR/../lib/native/Noctone" "$@"

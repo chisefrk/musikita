@@ -1,14 +1,14 @@
 //
 // Config.xcconfig
-// Metrolist iOS App Scaffold Configuration
+// Noctone iOS App Scaffold Configuration
 //
 
-PRODUCT_NAME = Metrolist
+PRODUCT_NAME = Noctone
 PRODUCT_BUNDLE_IDENTIFIER = com.metrolist.MetrolistApp
-METROLIST_APP_GROUP_ID = group.com.metrolist.MetrolistApp
+NOCTONE_APP_GROUP_ID = group.com.metrolist.MetrolistApp
 CODE_SIGN_ENTITLEMENTS = Configuration/iosApp.entitlements
 INFOPLIST_PREPROCESS = YES
-INFOPLIST_PREFIX_HEADER = $(DERIVED_FILE_DIR)/MetrolistVersion.h
+INFOPLIST_PREFIX_HEADER = $(DERIVED_FILE_DIR)/NoctoneVersion.h
 SWIFT_VERSION = 5.9
 SWIFT_STRICT_CONCURRENCY = complete
 IPHONEOS_DEPLOYMENT_TARGET = 15.0

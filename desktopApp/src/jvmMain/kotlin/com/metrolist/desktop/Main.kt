@@ -933,7 +933,7 @@ private fun retryWithXWayland(error: Throwable) {
                 System.getenv("XDG_RUNTIME_DIR")?.let { File(it, "x11-display").isFile } == true
         if (!hasX11Display || !waylandFallbackAttempted.compareAndSet(false, true)) return
         System.err.println("[Main] Wayland failed, retrying with XWayland: ${error.javaClass.simpleName}")
-        val recordedWaylandAttempt = System.getenv("METROLIST_WAYLAND_ATTEMPT_FILE")?.let { File(it).length() > 0 } == true
+        val recordedWaylandAttempt = System.getenv("NOCTONE_WAYLAND_ATTEMPT_FILE")?.let { File(it).length() > 0 } == true
         if (WaylandScale.hasLauncherSupervisor() && recordedWaylandAttempt) {
             // Let the launcher keep ownership of the replacement process and terminal signals.
             DesktopCrashRecovery.saveRecoveredFailure(error)
@@ -942,8 +942,8 @@ private fun retryWithXWayland(error: Throwable) {
         val result =
             runCatching {
                 val builder = ProcessBuilder(desktopRestartCommand()).prepareDesktopRelaunch(resetWaylandFallback = false)
-                builder.environment()["METROLIST_WAYLAND_FALLBACK"] = builder.environment()["METROLIST_USE_WAYLAND"].orEmpty()
-                builder.environment()["METROLIST_USE_WAYLAND"] = "0"
+                builder.environment()["NOCTONE_WAYLAND_FALLBACK"] = builder.environment()["NOCTONE_USE_WAYLAND"].orEmpty()
+                builder.environment()["NOCTONE_USE_WAYLAND"] = "0"
                 builder.environment()["GDK_BACKEND"] = "x11"
                 DesktopSingleInstance.release()
                 builder.inheritIO().start()

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Opt-in real Secret Service regression probe; never opens Metrolist or the user's keyring.
+"""Opt-in real Secret Service regression probe; never opens Noctone or the user's keyring.
 
 Compile desktop tests and supply their runtime classpath via --classpath-file.
 Probes use synthetic credentials, including one JVM kept alive across a service restart.
@@ -47,14 +47,14 @@ def serve_secret_portal():
         descriptor, options = parameters.unpack()
         fd = invocation.get_message().get_unix_fd_list().get(descriptor)
         try:
-            os.write(fd, b"isolated-metrolist-portal-secret!".ljust(64, b"x"))
+            os.write(fd, b"isolated-noctone-portal-secret!".ljust(64, b"x"))
         finally:
             os.close(fd)
         handle = "/org/freedesktop/portal/desktop/request/" + sender[1:].replace(".", "_") + "/" + options["handle_token"]
         invocation.return_value(GLib.Variant("(o)", (handle,)))
 
         def respond():
-            denied = (Path(os.environ["METROLIST_CREDENTIAL_TEST_ROOT"]) / "deny-portal").exists()
+            denied = (Path(os.environ["NOCTONE_CREDENTIAL_TEST_ROOT"]) / "deny-portal").exists()
             connection.emit_signal(sender, handle, "org.freedesktop.portal.Request", "Response",
                                    GLib.Variant("(ua{sv})", (2 if denied else 0, {})))
             return False
@@ -73,7 +73,7 @@ def run_portal_session(classpath, java, root):
     from gi.repository import Gio, GLib
     connection = Gio.bus_get_sync(Gio.BusType.SESSION, None)
     # libsecret uses the same portal-selection condition for Flatpak and Snap.
-    env = dict(os.environ, SNAP_NAME="metrolist-credential-probe", SECRET_BACKEND="service")
+    env = dict(os.environ, SNAP_NAME="noctone-credential-probe", SECRET_BACKEND="service")
 
     def probe(mode, *values):
         subprocess.run([java, "-Djava.util.prefs.userRoot=" + str(root / "prefs"), "-cp", classpath,
@@ -267,20 +267,20 @@ def run_session(classpath, java, root):
         "org.freedesktop.secrets", "/org/freedesktop/secrets", "org.freedesktop.Secret.Service", "SetAlias",
         GLib.Variant("(so)", ("default", collection)), None, Gio.DBusCallFlags.NONE, 5000, None,
     )
-    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.noctone.desktop",
-        "schema", "metrolist-settings", "account", "desktop-secrets", input="#Metrolist desktop secrets")
+    run("secret-tool", "store", "--label=Noctone Desktop Secrets", "service", "com.noctone.desktop",
+        "schema", "metrolist-settings", "account", "desktop-secrets", input="#Noctone desktop secrets")
     probe("duplicate-keyrings")
     probe("recovered", "innerTubeCookie=SAPISID=last-login", "lyricsDeepLApiKey=fake-duplicate-keyrings",
           "lastFmSession=lastfm-while-service-absent", "discordAccessToken=fake-discord")
-    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.noctone.desktop",
+    run("secret-tool", "store", "--label=Noctone Desktop Secrets", "service", "com.noctone.desktop",
         "schema", "metrolist-settings", "account", "desktop-secrets", input="innerTubeCookie=SAPISID=stale-duplicate")
     probe("clear-duplicates")
     probe("cleared")
 
     run("secret-tool", "clear", "service", "com.noctone.desktop", "schema", "metrolist-settings",
         "account", "desktop-secrets")
-    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.noctone.desktop",
-        "schema", "metrolist-settings", "account", "desktop-secrets", input="#Metrolist desktop secrets")
+    run("secret-tool", "store", "--label=Noctone Desktop Secrets", "service", "com.noctone.desktop",
+        "schema", "metrolist-settings", "account", "desktop-secrets", input="#Noctone desktop secrets")
     lock()
     probe("default-keyring")
     probe("recovered", "lyricsDeepLApiKey=fake-default-keyring")
@@ -406,7 +406,7 @@ def main():
     classpath = args.classpath_file.resolve().read_text().strip()
     java = str(Path(args.java).resolve())
     if args.inside_session:
-        root = Path(os.environ["METROLIST_CREDENTIAL_TEST_ROOT"])
+        root = Path(os.environ["NOCTONE_CREDENTIAL_TEST_ROOT"])
         assert Path(os.environ["HOME"]) == root
         if args.portal_session:
             run_portal_session(classpath, java, root)
@@ -427,7 +427,7 @@ def main():
         env = dict(os.environ, HOME=directory, XDG_CONFIG_HOME=str(root / "config"),
                    XDG_DATA_HOME=str(root / "data"), XDG_STATE_HOME=str(root / "state"),
                    XDG_RUNTIME_DIR=str(root / "run"), GNOME_KEYRING_CONTROL=str(root / "control"),
-                   METROLIST_CREDENTIAL_TEST_ROOT=directory, METROLIST_CREDENTIAL_TEST_SECRET_TOOL=shutil.which("secret-tool"),
+                   NOCTONE_CREDENTIAL_TEST_ROOT=directory, NOCTONE_CREDENTIAL_TEST_SECRET_TOOL=shutil.which("secret-tool"),
                    DISPLAY="", WAYLAND_DISPLAY="")
         subprocess.run(
             ["dbus-run-session", "--config-file=" + str(config), "--", sys.executable,
