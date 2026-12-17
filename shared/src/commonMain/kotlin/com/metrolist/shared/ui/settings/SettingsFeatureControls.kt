@@ -64,6 +64,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
@@ -76,6 +77,9 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
+import com.metrolist.shared.ui.theme.MusikitaClay
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
 import com.metrolist.shared.api.artwork.CanvasContentSource
 import com.metrolist.shared.api.artwork.isEnabled
 import com.metrolist.shared.generated.resources.*
@@ -228,7 +232,7 @@ internal fun LyricsProviderOrderSetting() {
             key(provider) {
                 val label = lyricsProviderLabel(provider)
                 ReorderableItem {
-                    Column(Modifier.background(MaterialTheme.colorScheme.settingsRowContainerColor())) {
+                    Column(Modifier.musikitaClay(RectangleShape, MusikitaClayVariant.SOFT, elevation = 2.dp)) {
                         Row(
                             modifier = Modifier.fillMaxWidth().heightIn(min = 72.dp).padding(horizontal = 16.dp, vertical = 10.dp),
                             verticalAlignment = Alignment.CenterVertically,
@@ -639,8 +643,7 @@ fun SettingsMainSwitch(
             modifier
                 .fillMaxWidth()
                 .height(height)
-                .clip(CircleShape)
-                .background(if (checked) colors.primaryContainer else colors.settingsRowContainerColor())
+                .musikitaClay(CircleShape, if (checked) MusikitaClayVariant.LIME else MusikitaClayVariant.SOFT, elevation = 6.dp)
                 .focusOutline(CircleShape)
                 .toggleable(
                     value = checked,
@@ -662,7 +665,7 @@ fun SettingsMainSwitch(
             maxLines = 1,
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.Medium,
-            color = (if (checked) colors.onPrimaryContainer else colors.onSurface).copy(alpha = if (enabled) 1f else 0.38f),
+            color = (if (checked) MusikitaClay.OnLime else colors.onSurface).copy(alpha = if (enabled) 1f else 0.38f),
         )
         ExpressiveSwitch(
             checked = checked,
