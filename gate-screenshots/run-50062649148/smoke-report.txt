@@ -1,0 +1,21 @@
+# Smoke test playback (emulator)
+
+Tapped the first home card and waited 10s; screenshots captured.
+
+## media_session (state lines)
+state=null
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=469655, actions=3145725, custom actions=[Action:mName='Tambahkan ke favorit, mIcon=2131230968, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mode ulangi nonaktif, mIcon=2131230975, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Acak, mIcon=2131231088, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mulai radio, mIcon=2131230973, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Tambah ke playlist, mIcon=2131230971, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=Masuk ke YouTube Music}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=39781, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=39815, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=41269, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=41565, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=43694, actions=2616839, custom actions=[], active item id=-1, error=null}
+
+## logcat playback lines
+(none matched)
+
+## Limits (honest)
+Emulator is x86_64; libopus ships ARM-only, so opus streams cannot
+decode here and a playback failure on the emulator does not prove
+failure on an ARM phone. Network/InnerTube availability on the
+runner also bounds what this smoke test can show.

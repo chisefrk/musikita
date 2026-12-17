@@ -1,0 +1,17 @@
+# Install-over proof v5 -> v7
+install v5 attempt 1: rc=1 Performing Streamed Install / adb: failed to install old.apk: cmd: Failure calling service package: Broken pipe (32)
+install v5 attempt 2: rc=0 Performing Streamed Install / Success
+install previous build: True
+v5 onboarding completed: True
+version after v5 install: 5.0.0
+recorded switch state on v5 (before=False, after=True)
+PASS data recorded on v5: True
+install v7 attempt 1: rc=0 Performing Streamed Install / Success
+install-over v7: True
+version after install-over: 8.0.0
+PASS version is 7.0.0: False
+PASS onboarding not repeated: True
+PASS home reached after upgrade: True
+PASS switch choice retained: True (v5=True, v7=True)
+PASS alt icon alias resolvable after toggle: True
+PASS choice retained after icon toggle both ways: True (after=True)
