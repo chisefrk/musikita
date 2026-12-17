@@ -424,7 +424,7 @@ def main():
     # About / license surface.
     ensure_home()
     if open_settings() or (ensure_home() and open_settings()):
-        c, label = find_scrolling(ABOUT)
+        c, label = find_scrolling(ABOUT, tries=9)
         if c:
             tap(c, label)
             shot(f"{step:02d}-about.png")
