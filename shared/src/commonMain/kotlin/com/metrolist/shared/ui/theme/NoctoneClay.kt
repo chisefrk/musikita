@@ -20,6 +20,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Outline
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.drawscope.Stroke
 import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.noctone_mark
 import org.jetbrains.compose.resources.painterResource
