@@ -344,9 +344,9 @@ def main():
                     tap(c, label)
             time.sleep(3)
             # Reopen Appearance from the top so the recorded switch row is
-            # on screen again before reading its state.
-            back()
-            back()
+            # on screen again before reading its state. Applying an icon
+            # alias can restart the app process, so relaunch first.
+            launch()
             after = None
             if open_settings_appearance():
                 for _ in range(3):

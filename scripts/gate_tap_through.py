@@ -422,7 +422,8 @@ def main():
         f"{'captured' if played else 'not captured (no card found)'}."
     )
     # About / license surface.
-    if open_settings():
+    ensure_home()
+    if open_settings() or (ensure_home() and open_settings()):
         c, label = find_scrolling(ABOUT)
         if c:
             tap(c, label)
