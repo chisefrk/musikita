@@ -113,8 +113,16 @@ def swipe_up():
 
 
 def launch():
-    sh("adb", "shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(20)
+    for attempt in range(3):
+        sh("adb", "shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+        time.sleep(15)
+        out = sh("adb", "shell", "dumpsys", "activity", "activities")
+        if PKG in out.stdout and "topResumedActivity" in out.stdout:
+            top = [ln for ln in out.stdout.splitlines() if "topResumedActivity" in ln]
+            if any(PKG in ln for ln in top):
+                return True
+        print(f"launch attempt {attempt + 1}: app not foreground yet")
+    return False
 
 
 def set_locale():
@@ -146,11 +154,18 @@ def install(apk, what):
 
 
 def complete_onboarding():
-    for _ in range(16):
+    misses = 0
+    for _ in range(24):
         root = dump()
         lab = labels_of(root)
         if "beranda" in lab and "koleksi" in lab:
             return True
+        if "isn't responding" in lab:
+            c, label = find(root, ["wait", "tunggu"], clickable_only=False)
+            if c:
+                tap(c, "anr-wait")
+                time.sleep(10)
+                continue
         # Permission steps: prefer deny / Tidak (skip); Ya loops after a denial.
         c, label = find(root, ["don't allow", "dont allow", "jangan izinkan", "deny", "tolak"])
         if c is None:
@@ -160,9 +175,17 @@ def complete_onboarding():
         if c is None:
             c, label = find(root, ADVANCE)
         if c is None:
-            return "beranda" in lab
+            misses += 1
+            print(f"onboarding: no button found (miss {misses})")
+            if misses % 3 == 0:
+                launch()
+            else:
+                time.sleep(6)
+            continue
+        misses = 0
         tap(c, label)
-    return False
+    root = dump()
+    return "beranda" in labels_of(root)
 
 
 def open_settings_appearance():

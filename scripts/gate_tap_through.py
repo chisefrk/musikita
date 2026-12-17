@@ -403,6 +403,9 @@ def main():
             root = dump()
             lab = labels_of(root)
             if "jeda" in lab or "pause" in lab or "putar" in lab or "berikutnya" in lab:
+                # Expand the mini-player into the full player surface.
+                tap((420, 2040), "mini-player-bar")
+                time.sleep(5)
                 shot(f"{step:02d}-player-expanded.png")
                 step += 1
                 back()
@@ -429,7 +432,11 @@ def main():
             shot(f"{step:02d}-about-license.png")
             step += 1
             back()
-        # Icon picker surface.
+        # Icon picker surface. The settings list is scrolled to About at
+        # the bottom; return to its top before looking for Appearance.
+        for _ in range(3):
+            sh("adb", "shell", "input", "swipe", "540", "700", "540", "1800", "300")
+            time.sleep(1)
         c, label = find_scrolling(APPEARANCE)
         if c:
             tap(c, label)
