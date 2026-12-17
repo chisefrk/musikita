@@ -16,9 +16,9 @@ PKG = "com.chisefrk.musikita"
 
 # Buttons that advance onboarding, in priority order (EN + ID).
 ADVANCE = [
-    "get started", "start listening", "continue", "next", "finish setup",
-    "finish", "done", "skip", "mulai", "lanjut", "lanjutkan", "berikutnya",
-    "selesai", "lewati", "ok",
+    "mulai penyiapan", "get started", "start listening", "continue", "next",
+    "finish setup", "finish", "done", "skip", "mulai", "lanjut", "lanjutkan",
+    "berikutnya", "selesai", "lewati", "ya", "tidak", "yes", "no", "ok",
 ]
 # Permission dialogs: decline is enough to proceed.
 PERMISSION = ["don't allow", "dont allow", "deny", "jangan izinkan", "tolak", "allow", "izinkan"]
@@ -62,17 +62,29 @@ def center(bounds):
 
 
 def find(root, needles, clickable_only=True):
-    """Return tap center of first node whose text/desc matches a needle."""
+    """Return tap center of first short-labelled node matching a needle.
+
+    Matching is whole-word based so 'ok' never matches inside 'cookie',
+    and long body text never counts as a button label.
+    """
+    parents = {child: parent for parent in root.iter() for child in parent}
     for needle in needles:
-        for a in nodes(root):
+        pat = re.compile(r"(?<![a-z])" + re.escape(needle) + r"(?![a-z])")
+        for el in root.iter("node"):
+            a = el.attrib
             text = (a.get("text") or "").strip().lower()
             desc = (a.get("content-desc") or "").strip().lower()
-            if clickable_only and a.get("clickable") != "true" and a.get("enabled") != "true":
-                continue
-            if needle == text or needle == desc or needle in text or needle in desc:
-                c = center(a.get("bounds"))
-                if c:
-                    return c, (a.get("text") or a.get("content-desc") or needle)
+            for label in (text, desc):
+                if label and len(label) <= 40 and pat.search(label):
+                    target = el
+                    if clickable_only:
+                        while target is not None and target.attrib.get("clickable") != "true":
+                            target = parents.get(target)
+                    if target is None:
+                        continue
+                    c = center(target.attrib.get("bounds"))
+                    if c:
+                        return c, (a.get("text") or a.get("content-desc") or needle)
     return None, None
 
 
