@@ -1,0 +1,429 @@
+--------- beginning of main
+12-17 05:37:28.255   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:28.255   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:28.255   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:28.256  1506  1703 I A       : NGA enabled in interactor.
+12-17 05:37:28.256  1506  1703 I A       : (REDACTED) Nga state changed to %s
+12-17 05:37:28.256  1506  1703 I A       : (REDACTED) isTngActive=%s
+--------- beginning of system
+12-17 05:37:28.256   565   565 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-17 05:37:28.258  1441  3791 I A       : Initializing all components
+12-17 05:37:28.258  1441  1716 I A       : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-17 05:37:28.259  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.260  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.261  1441  1716 I A       : (REDACTED) Setting session to type: %s
+12-17 05:37:28.261  1441  1704 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:28.261  1441  1704 I A       : (REDACTED) State changed: %s => %s by %s and %s with %s
+12-17 05:37:28.261  1441  1704 I A       : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+12-17 05:37:28.262  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.262  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.262  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.262  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.262  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.262  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.262  1441  1716 I A       : (REDACTED) setNavBarVisible: %s
+12-17 05:37:28.263  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.263  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.263  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.263  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.263  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.263  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:28.264  1441  1716 I A       : (REDACTED) on opa visibility changed %s
+12-17 05:37:28.264  1441  1716 I A       : (REDACTED) on opa visibility changed %s
+12-17 05:37:28.264  1441  1716 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:28.265  1441  1704 I A       : (REDACTED) onActiveStateChangeEvent: %s => %s
+12-17 05:37:28.265  1441  1704 I A       : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+12-17 05:37:28.265  1441  1704 I NgaEntryPointEventSendr: setupConnection
+12-17 05:37:28.267  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-17 05:37:28.267  1441  1704 I NgaEntryPointEventSendr: onServiceConnected
+12-17 05:37:28.267  1506  1517 I A       : Calling beginBinderSession().
+12-17 05:37:28.267  1506  1517 I A       : beginBinderSession(): calling binder
+12-17 05:37:28.268  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-17 05:37:28.268  1441  1704 I A       : (REDACTED) stopListening(%s, %s)
+12-17 05:37:28.269  1441  1716 I A       : Initialize
+12-17 05:37:28.270   565  1991 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-17 05:37:28.271  1441  1716 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:28.271  1441  1704 I INV.SystemUI: showGestureNav
+12-17 05:37:28.271  1441  1704 I INV.SystemUI: (REDACTED) setUiHints(hints = %s)
+12-17 05:37:28.273  1441  1704 I A       : Successfully initialized all components
+12-17 05:37:28.274  1441  1716 I INV.SystemUI: setUiHints: finished successfully
+12-17 05:37:28.276  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s (%s)
+12-17 05:37:28.276  1506  2103 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-17 05:37:28.276  1506  3229 I PBSessionCacheImpl: (REDACTED) Deleted sessionId[%d] from persistence.
+12-17 05:37:28.278  1506  2103 W SearchServiceCore: Abort, client detached.
+12-17 05:37:28.598   565   598 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:30.204  1429  1429 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 05:37:30.204   565  1082 D OomAdjuster: Not killing cached processes
+12-17 05:37:33.147  4508  4508 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 05:37:33.147  4508  4508 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 05:37:33.160   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 05:37:33.160  4508  4509 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+12-17 05:37:33.297     0     0 I servicemanager: Caller(pid=4508,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-17 05:37:33.364  1441  1601 I BistoHotwordHelper: (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-17 05:37:33.467  4510  4510 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 05:37:33.469  4510  4510 I AndroidRuntime: Using default boot image
+12-17 05:37:33.469  4510  4510 I AndroidRuntime: Leaving lock profiling enabled
+12-17 05:37:33.471  4510  4510 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 05:37:33.471  4510  4510 I app_process: Using CollectorTypeCMC GC.
+12-17 05:37:33.518  4510  4510 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 05:37:33.520  1428  1786 I IPCThreadState: oneway function results for code 2 on binder at 0x729c5fab9cd0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-17 05:37:33.525  4510  4510 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 05:37:33.525  4510  4510 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+12-17 05:37:33.525  4510  4510 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+12-17 05:37:33.525  4510  4510 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 05:37:33.526  4510  4510 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 05:37:33.527  4510  4510 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 05:37:33.527  4510  4510 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-17 05:37:33.528  4510  4510 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+12-17 05:37:33.528  4510  4510 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+12-17 05:37:33.534   367   367 I netd    : tetherGetStats() -> {[]} <0.25ms>
+12-17 05:37:33.540  4510  4510 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-17 05:37:33.540  4510  4510 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 05:37:33.542  4510  4510 D UiAutomationConnection: Created on user UserHandle{0}
+12-17 05:37:33.542  4510  4510 I UiAutomation: Initialized for user 0 on display 0
+12-17 05:37:33.542  4510  4510 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-17 05:37:33.543   565  1082 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-17 05:37:33.543   565  1082 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-17 05:37:33.543   565  1082 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 05:37:33.544  1428  2093 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 05:37:33.544  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:33.544  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:33.544  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:33.544  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.544  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.544  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:33.544  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:33.544  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:33.544  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:33.544  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.544  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.544  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:33.544  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 05:37:33.544  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 05:37:33.544   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.544   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.544   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.545   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 05:37:33.545  4510  4522 V UiAutomation: Init UiAutomation@a226f4[id=13, displayId=0, flags=0]
+12-17 05:37:33.545   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.545   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.545   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.545   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.548   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.549   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.549   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.549   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.549   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.549   565   565 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-17 05:37:33.551  1428  2093 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 05:37:33.551   565  1993 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 05:37:33.551  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:33.551  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:33.551  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:33.551  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.551  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.552  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:33.552  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:33.552  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:33.552  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:33.552  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.552  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:33.552  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:33.552  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 05:37:33.553   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 05:37:33.553  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 05:37:33.554  1506  1703 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 05:37:33.554  1506  1703 I A       : (REDACTED) Nga state changed to %s
+12-17 05:37:33.555  1506  1703 I A       : (REDACTED) isTngActive=%s
+12-17 05:37:33.557  1441  1704 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:33.557  1441  1704 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:33.557  1441  1704 I A       : Unsubscribed to apa or classic variant change.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:33.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.555  4510  4510 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+12-17 05:37:34.556  1428  2378 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 05:37:34.556   565  1082 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 05:37:34.556   565  1082 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-17 05:37:34.557  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:34.557  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:34.557  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:34.557  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:34.557   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.557   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.557   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.557  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:34.557   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.558  4510  4510 D AndroidRuntime: Shutting down VM
+12-17 05:37:34.558  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:34.558  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:34.558   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.558   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.558   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.558   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.559   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.559   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.559   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.559  1506  1734 I A       : NGA enabled in interactor.
+12-17 05:37:34.559  1506  1734 I A       : (REDACTED) Nga state changed to %s
+12-17 05:37:34.559  1506  1734 I A       : (REDACTED) isTngActive=%s
+12-17 05:37:34.560   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:34.560  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:34.560  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:34.560  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:34.560   565   565 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-17 05:37:34.561  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:34.561  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:34.562  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 05:37:34.563  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 05:37:34.563   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 05:37:34.564  1441  1704 I A       : (REDACTED) on opa visibility changed %s
+12-17 05:37:34.564  1441  2461 I A       : Initializing all components
+12-17 05:37:34.564  1441  1704 I A       : (REDACTED) on opa visibility changed %s
+12-17 05:37:34.564  1441  1716 I A       : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-17 05:37:34.564  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.564  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.564  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.564  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.564  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 I A       : (REDACTED) Setting session to type: %s
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 I A       : (REDACTED) setNavBarVisible: %s
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:34.565  1441  1704 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:34.565  1441  1704 I A       : (REDACTED) State changed: %s => %s by %s and %s with %s
+12-17 05:37:34.565  1441  1704 I A       : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+12-17 05:37:34.565  1441  1716 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:34.565  1441  1704 I A       : (REDACTED) onActiveStateChangeEvent: %s => %s
+12-17 05:37:34.565  1441  1704 I A       : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+12-17 05:37:34.566  1441  1704 I A       : (REDACTED) stopListening(%s, %s)
+12-17 05:37:34.568  1441  1716 I A       : Initialize
+12-17 05:37:34.568  1441  1704 I NgaEntryPointEventSendr: setupConnection
+12-17 05:37:34.569  1441  1716 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:34.571  1441  1716 I INV.SystemUI: showGestureNav
+12-17 05:37:34.571  1441  1716 I INV.SystemUI: (REDACTED) setUiHints(hints = %s)
+12-17 05:37:34.571  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-17 05:37:34.571  1441  1704 I NgaEntryPointEventSendr: onServiceConnected
+12-17 05:37:34.571  1506  1517 I A       : Calling beginBinderSession().
+12-17 05:37:34.571  1506  1517 I A       : beginBinderSession(): calling binder
+12-17 05:37:34.571  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-17 05:37:34.572  1441  1704 I A       : Successfully initialized all components
+12-17 05:37:34.573   565  1993 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-17 05:37:34.575  1441  1716 I INV.SystemUI: setUiHints: finished successfully
+12-17 05:37:34.578  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s (%s)
+12-17 05:37:34.586  1506  3229 I PBSessionCacheImpl: (REDACTED) Deleted sessionId[%d] from persistence.
+12-17 05:37:34.589  1506  2103 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-17 05:37:34.593  1506  2103 W SearchServiceCore: Abort, client detached.
+12-17 05:37:35.457  4529  4529 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-17 05:37:35.457  4529  4529 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-17 05:37:35.471   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 05:37:35.472  4529  4530 I Gralloc4: mapper 4.x is not supported
+12-17 05:37:35.607     0     0 I servicemanager: Caller(pid=4529,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-17 05:37:35.773  4531  4531 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 05:37:35.776  4531  4531 I AndroidRuntime: Using default boot image
+12-17 05:37:35.776  4531  4531 I AndroidRuntime: Leaving lock profiling enabled
+12-17 05:37:35.777  4531  4531 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 05:37:35.778  4531  4531 I app_process: Using CollectorTypeCMC GC.
+12-17 05:37:35.824  4531  4531 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 05:37:35.830  4531  4531 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 05:37:35.830  4531  4531 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+12-17 05:37:35.831  4531  4531 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+12-17 05:37:35.831  4531  4531 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 05:37:35.832  4531  4531 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 05:37:35.833  4531  4531 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 05:37:35.833  4531  4531 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-17 05:37:35.834  4531  4531 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+12-17 05:37:35.834  4531  4531 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+12-17 05:37:35.846  4531  4531 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-17 05:37:35.846  4531  4531 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 05:37:35.848  4531  4531 D UiAutomationConnection: Created on user UserHandle{0}
+12-17 05:37:35.848  4531  4531 I UiAutomation: Initialized for user 0 on display 0
+12-17 05:37:35.848  4531  4531 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-17 05:37:35.849   565   653 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-17 05:37:35.849   565   653 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-17 05:37:35.850   565   653 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 05:37:35.851   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.851   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.851   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.851   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.851   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.851   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.851   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.851  4531  4543 V UiAutomation: Init UiAutomation@93ad506[id=14, displayId=0, flags=0]
+12-17 05:37:35.852   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.852   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.852   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.852   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.852   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.852   565   565 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-17 05:37:35.854  1506  1743 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 05:37:35.854   565  1993 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.854  1506  1743 I A       : (REDACTED) Nga state changed to %s
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.854   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:35.855  1506  1743 I A       : (REDACTED) isTngActive=%s
+12-17 05:37:35.855  1428  2378 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 05:37:35.855  1428  2378 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 05:37:35.856  1441  1716 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:35.856  1441  1716 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:35.856  1441  1716 I A       : Unsubscribed to apa or classic variant change.
+12-17 05:37:35.857  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:35.858  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:35.858  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:35.858  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.858  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.858  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:35.859  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:35.860  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:35.860  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:35.860  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.860  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.861  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:35.861  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:35.861  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:35.861  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:35.861  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.861  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.861  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:35.861  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:35.864  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:35.864  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:35.864  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.864  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:35.865  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:35.866  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 05:37:35.866  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 05:37:35.866  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 05:37:35.866  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 05:37:35.867   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 05:37:35.867   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 05:37:36.856  4531  4531 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+12-17 05:37:36.857   565   584 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 05:37:36.857   565   584 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-17 05:37:36.857   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.857   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.857   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.858   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.858   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.858   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.858   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.858  4531  4531 D AndroidRuntime: Shutting down VM
+12-17 05:37:36.859  1428  2093 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 05:37:36.859   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.859  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:36.859  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:36.859  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:36.859  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:36.859  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:36.859  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:36.859  1428  1685 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 05:37:36.859  1428  1685 I AiAiEcho: EchoTargets: 
+12-17 05:37:36.859  1428  1685 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 05:37:36.859  1428  1685 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:36.859  1428  1685 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 05:37:36.859  1428  1685 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 05:37:36.860  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 05:37:36.860  1428  1685 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 05:37:36.860   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.860   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.860   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.860   565   565 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:36.860   565   565 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-17 05:37:36.861   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 05:37:36.862  1506  1744 I A       : NGA enabled in interactor.
+12-17 05:37:36.862  1506  1744 I A       : (REDACTED) Nga state changed to %s
+12-17 05:37:36.862  1506  1744 I A       : (REDACTED) isTngActive=%s
+12-17 05:37:36.864  1441  3791 I A       : Initializing all components
+12-17 05:37:36.864  1441  1716 I A       : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-17 05:37:36.865  1441  1704 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:36.865  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.865  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1704 I A       : (REDACTED) on opa visibility changed %s
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1704 I A       : (REDACTED) on opa visibility changed %s
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1704 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.866  1441  1716 I A       : (REDACTED) Setting session to type: %s
+12-17 05:37:36.866  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 I A       : (REDACTED) setNavBarVisible: %s
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1716 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-17 05:37:36.867  1441  1704 I A       : Initialize
+12-17 05:37:36.868  1441  1704 I A       : (REDACTED) State changed: %s => %s by %s and %s with %s
+12-17 05:37:36.868  1441  1704 I A       : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+12-17 05:37:36.868  1441  1704 I A       : (REDACTED) onActiveStateChangeEvent: %s => %s
+12-17 05:37:36.868  1441  1704 I A       : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+12-17 05:37:36.868  1441  1716 I A       : (REDACTED) stopListening(%s, %s)
+12-17 05:37:36.869  1441  1704 I NgaEntryPointEventSendr: setupConnection
+12-17 05:37:36.870  1441  1716 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-17 05:37:36.870   565   584 D OomAdjuster: Not killing cached processes
+12-17 05:37:36.871  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-17 05:37:36.871  1441  1704 I NgaEntryPointEventSendr: onServiceConnected
+12-17 05:37:36.872  1506  2452 I A       : Calling beginBinderSession().
+12-17 05:37:36.872  1506  2452 I A       : beginBinderSession(): calling binder
+12-17 05:37:36.872  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-17 05:37:36.872  1441  1704 I INV.SystemUI: showGestureNav
+12-17 05:37:36.872  1441  1704 I INV.SystemUI: (REDACTED) setUiHints(hints = %s)
+12-17 05:37:36.873  1441  1716 I A       : Successfully initialized all components
+12-17 05:37:36.874   565   584 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-17 05:37:36.877  1441  1716 I INV.SystemUI: setUiHints: finished successfully
+12-17 05:37:36.880  1506  2103 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-17 05:37:36.884  1506  2553 I PBSessionCacheImpl: (REDACTED) Deleted sessionId[%d] from persistence.
+12-17 05:37:36.886  1506  2103 W SearchServiceCore: Abort, client detached.
+12-17 05:37:36.887  1441  1704 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s (%s)
+12-17 05:37:36.893  1441  2461 V ClearcutMetricXmitter: Transmission is done.
+12-17 05:37:37.263   565   598 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 05:37:37.263   565   598 W IPCThreadState: Sending oneway calls to frozen process.
