@@ -1,0 +1,501 @@
+--------- beginning of system
+12-17 10:44:03.881  2237  2508 W PackageConfigPersister: App-specific configuration not found for packageName: com.chisefrk.musikita and userId: 0
+--------- beginning of main
+12-17 10:44:03.898  8245  8245 I AndroidRuntime: Using default boot image
+12-17 10:44:03.898  8245  8245 I AndroidRuntime: Leaving lock profiling enabled
+12-17 10:44:03.905  8245  8245 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 10:44:03.905  8245  8245 I app_process: Using CollectorTypeCMC GC.
+12-17 10:44:03.974  8091  8112 D EGL_emulation: app_time_stats: avg=131.36ms min=89.87ms max=234.84ms count=8
+12-17 10:44:04.033  8245  8245 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 10:44:04.038  2447  2447 W FrameTracker: Missed App frame:UNKNOWN: 74, 38071, 589592699, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Collapse>
+12-17 10:44:04.038  2447  2447 W FrameTracker: Missed SF frame:UNKNOWN: 74, 38071, 589592699, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Collapse>
+12-17 10:44:04.038  2447  2447 W FrameTracker: Missed App frame:UNKNOWN: 74, 38115, 538365054, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Collapse>
+12-17 10:44:04.038  2447  2447 W FrameTracker: Missed SF frame:UNKNOWN: 74, 38115, 538365054, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Collapse>
+12-17 10:44:04.091  8245  8245 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 10:44:04.093  8245  8245 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+12-17 10:44:04.096  8245  8245 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+12-17 10:44:04.097  8245  8245 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 10:44:04.101  8245  8245 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-17 10:44:04.109  8245  8245 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 10:44:04.109  8245  8245 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-17 10:44:04.121  8245  8245 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+12-17 10:44:04.122  8245  8245 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+12-17 10:44:04.196  2447  2447 D ZenModeController: Removed callback class com.android.systemui.qs.tiles.DndTile$3
+12-17 10:44:04.197  2447  2447 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e1ac73
+12-17 10:44:04.198  2447  2447 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@693a730
+12-17 10:44:04.198  2447  2447 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@2ce0a3a
+12-17 10:44:04.199  2177  5428 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.236  2179  2179 I netd    : tetherGetStats() -> {[]} <0.29ms>
+12-17 10:44:04.250  8245  8245 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-17 10:44:04.256  8245  8245 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 10:44:04.258  2447  2447 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b0eed65
+12-17 10:44:04.259  2447  2447 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@bb436eb
+12-17 10:44:04.279  8245  8245 D UiAutomationConnection: Created on user UserHandle{0}
+12-17 10:44:04.279  8245  8245 I UiAutomation: Initialized for user 0 on display 0
+12-17 10:44:04.279  8245  8245 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-17 10:44:04.281  2237  2508 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-17 10:44:04.281  2237  2508 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-17 10:44:04.282  2237  2508 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 10:44:04.288  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.288  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.288  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.288  2948  3820 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:04.289  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:04.289  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:04.289  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.289  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:04.289  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0 (types=[])
+12-17 10:44:04.290  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 10:44:04.290  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 10:44:04.295  8245  8256 V UiAutomation: Init UiAutomation@496677a[id=59, displayId=0, flags=0]
+12-17 10:44:04.296  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.296  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.296  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.296  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.296  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.296  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.296  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.304  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.307  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.307  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.307  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.307  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.307  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.308  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.308  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.310  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.310  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.310  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.311  2237  2237 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-17 10:44:04.312  2237  2508 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 10:44:04.315  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.318  2764  2764 D SsBaseTemplateCard: No text view can be set up
+12-17 10:44:04.318  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:04.318  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:04.318  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:04.318  2764  2764 I SsBaseTemplateCard: Secondary card pane is null
+12-17 10:44:04.318  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.318  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.318  2447  2544 D ControlsListingControllerImpl: Unsubscribing callback
+12-17 10:44:04.318  2447  2544 D ControlsListingControllerImpl: Unsubscribing callback
+12-17 10:44:04.318  2447  2544 D ControlsListingControllerImpl: Unsubscribing callback
+12-17 10:44:04.319  2447  2447 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@9392c48
+12-17 10:44:04.321  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.321  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.321  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.321  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.321  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.321  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.321  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.322  2948  5409 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 10:44:04.322  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.322  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.322  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.322  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:04.323  2447  2447 W FrameTracker: Missed App frame:UNKNOWN: 10, 38409, 0, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Collapse>
+12-17 10:44:04.323  2447  2447 W FrameTracker: Missed SF frame:UNKNOWN: 10, 38409, 0, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Collapse>
+12-17 10:44:04.323  2447  2447 W FrameTracker: Missing HWUI jank callback for vsyncId: 38409, CUJ=J<NOTIFICATION_SHADE_EXPAND_COLLAPSE::Collapse>
+12-17 10:44:04.323  2447  2447 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-17 10:44:04.323  2447  2447 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 10:44:04.323  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:04.323  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:04.323  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:04.323  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.323  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.324  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:04.324  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:04.324  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:04.324  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:04.324  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.324  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.331  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:04.331  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:04.331  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:04.331  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:04.331  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.331  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:04.331  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:04.331  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0 (types=[])
+12-17 10:44:04.340  2447  2447 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-17 10:44:04.341  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 10:44:04.341  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 10:44:04.342  2764  2764 D SsBaseTemplateCard: No text view can be set up
+12-17 10:44:04.342  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:04.345  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:04.345  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:04.345  2764  2764 I SsBaseTemplateCard: Secondary card pane is null
+12-17 10:44:04.345  2710  2763 D AccessibilitySourceService: enabled a11y services count 0
+12-17 10:44:04.345  2710  2763 D AccessibilitySourceService: a11y source sending 0 issue to sc
+12-17 10:44:04.346  2447  2447 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 10:44:04.347  2237  3142 D SafetySourceDataValidat: No cert check requested for package com.google.android.permissioncontroller
+12-17 10:44:04.996  8091  8112 D EGL_emulation: app_time_stats: avg=109.64ms min=69.56ms max=214.28ms count=9
+12-17 10:44:05.026  8167  8214 I Bugle   : BugleStartup: Registering SIM change receiver...
+12-17 10:44:05.029  8167  8214 I Bugle   : BugleStartup: Updating app config...
+12-17 10:44:05.054  8167  8214 I Bugle   : BugleStartup: Done with SIM change receiver & app config.
+12-17 10:44:05.054  8167  8214 I Bugle   : BugleStartup: Handling shared prefs upgrade & Load MMS Configuration...
+12-17 10:44:05.080  8167  8172 I .apps.messaging: Background concurrent mark compact GC freed 9901KB AllocSpace bytes, 35(1416KB) LOS objects, 49% free, 7514KB/14MB, paused 6.580ms,3.112ms total 69.227ms
+12-17 10:44:05.092  8167  8260 I BugleRcsEngine: do not delay first event [CONTEXT thread_id=80 ]
+12-17 10:44:05.097  8167  8188 I BugleRcsEngine: SIM state event delay enabled: attempts 0, maxAttempts 3, delaySeconds 90 MSIM delayseconds 90, effective delay seconds 90 [CONTEXT thread_id=54 ]
+12-17 10:44:05.097  8167  8188 I BugleRcsEngine: posted simEventProcessTask to handler with delay 90 [CONTEXT thread_id=54 ]
+12-17 10:44:05.097  8167  8188 I BugleRcsEngine: delay SIM event: android.intent.action.SIM_STATE_CHANGED, LOADED [CONTEXT log_prefix="(Sim)" thread_id=54 ]
+12-17 10:44:05.098  8167  8260 I BugleRcsEngine: Processing an intent [CONTEXT log_prefix="(Sim)" thread_id=80 ]
+12-17 10:44:05.099  8167  8260 I BugleRcsEngine: SIM state LOADED [CONTEXT log_prefix="(Sim)" thread_id=80 ]
+12-17 10:44:05.105  8167  8260 I BugleRcsEngine: SIM changed: false. current id: redacted-pii:sim_id[chars:20,last3:897]; stored id: redacted-pii:sim_id[chars:20,last3:897]; isFiDevice: false; subId: 1; slotIndex: 0 [CONTEXT log_prefix="(Sim)" thread_id=80 ]
+12-17 10:44:05.115  8167  8260 I BugleRcsEngine: Skipping writing subId because this is main bugle process. [CONTEXT log_prefix="(Sim)" thread_id=80 ]
+12-17 10:44:05.116  8167  8260 I BugleRcsEngine: Updated SIM info: currentSimId: redacted-pii:sim_id[chars:20,last3:897]; imsi: redacted-pii:imsi[chars:15]; rawMsisdn: redacted-pii:phone_number[chars:12,last2:67]; formattedMsisdn: redacted-pii:phone_number[chars:12,last2:67]; mccmnc: redacted-pii:sim_operator[chars:6]; gid1: redacted-pii:sim_gid[chars:0]; isFiDevice: false; subId: 1; slotIndex: 0 [CONTEXT log_prefix="(Sim)" thread_id=80 ]
+12-17 10:44:05.116  8167  8216 I Bugle   : BugleStartup: Initializing RCS availability...
+12-17 10:44:05.120  8167  8260 I BugleRcsEngine: Handling SIM_LOADED in PhoneSimsStateUpdater. [CONTEXT log_prefix="(Sim)" thread_id=80 ]
+12-17 10:44:05.120  8167  8189 I BugleSimStateTracker: Updating PhoneSimState
+12-17 10:44:05.120  8167  8216 I Bugle   : BugleStartup: Done with RCS availability.
+12-17 10:44:05.121  8167  8216 I Bugle   : BugleStartup: Done initializing with enabled individual init failures.
+12-17 10:44:05.132  8167  8187 W Bugle   : BuglePhoneNumberUtils: canonicalizeMccMnc: invalid mccmnc. mcc: null, mnc: null
+12-17 10:44:05.144  8167  8189 I BugleSimStateTracker: Is carrier config for identified carrier: true
+12-17 10:44:05.152  8167  8189 I BugleSimStateTracker: Looking up Fi through package names.
+12-17 10:44:05.158  8167  8189 I BugleSimStateTracker: default call SIM: redacted-pii:sim_id[chars:20,last3:897], default sms SIM redacted-pii:sim_id[chars:20,last3:897]. default data SIM redacted-pii:sim_id[chars:20,last3:897].
+12-17 10:44:05.160  8167  8189 I BugleSimStateTracker: Looking up Fi through package names.
+12-17 10:44:05.164  8167  8189 I Bugle   : CountryCodeDetector: updateSmsNetworkCountry from default subscription network country. detected country: us
+12-17 10:44:05.165  8167  8189 I BugleSimStateTracker: allNewlyBuiltSimSubscriptionInfos (simId, loggableGuid): [(redacted-pii:sim_id[chars:20,last3:897], ee7858d3-bff6-4d21-9e0f-7ad05aaf460d)]
+12-17 10:44:05.166  8167  8189 I BugleSimStateTracker: Storing updatedSimSubscriptionInfos: [(redacted-pii:sim_id[chars:20,last3:897], ee7858d3-bff6-4d21-9e0f-7ad05aaf460d)]
+12-17 10:44:05.167  8167  8189 I BugleSimStateTracker: Handling SIM loaded event for all SIMs on first update: [(redacted-pii[20-chars], ee7858d3-bff6-4d21-9e0f-7ad05aaf460d)]
+12-17 10:44:05.193  8167  8216 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityForAllSimsAsync, hint: NO_HINT
+12-17 10:44:05.201  8167  8216 I RcsAvailabilityUpdaterL: updateAvailabilityForAllSimsAsync: scheduling updateAvailabilityForRcsProvisioningId call. Hint: NO_HINT, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-17 10:44:05.203  8167  8189 I RcsAvailabilityUpdaterL: updateRcsAvailabilityForMultipleSims: hint: NO_HINT, canReshowWelcomeMessage: false
+12-17 10:44:05.206  8167  8189 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=55 ]
+12-17 10:44:05.207  8167  8189 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=55 ]
+12-17 10:44:05.207  8167  8189 I RcsAvailabilityUpdaterL: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-17 10:44:05.208  8167  8189 I BugleRcsEngine: Using config server URL from biuf [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=55 ]
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: Failed to get RCS configuration from the cached provider, configuration is empty.
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: dncp: FULL
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at afzl.c(PG:130)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at afzl.f(PG:13)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at afwq.a(PG:9)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at bluy.apply(PG:125)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at j$.util.Optional.map(SourceFile:17)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at blve.s(PG:255)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at blve.o(PG:58)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at bluo.run(PG:6)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at dkqk.run(PG:21)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at dqsy.a(PG:3)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at dqrv.run(PG:21)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at dqsz.run(PG:5)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at crzm.run(PG:3)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at cryq.run(PG:6)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 10:44:05.209  8167  8189 W BugleRcsProvisioning: 	at csaw.run(PG:64)
+12-17 10:44:05.210  8167  8189 I RcsAvailabilityUpdaterL: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-17 10:44:05.210  8167  8189 I RcsAvailabilityUpdaterL: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 10, newAvailability: 10, hint: NO_HINT
+12-17 10:44:05.211  8167  8187 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailabilityLocal is Carrier RCS is not set up, simId hash = 3982500173716090816, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-17 10:44:05.262  8167  8185 I MobileConfigurationApi: registerParameters successfully stored 4 parameters
+12-17 10:44:05.263  8167  8185 I SyncScheduler: scheduling sync for 0 seconds later, policy = KEEP
+12-17 10:44:05.360  8167  8185 W BugleRcsEngine: Unable to send RCS extension log [CONTEXT thread_id=51 ]
+12-17 10:44:05.423  8167  8171 W .apps.messaging: Missing inline cache for int dxcg.a(java.lang.Object)
+12-17 10:44:05.438  8167  8214 I BugleJobs: Starts to observe table change.
+12-17 10:44:05.540  8167  8181 I BugleJobs: Icing index repair service is not scheduled. [CONTEXT class_name="IcingMonitoringUtils" ]
+12-17 10:44:05.557  8167  8199 I Forking : Starting analysis.
+12-17 10:44:05.558  8167  8199 I Misthreading: Starting analysis.
+12-17 10:44:05.606  8167  8194 W DynamiteModule: Local module descriptor class for com.google.android.gms.providerinstaller.dynamite not found.
+12-17 10:44:05.619  8167  8181 I GnpSdk  : set is [].
+12-17 10:44:05.621  8167  8188 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-17 10:44:05.659  2643  3189 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-17 10:44:05.675  8167  8194 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:0 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-17 10:44:05.675  8167  8194 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module com.google.android.gms.providerinstaller.dynamite found. Local version is 0 and remote version is 0.
+12-17 10:44:05.688  8167  8214 I BugleNetwork: FirebaseRegistrationStartupTask: Enabling Firebase component
+12-17 10:44:05.688  8091  8096 W isefrk.musikita: Suspending all threads took: 37.945ms
+12-17 10:44:05.700  8167  8194 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-17 10:44:05.731  8167  8194 D nativeloader: Configuring clns-9 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-17 10:44:05.738  2643  4328 W BpBinder: Large outgoing transaction of 312620 bytes, interface descriptor , code 4
+12-17 10:44:05.761  8091  8096 I isefrk.musikita: Background concurrent mark compact GC freed 22MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 20MB/40MB, paused 39.548ms,3.092ms total 380.733ms
+12-17 10:44:05.769  8167  8186 I BugleRcsProvisioning: RcsProvisioningTrigger: onCsLibPhenotypeUpdated, enableProvisioningTaskInBugle = true
+12-17 10:44:05.769  8167  8188 I BugleRcsEngine: SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=54 ]
+12-17 10:44:05.770  8167  8188 I BugleRcsEngine: System Binding updated [CONTEXT thread_id=54 ]
+12-17 10:44:05.773  8167  8185 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=51 ]
+12-17 10:44:05.773  8167  8186 I BugleRcsProvisioning: RcsProvisioningTrigger: updateAvailabilityForAllSimsAsync : hint = CSLIB_PHENOTYPE_UPDATE logTriggerEvent = true
+12-17 10:44:05.780  8167  8216 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=71 ]
+12-17 10:44:05.818  8167  8186 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityForAllSimsAsync, hint: CSLIB_PHENOTYPE_UPDATE
+12-17 10:44:05.821  8167  8186 I RcsAvailabilityUpdaterL: updateAvailabilityForAllSimsAsync: scheduling updateAvailabilityForRcsProvisioningId call. Hint: CSLIB_PHENOTYPE_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-17 10:44:05.829  8167  8216 I RcsAvailabilityUpdaterL: updateRcsAvailabilityForMultipleSims: hint: CSLIB_PHENOTYPE_UPDATE, canReshowWelcomeMessage: false
+12-17 10:44:05.830  8167  8186 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
+12-17 10:44:05.836  8167  8216 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=71 ]
+12-17 10:44:05.840  8167  8216 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=71 ]
+12-17 10:44:05.842  8167  8216 I RcsAvailabilityUpdaterL: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-17 10:44:05.844  8167  8216 I BugleRcsEngine: Using config server URL from biuf [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=71 ]
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: Failed to get RCS configuration from the cached provider, configuration is empty.
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: dncp: FULL
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at afzl.c(PG:130)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at afzl.f(PG:13)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at afwq.a(PG:9)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at bluy.apply(PG:125)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at j$.util.Optional.map(SourceFile:17)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at blve.s(PG:255)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at blve.o(PG:58)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at bluo.run(PG:6)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at dkqk.run(PG:21)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at dqsy.a(PG:3)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at dqrv.run(PG:21)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at dqsz.run(PG:5)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at crzm.run(PG:3)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at cryq.run(PG:6)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 10:44:05.846  8167  8216 W BugleRcsProvisioning: 	at csaw.run(PG:64)
+12-17 10:44:05.848  8167  8216 I RcsAvailabilityUpdaterL: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-17 10:44:05.857  8167  8216 I RcsAvailabilityUpdaterL: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 10, newAvailability: 10, hint: CSLIB_PHENOTYPE_UPDATE
+12-17 10:44:05.860  8167  8185 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailabilityLocal is Carrier RCS is not set up, simId hash = 3982500173716090816, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-17 10:44:05.863  8167  8185 I BugleRcsProvisioning: scheduleProvisioningForEligibleSims
+12-17 10:44:05.864  8167  8216 I afym    : scheduleProvisioningForEligibleSims: operationTrigger: 2 bugle trigger event: 9
+12-17 10:44:05.864  8167  8216 I afym    : scheduleProvisioningForAllEligibleSims: operationTrigger: 2 bugle trigger event: 9
+12-17 10:44:05.864  8167  8216 I afym    : scheduleProvisioningForDefaultSimIfEligible: defaultSimType: DEFAULT_CALL_SIM operationTrigger: 2 bugle trigger event: 9
+12-17 10:44:05.869  8167  8216 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=71 ]
+12-17 10:44:05.870  8167  8216 I afym    : RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-17 10:44:05.875  8167  8216 I afym    : scheduleProvisioningForDefaultSimIfEligible: defaultSimType: DEFAULT_SMS_SIM operationTrigger: 2 bugle trigger event: 9
+12-17 10:44:05.896  8167  8185 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=51 ]
+12-17 10:44:05.897  8167  8185 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=51 ]
+12-17 10:44:05.898  8167  8216 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=71 ]
+12-17 10:44:05.901  8167  8216 I afym    : RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-17 10:44:05.901  8167  8200 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=65 ]
+12-17 10:44:05.907  8167  8200 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=65 ]
+12-17 10:44:05.921  8167  8214 D nativeloader: Load /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk!/lib/x86_64/libscytale_v2_jni.so using ns product-clns-8 from class loader (caller=/product/priv-app/PrebuiltBugle/PrebuiltBugle.apk!classes3.dex): ok
+12-17 10:44:05.922  8167  8194 D nativeloader: Configuring clns-10 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-17 10:44:05.923  8167  8194 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-17 10:44:05.923  8167  8194 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-17 10:44:05.923  8167  8185 I BugleRcsEngine: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 6511d415-f167-4c18-ab21-6a9e6ba30d87, simId is redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="provisioning" thread_id=51 ]
+12-17 10:44:05.923  8167  8200 I BugleRcsEngine: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 06ee07d8-9155-4898-9899-e49bb333cade, simId is redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="provisioning" thread_id=65 ]
+12-17 10:44:05.927  8167  8214 W BugleEtouffee: E2eeStartupTask: No identities to perform prekey checking for.
+12-17 10:44:05.931  8167  8194 D nativeloader: Configuring product-clns-11 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=34, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+12-17 10:44:05.954  8167  8200 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+12-17 10:44:05.955  2237  2769 D ActivityManager: sync unfroze 3059 com.google.android.gms for 6
+12-17 10:44:06.004  8167  8181 I BugleRcsEngine: SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=47 ]
+12-17 10:44:06.005  8167  8181 I BugleRcsEngine: System Binding updated [CONTEXT thread_id=47 ]
+12-17 10:44:06.008  3059  3059 D BoundBrokerSvc: onBind: Intent { act=com.google.android.mobstore.service.START pkg=com.google.android.gms }
+12-17 10:44:06.008  3059  3059 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.mobstore.service.START pkg=com.google.android.gms }
+12-17 10:44:06.012  2237  2769 W ProcessStats: Tracking association SourceState{df2a6e8 com.google.android.apps.messaging/10134 ImpBg #6852} whose proc state 6 is better than process ProcessState{5fcb569 com.google.android.gms/10143 pkg=com.google.android.gms} proc state 14 (1 skipped)
+12-17 10:44:06.016  8167  8221 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=75 ]
+12-17 10:44:06.017  8167  8214 I BugleMDD: MddBackgroundStartupTask: Scheduled MDD periodic tasks.
+12-17 10:44:06.025  8167  8216 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=71 ]
+12-17 10:44:06.027  8167  8194 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64/libconscrypt_gmscore_jni.so using ns product-clns-11 from class loader (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!classes3.dex): ok
+12-17 10:44:06.028  8167  8194 I .apps.messaging: Waiting for a blocking GC ClassLinker
+12-17 10:44:06.034  8167  8187 W BugleRcs: getAvailableProvisioningIds: accessing uninitialized provisioning identities.
+12-17 10:44:06.034  8167  8187 W BugleRcs: dncp: FULL
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at cjmd.i(PG:53)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at cjvb.q(PG:169)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at brts.a(PG:27)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at brsg.b(PG:24)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at brsg.a(PG:13)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at efhn.a(PG:14)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at eerl.a(PG:10)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at dlmg.b(PG:84)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at eegr.w(PG:11)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at eerz.run(PG:109)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at djfc.run(PG:3)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at dkqk.run(PG:21)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at crzm.run(PG:3)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at cryq.run(PG:6)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 10:44:06.034  8167  8187 W BugleRcs: 	at csaw.run(PG:64)
+12-17 10:44:06.053  2643  2643 E WearableService: PackageRecordCache: appContext was already set bbpj@c9847d5 -> bbpj@724a73a
+12-17 10:44:06.082  8091  8112 D EGL_emulation: app_time_stats: avg=107.04ms min=78.08ms max=128.49ms count=10
+12-17 10:44:06.092  8167  8187 I BugleTransport: Retrieved RCS available simIds: []
+12-17 10:44:06.100  8167  8223 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: TACHYGRAM.
+12-17 10:44:06.107  8167  8200 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: DUAL_REGISTRATION.
+12-17 10:44:06.109  8167  8216 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: SINGLE_REGISTRATION.
+12-17 10:44:06.125  8167  8185 I RcsClientLib: Connecting RcsEngineLifecycleServiceV2
+12-17 10:44:06.126  2643  2643 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-17 10:44:06.127  2643  2643 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-17 10:44:06.134  8167  8185 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+12-17 10:44:06.138  8167  8187 I RcsClientLib: Connecting RcsEngineLifecycleServiceV2
+12-17 10:44:06.138  8167  8172 I .apps.messaging: Background concurrent mark compact GC freed 4844KB AllocSpace bytes, 25(1056KB) LOS objects, 49% free, 11MB/22MB, paused 8.989ms,974us total 193.907ms
+12-17 10:44:06.139  8167  8187 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+12-17 10:44:06.144  8167  8187 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
+12-17 10:44:06.145  8167  8194 I .apps.messaging: WaitForGcToComplete blocked ClassLinker on Background for 111.500ms
+12-17 10:44:06.147  8167  8194 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 305 native methods...
+12-17 10:44:06.151  8167  8185 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
+12-17 10:44:06.156  8167  8200 D MddListenableWorkerFactory: createWorker for class: com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim
+12-17 10:44:06.162  8167  8221 D ProfileInstaller: Installing profile for com.google.android.apps.messaging
+12-17 10:44:06.173  2643  4146 W WearableService: onGetService: Wear is not available on this device.
+12-17 10:44:06.173  8167  8185 I RcsClientLib: com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2 connected
+12-17 10:44:06.183  8167  8185 I RcsClientLib: com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2 connected
+12-17 10:44:06.194  4945  4959 I BugleRcsEngine: stopAllRcsTransportsExcept: ignoring stopping the RcsEngine. RcsEngine is still running [CONTEXT log_prefix="RcsEngineProxyImpl:[e33d2668-4cd4]" thread_id=37 ]
+12-17 10:44:06.194  4945  5063 I BugleRcsEngine: stopAllRcsTransportsExcept: ignoring stopping the RcsEngine. RcsEngine is still running [CONTEXT log_prefix="RcsEngineProxyImpl:[e33d2668-4cd4]" thread_id=69 ]
+12-17 10:44:06.195  8167  8198 I RcsClientLib: Disconnecting RcsEngineLifecycleServiceV2
+12-17 10:44:06.201  8167  8221 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule provisioning on app startup
+12-17 10:44:06.201  8167  8187 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=77b8b30d-0da0-47ca-8a63-d37ff5b073b2, tags={ com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim,data_upgrade- } ]
+12-17 10:44:06.205  8167  8199 I RcsClientLib: Disconnecting RcsEngineLifecycleServiceV2
+12-17 10:44:06.206  8167  8221 I BugleRcsProvisioning: RcsProvisioningTrigger: updateAvailabilityForAllSimsAsync : hint = NO_HINT logTriggerEvent = false
+12-17 10:44:06.209  8167  8221 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityForAllSimsAsync, hint: NO_HINT
+12-17 10:44:06.216  8167  8221 I RcsAvailabilityUpdaterL: updateAvailabilityForAllSimsAsync: scheduling updateAvailabilityForRcsProvisioningId call. Hint: NO_HINT, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-17 10:44:06.217  8167  8216 I BugleNetwork: Startup: registering tachyon.
+12-17 10:44:06.217  8167  8185 I RcsAvailabilityUpdaterL: updateRcsAvailabilityForMultipleSims: hint: NO_HINT, canReshowWelcomeMessage: false
+12-17 10:44:06.232  2237  2769 W JobScheduler: Job didn't exist in JobStore: 4a2372c {androidx.work.systemjobscheduler} #u0a134/1031 @androidx.work.systemjobscheduler@com.google.android.apps.messaging/androidx.work.impl.background.systemjob.SystemJobService
+12-17 10:44:06.240  8167  8185 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=51 ]
+12-17 10:44:06.241  8167  8185 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=51 ]
+12-17 10:44:06.248  8167  8194 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-17 10:44:06.249  8167  8216 I BugleNetwork: Startup: registering tachyon for phone.
+12-17 10:44:06.250  8167  8216 I BugleNetwork: Profile service is not connected at startup task.
+12-17 10:44:06.252  8167  8185 I RcsAvailabilityUpdaterL: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-17 10:44:06.253  8167  8216 I Bugle   : VerifiedSmsEnabledCheckerImpl: VSMS is disabled via Phenotype flag.
+12-17 10:44:06.253  8167  8185 I BugleRcsEngine: Using config server URL from biuf [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=51 ]
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: Failed to get RCS configuration from the cached provider, configuration is empty.
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: dncp: FULL
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at afzl.c(PG:130)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at afzl.f(PG:13)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at afwq.a(PG:9)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at bluy.apply(PG:125)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at j$.util.Optional.map(SourceFile:17)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at blve.s(PG:255)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at blve.o(PG:58)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at bluo.run(PG:6)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at dkqk.run(PG:21)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at dqsy.a(PG:3)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at dqrv.run(PG:21)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at dqsz.run(PG:5)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at crzm.run(PG:3)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at cryq.run(PG:6)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 10:44:06.255  8167  8185 W BugleRcsProvisioning: 	at csaw.run(PG:64)
+12-17 10:44:06.255  8167  8185 I RcsAvailabilityUpdaterL: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-17 10:44:06.255  8167  8185 I RcsAvailabilityUpdaterL: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 10, newAvailability: 10, hint: NO_HINT
+12-17 10:44:06.256  8167  8216 I BugleRcsProvisioning: scheduleProvisioningForEligibleSims
+12-17 10:44:06.257  8167  8221 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailabilityLocal is Carrier RCS is not set up, simId hash = 3982500173716090816, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-17 10:44:06.257  8167  8185 I afym    : scheduleProvisioningForEligibleSims: operationTrigger: 5 bugle trigger event: 4
+12-17 10:44:06.257  8167  8185 I afym    : scheduleProvisioningForAllEligibleSims: operationTrigger: 5 bugle trigger event: 4
+12-17 10:44:06.257  8167  8185 I afym    : scheduleProvisioningForDefaultSimIfEligible: defaultSimType: DEFAULT_CALL_SIM operationTrigger: 5 bugle trigger event: 4
+12-17 10:44:06.258  8167  8185 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=51 ]
+12-17 10:44:06.258  8167  8185 I afym    : RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-17 10:44:06.258  8167  8185 I afym    : scheduleProvisioningForDefaultSimIfEligible: defaultSimType: DEFAULT_SMS_SIM operationTrigger: 5 bugle trigger event: 4
+12-17 10:44:06.258  8167  8185 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=51 ]
+12-17 10:44:06.258  8167  8185 I afym    : RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-17 10:44:06.260  8167  8188 I Bugle   : VerifiedSmsStartupTask: Checking if Verified SMS tasks should be enqueued. feature supported: false, feature enabled: false, eligible / has registered key: false, C11N: false
+12-17 10:44:06.262  8167  8221 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=75 ]
+12-17 10:44:06.262  8167  8216 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=71 ]
+12-17 10:44:06.271  8167  8216 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=71 ]
+12-17 10:44:06.272  8167  8216 I BugleRcsEngine: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is APP_STARTUP, workerId is 028f0b34-ce47-4b52-bad2-0fca5245f387, simId is redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="provisioning" thread_id=71 ]
+12-17 10:44:06.273  8167  8188 I Bugle   : VerifiedSmsStartupTask: Not enqueuing VSMS periodic task, VSMS is disabled or not supported.
+12-17 10:44:06.274  8167  8199 I Bugle   : VerifiedSmsStartupTask: Not calling C11N to get phone numbers.
+12-17 10:44:06.275  8167  8221 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=75 ]
+12-17 10:44:06.278  8167  8221 I BugleRcsEngine: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is APP_STARTUP, workerId is f45cda51-24ae-44f4-88bb-b268f6589d13, simId is redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="provisioning" thread_id=75 ]
+12-17 10:44:06.340  3059  8266 I FinderWearable: [WearableReadinessStateIntentOperation] Wearable provisioning is disabled. [CONTEXT service_id=284 ]
+12-17 10:44:06.905  2447  2603 D EGL_emulation: app_time_stats: avg=3101.43ms min=3101.43ms max=3101.43ms count=1
+12-17 10:44:07.174  8091  8112 D EGL_emulation: app_time_stats: avg=98.04ms min=81.06ms max=114.50ms count=11
+12-17 10:44:08.063  8091  8096 I isefrk.musikita: Background concurrent mark compact GC freed 21MB AllocSpace bytes, 0(0B) LOS objects, 50% free, 20MB/41MB, paused 251us,3.103ms total 123.353ms
+12-17 10:44:08.233  8091  8112 D EGL_emulation: app_time_stats: avg=93.46ms min=81.14ms max=110.31ms count=11
+--------- beginning of kernel
+12-17 10:44:08.581     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-17 10:44:09.285  8091  8112 D EGL_emulation: app_time_stats: avg=93.25ms min=76.46ms max=105.47ms count=11
+12-17 10:44:10.304  8091  8112 D EGL_emulation: app_time_stats: avg=91.86ms min=68.42ms max=110.19ms count=11
+12-17 10:44:10.413  8091  8096 I isefrk.musikita: Background concurrent mark compact GC freed 22MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 19MB/39MB, paused 637us,2.993ms total 107.123ms
+12-17 10:44:11.092  8167  8167 I BugleDataModel: ActionExecutorImpl: Starting ActionService
+12-17 10:44:11.096  2237  3142 D OomAdjuster: Not killing cached processes
+12-17 10:44:11.118  8167  8167 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_FixupMessageStatusOnStartupAction
+12-17 10:44:11.118  8167  8167 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_ProcessPendingMessagesAction
+12-17 10:44:11.123  8167  8216 I BugleDataModel: ExecuteActionRunnable: running action FixupMessageStatusOnStartupAction
+12-17 10:44:11.141  8167  8171 I .apps.messaging: Compiler allocated 5895KB to compile java.lang.Object aflc.x()
+12-17 10:44:11.164  8167  8199 W BugleDataModel: 0 fallback attempts are cancelled or failed, with 8 and APP_RESTART
+12-17 10:44:11.167  8167  8216 I BugleDataModel: FixupMessageStatusOnStartupAction: sendFailedCnt: 0, downloadFailedCnt: 0, partsProcessingFailedCnt: 0
+12-17 10:44:11.174  8167  8216 I BugleConnectivity: removeConnectivityStateListener: ConnectivityStateListener not found for subId -1.
+12-17 10:44:11.176  8167  8216 I BugleDataModel: PendingMessagesProcessor process from FixupMessageStatusOnStartupAction due to connectivity changed  with delay 0s with queues smsMessagesToSend:0 mmsMessagesToSend:0 rcsMessagesToSend:0 rcsFTMessagesToSend:0 messagesToDownload:0
+12-17 10:44:11.178  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel sms_send 
+12-17 10:44:11.178  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_send 
+12-17 10:44:11.178  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_download 
+12-17 10:44:11.178  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_send 
+12-17 10:44:11.178  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_upload 
+12-17 10:44:11.178  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_download 
+12-17 10:44:11.178  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_send 
+12-17 10:44:11.179  8167  8216 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_attachment_download 
+12-17 10:44:11.181  8167  8216 I BugleDataModel: ExecuteActionRunnable: running action ProcessPendingMessagesAction
+12-17 10:44:11.181  8167  8216 I BugleConnectivity: removeConnectivityStateListener: ConnectivityStateListener not found for subId -1.
+12-17 10:44:11.183  8167  8216 I BugleDataModel: PendingMessagesProcessor process from ProcessPendingMessagesAction due to scheduled processing  with delay 0s with queues smsMessagesToSend:0 mmsMessagesToSend:0 rcsMessagesToSend:0 rcsFTMessagesToSend:0 messagesToDownload:0
+12-17 10:44:11.183  8167  8216 I BugleDataModel: ActionExecutorImpl: Stopping ActionService
+12-17 10:44:11.377  8091  8112 D EGL_emulation: app_time_stats: avg=93.01ms min=73.09ms max=104.40ms count=11
+12-17 10:44:11.534  8167  8167 I BugleDataModel: ActionExecutorImpl: Starting ActionService
+12-17 10:44:11.545  8167  8216 I BugleDataModel: ExecuteActionRunnable: running action GenericWorkerQueueAction
+12-17 10:44:11.545  8167  8167 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction
+12-17 10:44:11.546  8167  8216 I BugleDataModel: ActionExecutorImpl: ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction
+12-17 10:44:11.552  8167  8221 I BugleJobs: GenericWorkerQueueAction: Bailing early, no work found, no failed work found
+12-17 10:44:11.552  8167  8221 I BugleDataModel: ActionExecutorImpl: ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction
+12-17 10:44:11.556  8167  8216 I BugleDataModel: ActionExecutorImpl: Stopping ActionService
+12-17 10:44:11.566  8245  8245 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8ab1; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(0, 0 - 1080, 2400); boundsInWindow: Rect(0, 0 - 1080, 2400); packageName: com.chisefrk.musikita; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+12-17 10:44:11.993  8245  8245 W AccessibilityNodeInfoDumper: Fetch time: 6353ms
+12-17 10:44:12.001  2237  3144 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-17 10:44:12.002  2237  3144 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-17 10:44:12.002  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.002  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.002  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.002  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.004  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.004  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.004  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.004  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.004  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.004  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.004  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 W IPCThreadState: Sending oneway calls to frozen process.
+12-17 10:44:12.005  2237  2237 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-17 10:44:12.019  2948  5409 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 10:44:12.019  8245  8245 D AndroidRuntime: Shutting down VM
+12-17 10:44:12.054  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:12.063  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:12.063  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:12.063  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:12.063  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:12.063  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:12.063  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:12.063  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:12.063  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:12.063  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:12.063  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:12.063  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:12.063  2948  3087 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-17 10:44:12.064  2948  3087 I AiAiEcho: EchoTargets: 
+12-17 10:44:12.064  2948  3087 I AiAiEcho: Filtered by AiAi flag check: 
+12-17 10:44:12.064  2948  3087 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:12.064  2948  3087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-17 10:44:12.064  2948  3087 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-17 10:44:12.064  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0 (types=[])
+12-17 10:44:12.064  2447  2447 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-17 10:44:12.068  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 10:44:12.068  2447  2447 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 10:44:12.068  2948  3087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 10:44:12.069  2764  2764 D SsBaseTemplateCard: No text view can be set up
+12-17 10:44:12.069  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:12.069  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:12.069  2764  2764 D SsBaseTemplateCard: Passed-in item info is null
+12-17 10:44:12.069  2764  2764 I SsBaseTemplateCard: Secondary card pane is null
+12-17 10:44:12.400  2237  2325 D ActivityManager: freezing 2710 com.google.android.permissioncontroller
+12-17 10:44:12.401  2237  2375 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-17 10:44:12.408  2237  2375 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-17 10:44:12.409  2237  2375 D InetDiagMessage: Destroyed live tcp sockets for uids={10193} in 8ms
+12-17 10:44:12.428  8091  8112 D EGL_emulation: app_time_stats: avg=92.12ms min=71.68ms max=119.45ms count=11
+12-17 10:44:12.618  8091  8096 I isefrk.musikita: Background concurrent mark compact GC freed 19MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 20MB/40MB, paused 259us,3.059ms total 153.003ms

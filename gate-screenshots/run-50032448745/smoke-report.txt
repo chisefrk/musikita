@@ -1,0 +1,40 @@
+# Smoke test playback (emulator)
+
+Tapped the first home card and waited 10s; screenshots captured.
+
+## media_session (state lines)
+state=null
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=490309, actions=3145725, custom actions=[Action:mName='Tambahkan ke favorit, mIcon=2131230968, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mode ulangi nonaktif, mIcon=2131230975, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Acak, mIcon=2131231088, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mulai radio, mIcon=2131230973, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Tambah ke playlist, mIcon=2131230971, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=Masuk ke YouTube Music}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=45414, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=45500, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=47515, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=47635, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=50391, actions=2616839, custom actions=[], active item id=-1, error=null}
+
+## logcat playback lines
+12-17 10:42:00.368  2237  3144 D MediaSessionService: onSessionPlaybackStateChanged: record=com.chisefrk.musikita/androidx.media3.session.id.MusicService-1/7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=481979, actions=3145723, custom actions=[Action:mName='Tambahkan ke favorit, mIcon=2131230968, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mode ulangi nonaktif, mIcon=2131230975, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Acak, mIcon=2131231088, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mulai radio, mIcon=2131230973, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Tambah ke playlist, mIcon=2131230971, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-17 10:42:00.371  2237  3144 D MediaSessionService: onSessionPlaybackStateChanged: record=com.chisefrk.musikita/androidx.media3.session.id.MusicService-1/7 (userId=0) playbackState=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=481982, actions=3145723, custom actions=[Action:mName='Tambahkan ke favorit, mIcon=2131230968, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mode ulangi nonaktif, mIcon=2131230975, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Acak, mIcon=2131231088, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Mulai radio, mIcon=2131230973, mExtras=Bundle[mParcelledData.dataSize=140], Action:mName='Tambah ke playlist, mIcon=2131230971, mExtras=Bundle[mParcelledData.dataSize=140]], active item id=0, error=null}
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal: Playback error
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:17)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:468)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:103)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:232)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:317)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:85)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:   Caused by: com.metrolist.shared.playback.ffmpeg.HttpMediaStatusException: Direct media range returned HTTP 403
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at com.metrolist.shared.playback.ffmpeg.HttpRangeInputStream$downloadChunkSuspend$bytes$1$$ExternalSyntheticLambda0.invoke(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:45)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at com.metrolist.shared.playback.ffmpeg.HttpRangeInputStreamKt.executeCancellable(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:27)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at com.metrolist.shared.playback.ffmpeg.HttpRangeInputStream$downloadChunkSuspend$bytes$1.invokeSuspend(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:212)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at com.metrolist.shared.playback.ffmpeg.HttpRangeInputStream$downloadChunkSuspend$bytes$1.invoke(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:13)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at io.ktor.websocket.ControlFramesKt.startUndispatched(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:13)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at kotlinx.coroutines.AwaitKt.withContext(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:80)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at com.metrolist.shared.playback.ffmpeg.HttpRangeInputStream.downloadChunkSuspend(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:681)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at com.metrolist.shared.playback.ffmpeg.HttpRangeInputStream$getOrDownloadChunk$2$candidate$1.invokeSuspend(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:36)
+12-17 10:42:01.071  6791  7510 E ExoPlayerImplInternal:       at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(r8-map-id-ca35da5d841efc8e0d2a217cc1ad0341234f7c96a6912c45c0b8deb41381db15:8)
+
+## Limits (honest)
+Emulator is x86_64; libopus ships ARM-only, so opus streams cannot
+decode here and a playback failure on the emulator does not prove
+failure on an ARM phone. Network/InnerTube availability on the
+runner also bounds what this smoke test can show.
