@@ -1,0 +1,96 @@
+{
+  "before_v6": {
+    "Miyu": {
+      "solid_bbox": [
+        79,
+        78,
+        351,
+        297
+      ],
+      "solid_centre": [
+        215.0,
+        187.5
+      ],
+      "offset_px": [
+        -1.0,
+        -28.5
+      ]
+    },
+    "Sayuri": {
+      "solid_bbox": [
+        85,
+        77,
+        346,
+        354
+      ],
+      "solid_centre": [
+        215.5,
+        215.5
+      ],
+      "offset_px": [
+        -0.5,
+        -0.5
+      ]
+    }
+  },
+  "after_v7": {
+    "Miyu": {
+      "source_core_bbox": [
+        201,
+        318,
+        1458,
+        1289
+      ],
+      "final_solid_bbox": [
+        83,
+        113,
+        349,
+        320
+      ],
+      "final_solid_centre": [
+        216.0,
+        216.5
+      ],
+      "final_offset_px": [
+        0.0,
+        0.5
+      ],
+      "final_support_bbox": [
+        83,
+        103,
+        356,
+        332
+      ],
+      "scale": 0.21320604614160701
+    },
+    "Sayuri": {
+      "source_core_bbox": [
+        406,
+        382,
+        1193,
+        1217
+      ],
+      "final_solid_bbox": [
+        90,
+        82,
+        342,
+        349
+      ],
+      "final_solid_centre": [
+        216.0,
+        215.5
+      ],
+      "final_offset_px": [
+        0.0,
+        -0.5
+      ],
+      "final_support_bbox": [
+        87,
+        79,
+        345,
+        352
+      ],
+      "scale": 0.3209580838323353
+    }
+  }
+}
