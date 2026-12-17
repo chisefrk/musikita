@@ -1,0 +1,102 @@
+name: Gate screenshots (emulator)
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Release tag to screenshot (empty = latest)
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Download release APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          mkdir -p shots apk
+          if [ -n "$TAG" ]; then
+            gh release download "$TAG" --pattern '*.apk' --dir apk
+          else
+            gh release download --pattern '*.apk' --dir apk
+          fi
+          ls -lh apk
+          cp apk/*.apk app.apk
+          echo "APK: $(ls apk)"
+
+      - name: Run emulator and capture screenshots
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          script: |
+            set -x
+            adb wait-for-device
+            adb install -r app.apk
+            adb shell cmd locale set-app-locales com.chisefrk.musikita --locales id-ID || true
+            adb shell monkey -p com.chisefrk.musikita -c android.intent.category.LAUNCHER 1
+            sleep 25
+            adb exec-out screencap -p > shots/01-onboarding.png
+            adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml shots/01-ui.xml || true
+            python3 scripts/gate_tap_through.py || true
+            adb exec-out screencap -p > shots/09-after-tap-through.png
+            adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml shots/09-ui.xml || true
+            adb logcat -d -t 400 > shots/logcat-tail.txt || true
+            adb shell dumpsys activity activities | grep -A2 -i musikita | head -20 || true
+            ls -lh shots
+
+      - name: Upload screenshots artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-screenshots
+          path: shots/
+
+      - name: Commit screenshots to gate-evidence branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          RUN_DIR="gate-screenshots/run-${{ github.run_id }}"
+          if git ls-remote --exit-code --heads origin gate-evidence >/dev/null 2>&1; then
+            git fetch origin gate-evidence
+            git checkout gate-evidence
+          else
+            git checkout --orphan gate-evidence
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+          mkdir -p "$RUN_DIR"
+          cp shots/*.png "$RUN_DIR/" 2>/dev/null || true
+          cp shots/*.xml shots/logcat-tail.txt "$RUN_DIR/" 2>/dev/null || true
+          {
+            echo "# Gate screenshots run ${{ github.run_id }}"
+            echo
+            echo "- Workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "- Date (UTC): $(date -u +%FT%TZ)"
+            echo "- Emulator: API 35 google_apis x86_64, pixel_6 profile"
+            echo "- APK: $(ls apk 2>/dev/null)"
+            echo
+            ls "$RUN_DIR"
+          } > "$RUN_DIR/README.md"
+          git add "$RUN_DIR"
+          git commit -m "evidence: emulator gate screenshots run ${{ github.run_id }}" || echo "nothing to commit"
+          git push origin gate-evidence
