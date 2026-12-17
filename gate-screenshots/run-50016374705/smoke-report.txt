@@ -1,0 +1,20 @@
+# Smoke test playback (emulator)
+
+Tapped the first home card and waited 10s; screenshots not captured (no card found).
+
+## media_session (state lines)
+state=null
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=46730, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=46754, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=48951, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=49088, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio terputus}
+state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=51906, actions=2616839, custom actions=[], active item id=-1, error=null}
+
+## logcat playback lines
+(none matched)
+
+## Limits (honest)
+Emulator is x86_64; libopus ships ARM-only, so opus streams cannot
+decode here and a playback failure on the emulator does not prove
+failure on an ARM phone. Network/InnerTube availability on the
+runner also bounds what this smoke test can show.
