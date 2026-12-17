@@ -8,7 +8,7 @@ package com.metrolist.shared.ui.theme
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
-import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
@@ -16,15 +16,13 @@ import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Outline
 import androidx.compose.ui.graphics.Shape
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.PathFillType
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.Stroke
+import com.metrolist.shared.generated.resources.Res
+import com.metrolist.shared.generated.resources.noctone_mark
+import org.jetbrains.compose.resources.painterResource
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.text.AnnotatedString
@@ -373,62 +371,18 @@ fun ColorScheme.noctoneClay(dark: Boolean): ColorScheme =
     }
 
 /**
- * The Noctone mark, flat: a Moonlight crescent with a Mint Hush ribbon
- * circling it and flowing into a wave that ends in a Starlight sparkle.
- * Drawn on a 108-unit grid so the launcher icon and in-app tiles share
- * one geometry.
+ * The Noctone mark: Miyu's original artwork (Moonlight crescent with a
+ * Mint Hush ribbon circling it into a wave ending in a Starlight
+ * sparkle), shipped as a bitmap so the launcher icon and in-app tiles
+ * show the artwork itself rather than a redrawn approximation.
  */
 @Composable
 fun NoctoneMark(modifier: Modifier = Modifier) {
-    Canvas(modifier) {
-        val scale = size.minDimension / 108f
-        fun u(value: Float) = value * scale
-        // Ribbon segment passing behind the crescent.
-        val backRibbon =
-            Path().apply {
-                moveTo(u(26f), u(44f))
-                cubicTo(u(38f), u(34f), u(52f), u(36f), u(59f), u(46f))
-            }
-        drawPath(backRibbon, color = NoctoneClay.MintHush, style = Stroke(width = u(7f), cap = StrokeCap.Round))
-        val crescent =
-            Path().apply {
-                fillType = PathFillType.EvenOdd
-                addOval(Rect(u(16f), u(28f), u(72f), u(84f)))
-                addOval(Rect(u(35f), u(23f), u(81f), u(69f)))
-            }
-        drawPath(crescent, color = NoctoneClay.Moonlight)
-        // Ribbon crossing the front of the crescent, then the wave.
-        val ribbon =
-            Path().apply {
-                moveTo(u(15f), u(58f))
-                cubicTo(u(28f), u(70f), u(44f), u(74f), u(54f), u(66f))
-                cubicTo(u(58f), u(54f), u(62f), u(48f), u(66f), u(56f))
-                cubicTo(u(70f), u(66f), u(74f), u(66f), u(78f), u(57f))
-                cubicTo(u(81f), u(51f), u(84f), u(51f), u(87f), u(55f))
-                lineTo(u(91f), u(56f))
-                lineTo(u(87f), u(60f))
-                cubicTo(u(83f), u(64f), u(79f), u(63f), u(76f), u(58f))
-                cubicTo(u(72f), u(70f), u(66f), u(72f), u(61f), u(63f))
-                cubicTo(u(57f), u(56f), u(53f), u(56f), u(49f), u(66f))
-                cubicTo(u(40f), u(78f), u(24f), u(74f), u(15f), u(66f))
-                close()
-            }
-        drawPath(ribbon, color = NoctoneClay.MintHush)
-        // Starlight sparkle at the ribbon's end.
-        val star =
-            Path().apply {
-                moveTo(u(93f), u(49f))
-                lineTo(u(94.6f), u(54.4f))
-                lineTo(u(100f), u(56f))
-                lineTo(u(94.6f), u(57.6f))
-                lineTo(u(93f), u(63f))
-                lineTo(u(91.4f), u(57.6f))
-                lineTo(u(86f), u(56f))
-                lineTo(u(91.4f), u(54.4f))
-                close()
-            }
-        drawPath(star, color = NoctoneClay.Starlight)
-    }
+    Image(
+        painter = painterResource(Res.drawable.noctone_mark),
+        contentDescription = null,
+        modifier = modifier,
+    )
 }
 
 /**
