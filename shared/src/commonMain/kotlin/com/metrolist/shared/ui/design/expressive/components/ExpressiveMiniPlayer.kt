@@ -30,6 +30,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LoadingIndicator
@@ -92,6 +93,8 @@ import com.metrolist.shared.ui.components.rememberTrackMarquee
 import com.metrolist.shared.ui.haptics.HapticEvent
 import com.metrolist.shared.ui.haptics.rememberMetrolistHaptics
 import com.metrolist.shared.ui.icons.MetrolistIcons
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
 import com.metrolist.shared.ui.theme.rememberReducedMotion
 import com.metrolist.shared.ui.tv.tvFocusHighlight
 import kotlinx.coroutines.launch
@@ -211,7 +214,14 @@ fun ExpressiveMiniPlayer(
         color = containerColor,
         elevation = 3.dp,
     ) {
-        BoxWithConstraints(Modifier.fillMaxWidth().padding(start = 10.dp, end = 12.dp)) {
+        Box(Modifier.fillMaxSize()) {
+            Box(
+                modifier =
+                    Modifier
+                        .fillMaxSize()
+                        .musikitaClay(RoundedCornerShape(ExpressiveMiniPlayerCornerRadius), MusikitaClayVariant.CLAY, elevation = 6.dp),
+            )
+            BoxWithConstraints(Modifier.fillMaxWidth().padding(start = 10.dp, end = 12.dp)) {
             val controlsMaxWidth = maxWidth * 0.5f
             Row(
                 modifier = Modifier.fillMaxWidth().height(ExpressiveMiniPlayerHeight),
@@ -415,6 +425,7 @@ fun ExpressiveMiniPlayer(
                         }
                     }
                 }
+            }
             }
         }
     }

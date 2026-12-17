@@ -11,7 +11,6 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkHorizontally
 import androidx.compose.animation.shrinkVertically
-import androidx.compose.foundation.background
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -40,6 +39,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
@@ -48,6 +48,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.metrolist.shared.ui.components.focusOutline
+import com.metrolist.shared.ui.theme.MusikitaClay
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
 
 val LocalFloatingNavBar = compositionLocalOf { false }
 
@@ -117,11 +120,10 @@ private fun <T> FloatingNavigationBar(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Surface(
-            modifier = Modifier.wrapContentWidth().height(FloatingBarHeight),
+            modifier = Modifier.wrapContentWidth().height(FloatingBarHeight).musikitaClay(CircleShape, MusikitaClayVariant.CLAY, elevation = FloatingBarShadow),
             shape = CircleShape,
-            color = MaterialTheme.colorScheme.surfaceContainer,
+            color = Color.Transparent,
             contentColor = MaterialTheme.colorScheme.onSurface,
-            shadowElevation = FloatingBarShadow,
         ) {
             Row(
                 modifier = Modifier.wrapContentWidth().padding(horizontal = 8.dp),
@@ -141,21 +143,20 @@ private fun <T> FloatingNavigationBar(
 
         if (separateItem != null) {
             val selected = separateItem.key == selectedKey
-            val container by animateColorAsState(
-                if (selected) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceContainer,
-                label = "floatingSearchContainer",
-            )
             val content by animateColorAsState(
-                if (selected) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onSurface,
+                if (selected) MusikitaClay.OnLime else MaterialTheme.colorScheme.onSurface,
                 label = "floatingSearchContent",
             )
             Surface(
                 onClick = { onSelect(separateItem.key) },
-                modifier = Modifier.size(FloatingBarHeight).then(itemModifier(separateItem.key)),
+                modifier =
+                    Modifier
+                        .size(FloatingBarHeight)
+                        .musikitaClay(CircleShape, if (selected) MusikitaClayVariant.LIME else MusikitaClayVariant.CLAY, elevation = FloatingBarShadow)
+                        .then(itemModifier(separateItem.key)),
                 shape = CircleShape,
-                color = container,
+                color = Color.Transparent,
                 contentColor = content,
-                shadowElevation = FloatingBarShadow,
             ) {
                 Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxSize()) {
                     Icon(
@@ -175,12 +176,8 @@ private fun <T> FloatingNavigationItem(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val indicator by animateColorAsState(
-        if (selected) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0f),
-        label = "floatingItemIndicator",
-    )
     val contentColor by animateColorAsState(
-        if (selected) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
+        if (selected) MusikitaClay.OnLime else MaterialTheme.colorScheme.onSurfaceVariant,
         label = "floatingItemContent",
     )
     Row(
@@ -188,7 +185,7 @@ private fun <T> FloatingNavigationItem(
             modifier
                 .height(FloatingItemHeight)
                 .clip(CircleShape)
-                .background(indicator)
+                .then(if (selected) Modifier.musikitaClay(CircleShape, MusikitaClayVariant.LIME, elevation = 2.dp) else Modifier)
                 .focusOutline(CircleShape)
                 .selectable(
                     selected = selected,
