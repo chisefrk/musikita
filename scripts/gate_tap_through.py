@@ -16,9 +16,10 @@ PKG = "com.chisefrk.musikita"
 
 # Buttons that advance onboarding, in priority order (EN + ID).
 ADVANCE = [
-    "mulai penyiapan", "get started", "start listening", "continue", "next",
-    "finish setup", "finish", "done", "skip", "mulai", "lanjut", "lanjutkan",
-    "berikutnya", "selesai", "lewati", "ya", "tidak", "yes", "no", "ok",
+    "mulai penyiapan", "begin setup", "get started", "start listening",
+    "continue", "next", "finish setup", "finish", "done", "skip", "begin",
+    "mulai", "lanjut", "lanjutkan", "berikutnya", "selesai", "lewati",
+    "ya", "tidak", "yes", "no", "ok",
 ]
 # Permission dialogs: decline is enough to proceed.
 PERMISSION = ["don't allow", "dont allow", "deny", "jangan izinkan", "tolak", "allow", "izinkan"]
@@ -88,6 +89,25 @@ def find(root, needles, clickable_only=True):
     return None, None
 
 
+def fallback_cta(root):
+    """Bottom-most wide clickable node: the primary CTA when labels miss."""
+    best = None
+    for el in root.iter("node"):
+        a = el.attrib
+        if a.get("clickable") != "true":
+            continue
+        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", a.get("bounds") or "")
+        if not m:
+            continue
+        x1, y1, x2, y2 = map(int, m.groups())
+        if x2 - x1 > 600 and y1 > 1500:
+            if best is None or y1 > best[1]:
+                best = ((x1 + x2) // 2, y1, (y1 + y2) // 2)
+    if best:
+        return (best[0], best[2]), "primary-cta"
+    return None, None
+
+
 def tap(c, label):
     print(f"tap {label!r} at {c}")
     sh("adb", "shell", "input", "tap", str(c[0]), str(c[1]))
@@ -103,6 +123,8 @@ def main():
         c, label = find(root, PERMISSION)
         if c is None:
             c, label = find(root, ADVANCE)
+        if c is None:
+            c, label = fallback_cta(root)
         if c is None:
             print("no advance button found; onboarding likely done")
             break

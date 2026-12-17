@@ -53,6 +53,8 @@ jobs:
             adb wait-for-device
             adb install -r app.apk
             adb shell cmd locale set-app-locales com.chisefrk.musikita --locales id-ID || true
+            adb shell settings put system system_locales id-ID || true
+            adb shell cmd locale get-app-locales com.chisefrk.musikita || true
             adb shell monkey -p com.chisefrk.musikita -c android.intent.category.LAUNCHER 1
             sleep 25
             adb exec-out screencap -p > shots/01-onboarding.png
