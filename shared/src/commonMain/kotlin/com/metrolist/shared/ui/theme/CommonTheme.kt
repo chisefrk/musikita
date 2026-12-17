@@ -40,7 +40,7 @@ import com.metrolist.shared.utils.artworkColors
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-val DefaultThemeColor = Color(0xFF6750A4)
+val DefaultThemeColor = MusikitaClay.Accent
 
 val LocalPlayerDarkThemeColorScheme = staticCompositionLocalOf<ColorScheme?> { null }
 
@@ -95,8 +95,15 @@ fun MetrolistTheme(
     playerDarkColorScheme: ColorScheme? = null,
     content: @Composable () -> Unit,
 ) {
-    val baseColorScheme = colorScheme ?: rememberDynamicColorScheme(seedColor, darkTheme, seedFromArtwork)
-    val darkPlayerColorScheme = playerDarkColorScheme ?: rememberDynamicColorScheme(seedColor, true, seedFromArtwork)
+    val generatedColorScheme = colorScheme ?: rememberDynamicColorScheme(seedColor, darkTheme, seedFromArtwork)
+    val generatedDarkPlayerColorScheme = playerDarkColorScheme ?: rememberDynamicColorScheme(seedColor, true, seedFromArtwork)
+    // Musikita clay is the fork default: it applies on the default seed path
+    // only, so artwork-driven Material You and custom seed colours keep
+    // their generated schemes.
+    val clayDefault = colorScheme == null && seedColor == DefaultThemeColor && !seedFromArtwork
+    val baseColorScheme = if (clayDefault) generatedColorScheme.musikitaClay(darkTheme) else generatedColorScheme
+    val darkPlayerColorScheme =
+        if (clayDefault) generatedDarkPlayerColorScheme.musikitaClay(true) else generatedDarkPlayerColorScheme
 
     val colorScheme =
         remember(baseColorScheme, pureBlack, darkTheme) {
