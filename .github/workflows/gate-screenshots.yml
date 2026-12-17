@@ -38,6 +38,11 @@ jobs:
           ls -lh apk
           cp apk/*.apk app.apk
           echo "APK: $(ls apk)"
+          # Previous release for the install-over proof (v5 -> current).
+          mkdir -p apk-old
+          gh release download v5 --pattern '*.apk' --dir apk-old || true
+          cp apk-old/*.apk old.apk 2>/dev/null || echo "no v5 apk downloaded"
+          ls -lh old.apk 2>/dev/null || true
 
       - name: Run emulator and capture screenshots
         uses: reactivecircus/android-emulator-runner@v2
@@ -46,12 +51,19 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_6
-          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -change-locale id-ID
           disable-animations: true
           script: |
             set -x
             adb wait-for-device
-            adb install -r app.apk
+            # Phase B first: install-over proof (v5 data -> current APK).
+            if [ -f old.apk ]; then
+              python3 scripts/gate_install_over.py old.apk app.apk || true
+            else
+              echo "old.apk missing; install-over proof skipped" > shots/install-over-report.txt
+            fi
+            # Fresh-install phase: clear data so onboarding evidence is real.
+            adb shell pm clear com.chisefrk.musikita || true
             adb shell cmd locale set-app-locales com.chisefrk.musikita --locales id-ID || true
             adb shell settings put system system_locales id-ID || true
             adb shell cmd locale get-app-locales com.chisefrk.musikita || true
@@ -66,6 +78,20 @@ jobs:
             sleep 25
             adb exec-out screencap -p > shots/01-onboarding.png
             adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml shots/01-ui.xml || true
+            # Locale guard: gate evidence must be Bahasa Indonesia. If the
+            # first launch came up in English, re-apply id-ID and relaunch.
+            if ! grep -qi "Selamat datang\|Mulai penyiapan" shots/01-ui.xml; then
+              echo "onboarding not Indonesian yet; re-applying id-ID locale"
+              adb shell cmd locale set-app-locales com.chisefrk.musikita --locales id-ID || true
+              adb shell settings put system system_locales id-ID || true
+              adb shell am force-stop com.chisefrk.musikita
+              sleep 2
+              adb shell monkey -p com.chisefrk.musikita -c android.intent.category.LAUNCHER 1
+              sleep 20
+              adb exec-out screencap -p > shots/01-onboarding.png
+              adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml shots/01-ui.xml || true
+            fi
+            grep -qi "Selamat datang\|Mulai penyiapan" shots/01-ui.xml && echo "LOCALE OK: onboarding Indonesian" || echo "LOCALE WARNING: onboarding not Indonesian"
             python3 scripts/gate_tap_through.py || true
             adb exec-out screencap -p > shots/09-after-tap-through.png
             adb shell am force-stop com.chisefrk.musikita
@@ -104,7 +130,7 @@ jobs:
           fi
           mkdir -p "$RUN_DIR"
           cp shots/*.png "$RUN_DIR/" 2>/dev/null || true
-          cp shots/*.xml shots/logcat-tail.txt "$RUN_DIR/" 2>/dev/null || true
+          cp shots/*.xml shots/logcat-tail.txt shots/*-report.txt "$RUN_DIR/" 2>/dev/null || true
           {
             echo "# Gate screenshots run ${{ github.run_id }}"
             echo

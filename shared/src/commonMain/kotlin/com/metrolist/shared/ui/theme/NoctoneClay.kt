@@ -303,11 +303,13 @@ fun Modifier.noctoneClayBall(shape: Shape): Modifier {
 fun ColorScheme.noctoneClay(dark: Boolean): ColorScheme =
     if (dark) {
         copy(
-            primary = NoctoneClay.Accent,
-            onPrimary = NoctoneClay.OnLime,
+            // Lime discipline: primary is Moonlight. Lime (Accent) is reserved
+            // for the wordmark dot, play controls and the active chip only.
+            primary = NoctoneClay.Moonlight,
+            onPrimary = NoctoneClay.Midnight,
             primaryContainer = Color(0xFF1B2650),
             onPrimaryContainer = NoctoneClay.Starlight,
-            inversePrimary = Color(0xFF4A7A12),
+            inversePrimary = Color(0xFF2F5AA8),
             secondary = NoctoneClay.Moonlight,
             onSecondary = Color(0xFF0B1026),
             secondaryContainer = Color(0xFF1E2A52),
@@ -342,10 +344,10 @@ fun ColorScheme.noctoneClay(dark: Boolean): ColorScheme =
             primaryContainer = Color(0xFFDCEBFF),
             onPrimaryContainer = Color(0xFF0B1026),
             inversePrimary = NoctoneClay.Moonlight,
-            secondary = Color(0xFF1F7A4D),
+            secondary = Color(0xFF6A4FB0),
             onSecondary = Color.White,
-            secondaryContainer = NoctoneClay.MintHush,
-            onSecondaryContainer = Color(0xFF0B2A1A),
+            secondaryContainer = Color(0xFFF0E7FF),
+            onSecondaryContainer = Color(0xFF241640),
             tertiary = Color(0xFF6A4FB0),
             onTertiary = Color.White,
             tertiaryContainer = Color(0xFFF0E7FF),

@@ -25,6 +25,10 @@ ADVANCE = [
 PERMISSION = ["don't allow", "dont allow", "deny", "jangan izinkan", "tolak", "allow", "izinkan"]
 SETTINGS = ["settings", "pengaturan"]
 APPEARANCE = ["appearance", "tampilan", "theme", "tema"]
+LIBRARY = ["koleksi", "library"]
+SEARCH = ["cari", "search"]
+ABOUT = ["tentang", "about"]
+APP_ICON = ["ikon aplikasi", "app icon"]
 
 
 def sh(*args, timeout=60):
@@ -114,6 +118,107 @@ def tap(c, label):
     time.sleep(4)
 
 
+def back():
+    sh("adb", "shell", "input", "keyevent", "4")
+    time.sleep(2)
+
+
+def swipe_up():
+    sh("adb", "shell", "input", "swipe", "540", "1800", "540", "700", "300")
+    time.sleep(2)
+
+
+def labels_of(root):
+    if root is None:
+        return ""
+    return " ".join(
+        (el.attrib.get("text") or "") + " " + (el.attrib.get("content-desc") or "")
+        for el in root.iter("node")
+    ).lower()
+
+
+def find_scrolling(needles, tries=4):
+    """Find a label, scrolling down between attempts."""
+    for i in range(tries):
+        root = dump()
+        if root is not None:
+            c, label = find(root, needles, clickable_only=False)
+            if c:
+                return c, label
+        if i < tries - 1:
+            swipe_up()
+    return None, None
+
+
+def open_settings():
+    root = dump()
+    if root is not None:
+        c, label = find(root, SETTINGS, clickable_only=False)
+        if c:
+            tap(c, label)
+            return True
+    out = sh("adb", "shell", "wm", "size")
+    m = re.search(r"(\d+)x(\d+)", out.stdout)
+    w = int(m.group(1)) if m else 1080
+    tap((w - 80, 215), "profile-avatar")
+    root = dump()
+    if root is not None:
+        c, label = find(root, SETTINGS, clickable_only=False)
+        if c:
+            tap(c, label)
+            return True
+    return False
+
+
+def first_card(root):
+    """First large clickable card in the home content area."""
+    best = None
+    for el in root.iter("node"):
+        a = el.attrib
+        if a.get("clickable") != "true":
+            continue
+        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", a.get("bounds") or "")
+        if not m:
+            continue
+        x1, y1, x2, y2 = map(int, m.groups())
+        if x2 - x1 > 280 and y2 - y1 > 200 and 500 < y1 < 1700:
+            if best is None or y1 < best[1]:
+                best = ((x1 + x2) // 2, y1, (y1 + y2) // 2)
+    if best:
+        return (best[0], best[2])
+    return None
+
+
+def write_smoke_report(note):
+    lines = ["# Smoke test playback (emulator)", "", note, ""]
+    out = sh("adb", "shell", "dumpsys", "media_session")
+    session = [ln.strip() for ln in out.stdout.splitlines() if "state=" in ln or "PlaybackState" in ln][:12]
+    lines.append("## media_session (state lines)")
+    lines.extend(session or ["(no media session state lines found)"])
+    lines.append("")
+    log = sh("adb", "logcat", "-d", "-t", "600")
+    hits = [
+        ln.strip()
+        for ln in log.stdout.splitlines()
+        if re.search(r"exoplayer|playback.*error|source error|decoder|opus", ln, re.I)
+    ][:20]
+    lines.append("## logcat playback lines")
+    lines.extend(hits or ["(none matched)"])
+    lines.extend(
+        [
+            "",
+            "## Limits (honest)",
+            "Emulator is x86_64; libopus ships ARM-only, so opus streams cannot",
+            "decode here and a playback failure on the emulator does not prove",
+            "failure on an ARM phone. Network/InnerTube availability on the",
+            "runner also bounds what this smoke test can show.",
+        ]
+    )
+    with open("shots/smoke-report.txt", "w") as f:
+        f.write("\n".join(lines) + "\n")
+    print("smoke report written")
+
+
 def main():
     step = 2
     for _ in range(10):
@@ -184,6 +289,86 @@ def main():
                     print("appearance entry not found on settings screen")
         else:
             print("settings entry not found on home screen")
+
+    # --- Expanded gate surfaces (v7) ---
+    # Back to home, then library empty state.
+    back()
+    back()
+    root = dump()
+    if root is not None:
+        c, label = find(root, LIBRARY, clickable_only=False)
+        if c:
+            tap(c, label)
+            shot(f"{step:02d}-library-empty.png")
+            step += 1
+    # Search empty state + no-results surface.
+    root = dump()
+    if root is not None:
+        c, label = find(root, SEARCH, clickable_only=False)
+        if c:
+            tap(c, label)
+            shot(f"{step:02d}-search-empty.png")
+            step += 1
+            sh("adb", "shell", "input", "text", "zzqqxxyy")
+            time.sleep(6)
+            shot(f"{step:02d}-search-noresults.png")
+            step += 1
+            back()
+            back()
+    # Player / mini-player smoke attempt from home.
+    root = dump()
+    if root is not None:
+        c, label = find(root, ["beranda", "home"], clickable_only=False)
+        if c:
+            tap(c, label)
+    root = dump()
+    played = False
+    if root is not None:
+        card = first_card(root)
+        if card:
+            tap(card, "home-card")
+            time.sleep(10)
+            shot(f"{step:02d}-player-attempt.png")
+            step += 1
+            played = True
+            root = dump()
+            lab = labels_of(root)
+            if "jeda" in lab or "pause" in lab or "putar" in lab:
+                # Mini-player bar sits above the bottom nav; tap to expand.
+                tap((540, 2050), "mini-player")
+                shot(f"{step:02d}-player-expanded.png")
+                step += 1
+            sh("adb", "shell", "input", "swipe", "540", "0", "540", "1200", "300")
+            time.sleep(2)
+            shot(f"{step:02d}-notification-controls.png")
+            step += 1
+            back()
+    write_smoke_report(
+        "Tapped the first home card and waited 10s; screenshots "
+        f"{'captured' if played else 'not captured (no card found)'}."
+    )
+    # About / license surface.
+    if open_settings():
+        c, label = find_scrolling(ABOUT)
+        if c:
+            tap(c, label)
+            shot(f"{step:02d}-about.png")
+            step += 1
+            swipe_up()
+            shot(f"{step:02d}-about-license.png")
+            step += 1
+            back()
+        # Icon picker surface.
+        c, label = find_scrolling(APPEARANCE)
+        if c:
+            tap(c, label)
+            c, label = find_scrolling(APP_ICON)
+            if c:
+                tap(c, label)
+                shot(f"{step:02d}-icon-picker.png")
+                step += 1
+                back()
+        back()
 
     # Foreground package sanity check.
     out = sh("adb", "shell", "dumpsys", "activity", "activities")

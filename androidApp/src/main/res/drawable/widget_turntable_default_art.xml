@@ -6,6 +6,6 @@
         </shape>
     </item>
     <item
-        android:drawable="@drawable/ic_launcher_foreground"
+        android:drawable="@drawable/noctone_widget_glyph_tinted"
         android:gravity="center" />
 </layer-list>

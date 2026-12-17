@@ -57,6 +57,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Stroke
@@ -71,6 +72,7 @@ import androidx.compose.ui.semantics.paneTitle
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.metrolist.shared.ui.theme.NoctoneClayVariant
@@ -214,15 +216,6 @@ private fun OnboardingPageLayout(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(10.dp),
                             ) {
-                                Box(
-                                    modifier =
-                                        Modifier
-                                            .size(42.dp)
-                                            .noctoneClay(RoundedCornerShape(14.dp), NoctoneClayVariant.MIDNIGHT, elevation = 6.dp),
-                                    contentAlignment = Alignment.Center,
-                                ) {
-                                    welcomeContent(Modifier.size(26.dp))
-                                }
                                 Column {
                                     Text(
                                         noctoneWordmarkText(stringResource(Res.string.app_name)),
@@ -252,8 +245,24 @@ private fun OnboardingPageLayout(
                                     .verticalScrollWithDrag(scrollState)
                                     .heightIn(min = viewportHeight)
                                     .padding(horizontal = gutter, vertical = if (availableHeight < 500.dp) 16.dp else 32.dp),
-                                verticalArrangement = if (pageWelcome) Arrangement.Bottom else Arrangement.Top,
+                                verticalArrangement = Arrangement.Top,
+                                horizontalAlignment = if (pageWelcome) Alignment.CenterHorizontally else Alignment.Start,
                             ) {
+                                if (pageWelcome) {
+                                    // Key visual: the Miyu mark large and centred,
+                                    // filling the middle of the welcome screen.
+                                    val keySize = minOf(maxWidth * 0.66f, viewportHeight * 0.36f, 300.dp)
+                                    Box(
+                                        modifier =
+                                            Modifier
+                                                .size(keySize)
+                                                .noctoneClay(RoundedCornerShape(56.dp), NoctoneClayVariant.MIDNIGHT, elevation = 12.dp),
+                                        contentAlignment = Alignment.Center,
+                                    ) {
+                                        welcomeContent(Modifier.fillMaxSize().padding(20.dp))
+                                    }
+                                    Spacer(Modifier.height(28.dp))
+                                }
                                 if (!pageWelcome) {
                                     Icon(
                                         pageContent.icon,
@@ -267,6 +276,7 @@ private fun OnboardingPageLayout(
                                     stringResource(Res.string.onboarding_step_of, pageContent.step, pageContent.stepCount),
                                     style = MaterialTheme.typography.labelLarge,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    textAlign = if (pageWelcome) TextAlign.Center else TextAlign.Start,
                                     modifier = Modifier.padding(bottom = 8.dp),
                                 )
                                 Text(
@@ -275,12 +285,14 @@ private fun OnboardingPageLayout(
                                     fontWeight = FontWeight.Normal,
                                     fontSize = 32.sp,
                                     lineHeight = 40.sp,
+                                    textAlign = if (pageWelcome) TextAlign.Center else TextAlign.Start,
                                     modifier = Modifier.widthIn(max = 540.dp).semantics { heading() },
                                 )
                                 Text(
                                     pageContent.description,
                                     style = MaterialTheme.typography.bodyLarge,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    textAlign = if (pageWelcome) TextAlign.Center else TextAlign.Start,
                                     modifier = Modifier.padding(top = 16.dp).widthIn(max = 540.dp),
                                 )
                                 val details =
@@ -436,6 +448,9 @@ private fun WelcomeBackdrop(
     val outline = MaterialTheme.colorScheme.outlineVariant
     val accent = MaterialTheme.colorScheme.primary
     val surface = MaterialTheme.colorScheme.surface
+    val backdropBackground = MaterialTheme.colorScheme.background
+    val backdropLowest = MaterialTheme.colorScheme.surfaceContainerLowest
+    val waveTertiary = MaterialTheme.colorScheme.tertiary
     LaunchedEffect(motionEnabled, paused) {
         if (motionEnabled) {
             motion.animateTo(0f, tween((9000 * motion.value).toInt(), easing = FastOutSlowInEasing))
@@ -445,6 +460,44 @@ private fun WelcomeBackdrop(
     }
     Canvas(Modifier.fillMaxSize()) {
         val progress = motion.value
+        // Night backdrop: gradient sky, stars and a sound-wave ribbon so the
+        // welcome screen reads as a key visual, not empty black.
+        drawRect(
+            brush =
+                Brush.verticalGradient(
+                    colors = listOf(surface, backdropBackground, backdropLowest),
+                ),
+        )
+        drawRect(
+            brush =
+                Brush.radialGradient(
+                    colors = listOf(accent.copy(alpha = 0.10f), Color.Transparent),
+                    center = Offset(size.width * 0.5f, size.height * 0.30f),
+                    radius = size.maxDimension * 0.55f,
+                ),
+        )
+        val stars =
+            listOf(
+                0.08f to 0.10f, 0.22f to 0.22f, 0.38f to 0.07f, 0.55f to 0.16f,
+                0.70f to 0.08f, 0.86f to 0.20f, 0.14f to 0.38f, 0.90f to 0.36f,
+                0.30f to 0.46f, 0.64f to 0.42f, 0.48f to 0.55f, 0.80f to 0.58f,
+            )
+        stars.forEachIndexed { index, (fx, fy) ->
+            drawCircle(
+                color = Color.White.copy(alpha = if (index % 3 == 0) 0.55f else 0.28f),
+                radius = if (index % 3 == 0) 2.2.dp.toPx() else 1.3.dp.toPx(),
+                center = Offset(size.width * fx, size.height * fy),
+            )
+        }
+        val waveY = size.height * (0.60f + progress * 0.01f)
+        val wave =
+            Path().apply {
+                moveTo(-size.width * 0.05f, waveY)
+                cubicTo(size.width * 0.18f, waveY - size.height * 0.05f, size.width * 0.30f, waveY + size.height * 0.05f, size.width * 0.48f, waveY)
+                cubicTo(size.width * 0.66f, waveY - size.height * 0.06f, size.width * 0.78f, waveY + size.height * 0.04f, size.width * 1.05f, waveY - size.height * 0.02f)
+            }
+        drawPath(wave, waveTertiary.copy(alpha = 0.22f), style = Stroke(5.dp.toPx()))
+        drawPath(wave, accent.copy(alpha = 0.30f), style = Stroke(2.dp.toPx()))
         val diameter = minOf(size.width * 1.15f, size.height * 0.9f)
         rotate(-24f + progress * 8f, pivot = Offset(size.width * 0.2f, size.height * 0.85f)) {
             drawOval(

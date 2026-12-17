@@ -643,7 +643,7 @@ fun SettingsMainSwitch(
             modifier
                 .fillMaxWidth()
                 .height(height)
-                .noctoneClay(CircleShape, if (checked) NoctoneClayVariant.LIME else NoctoneClayVariant.SOFT, elevation = 6.dp)
+                .noctoneClay(CircleShape, NoctoneClayVariant.SOFT, elevation = 6.dp)
                 .focusOutline(CircleShape)
                 .toggleable(
                     value = checked,
@@ -665,7 +665,7 @@ fun SettingsMainSwitch(
             maxLines = 1,
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.Medium,
-            color = (if (checked) NoctoneClay.OnLime else colors.onSurface).copy(alpha = if (enabled) 1f else 0.38f),
+            color = colors.onSurface.copy(alpha = if (enabled) 1f else 0.38f),
         )
         ExpressiveSwitch(
             checked = checked,

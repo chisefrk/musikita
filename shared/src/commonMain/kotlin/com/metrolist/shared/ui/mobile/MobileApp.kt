@@ -295,6 +295,7 @@ import com.metrolist.shared.ui.theme.MdSpacing
 import com.metrolist.shared.ui.theme.MetrolistTheme
 import com.metrolist.shared.ui.theme.NoctoneClay
 import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.NoctoneMark
 import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.theme.noctoneClayBackground
 import com.metrolist.shared.ui.theme.rememberArtworkSeedColor
@@ -949,15 +950,10 @@ fun MobileApp(
                                                 modifier =
                                                     Modifier
                                                         .size(32.dp)
-                                                        .noctoneClay(RoundedCornerShape(11.dp), NoctoneClayVariant.LIME, elevation = 5.dp),
+                                                        .noctoneClay(RoundedCornerShape(11.dp), NoctoneClayVariant.MIDNIGHT, elevation = 5.dp),
                                                 contentAlignment = Alignment.Center,
                                             ) {
-                                                Icon(
-                                                    MetrolistIcons.Filled.MusicNote,
-                                                    contentDescription = null,
-                                                    tint = NoctoneClay.OnLime,
-                                                    modifier = Modifier.size(19.dp),
-                                                )
+                                                NoctoneMark(Modifier.size(24.dp))
                                             }
                                             Spacer(Modifier.width(10.dp))
                                             Text(

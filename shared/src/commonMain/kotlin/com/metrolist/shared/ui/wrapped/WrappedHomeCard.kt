@@ -96,9 +96,10 @@ private fun WrappedHomeCardContent(
     year: String,
     onClick: () -> Unit,
 ) {
-    val content = NoctoneClay.OnLime
-    val badge = NoctoneClay.OnLime
-    val onBadge = NoctoneClay.LimeLight
+    // Lime discipline: midnight surface, lime only on the small year badge.
+    val content = NoctoneClay.Starlight
+    val badge = NoctoneClay.Accent
+    val onBadge = NoctoneClay.OnLime
     val playback = LocalPlaybackController.current
     val isPlaying by remember(playback) { playback.state.map { it.isPlaying }.distinctUntilChanged() }
         .collectAsState(playback.state.value.isPlaying)
@@ -110,7 +111,7 @@ private fun WrappedHomeCardContent(
             Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 16.dp, vertical = 8.dp)
-                .noctoneClay(RoundedCornerShape(28.dp), NoctoneClayVariant.LIME, elevation = 8.dp),
+                .noctoneClay(RoundedCornerShape(28.dp), NoctoneClayVariant.MIDNIGHT, elevation = 8.dp),
         shape = RoundedCornerShape(28.dp),
         color = Color.Transparent,
         contentColor = content,
@@ -136,9 +137,13 @@ private fun WrappedHomeCardContent(
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                 )
-                Text(stringResource(Res.string.wrapped_home_body), style = MaterialTheme.typography.bodyMedium)
+                Text(
+                    stringResource(Res.string.wrapped_home_body),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = NoctoneClay.Moonlight.copy(alpha = 0.85f),
+                )
             }
-            Icon(MetrolistIcons.AutoMirrored.Filled.ArrowForward, null)
+            Icon(MetrolistIcons.AutoMirrored.Filled.ArrowForward, null, tint = NoctoneClay.Moonlight)
         }
     }
 }

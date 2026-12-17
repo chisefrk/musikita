@@ -48,6 +48,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.metrolist.shared.ui.components.focusOutline
+import androidx.compose.foundation.background
 import com.metrolist.shared.ui.theme.NoctoneClay
 import com.metrolist.shared.ui.theme.NoctoneClayVariant
 import com.metrolist.shared.ui.theme.noctoneClay
@@ -144,7 +145,7 @@ private fun <T> FloatingNavigationBar(
         if (separateItem != null) {
             val selected = separateItem.key == selectedKey
             val content by animateColorAsState(
-                if (selected) NoctoneClay.OnLime else MaterialTheme.colorScheme.onSurface,
+                MaterialTheme.colorScheme.onSurface,
                 label = "floatingSearchContent",
             )
             Surface(
@@ -152,7 +153,7 @@ private fun <T> FloatingNavigationBar(
                 modifier =
                     Modifier
                         .size(FloatingBarHeight)
-                        .noctoneClay(CircleShape, if (selected) NoctoneClayVariant.LIME else NoctoneClayVariant.CLAY, elevation = FloatingBarShadow)
+                        .noctoneClay(CircleShape, if (selected) NoctoneClayVariant.SOFT else NoctoneClayVariant.CLAY, elevation = FloatingBarShadow)
                         .then(itemModifier(separateItem.key)),
                 shape = CircleShape,
                 color = Color.Transparent,
@@ -177,7 +178,7 @@ private fun <T> FloatingNavigationItem(
     modifier: Modifier = Modifier,
 ) {
     val contentColor by animateColorAsState(
-        if (selected) NoctoneClay.OnLime else MaterialTheme.colorScheme.onSurfaceVariant,
+        if (selected) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,
         label = "floatingItemContent",
     )
     Row(
@@ -185,7 +186,7 @@ private fun <T> FloatingNavigationItem(
             modifier
                 .height(FloatingItemHeight)
                 .clip(CircleShape)
-                .then(if (selected) Modifier.noctoneClay(CircleShape, NoctoneClayVariant.LIME, elevation = 2.dp) else Modifier)
+                .then(if (selected) Modifier.noctoneClay(CircleShape, NoctoneClayVariant.SOFT, elevation = 2.dp) else Modifier)
                 .focusOutline(CircleShape)
                 .selectable(
                     selected = selected,
@@ -215,5 +216,11 @@ private fun <T> FloatingNavigationItem(
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
         )
+        if (selected) {
+            // Lime discipline: the active tab carries a small lime dot,
+            // echoing the wordmark dot, instead of a full lime pill.
+            Spacer(Modifier.width(6.dp))
+            Box(Modifier.size(5.dp).background(NoctoneClay.Accent, CircleShape))
+        }
     }
 }

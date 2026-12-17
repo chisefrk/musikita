@@ -13,9 +13,9 @@ import com.metrolist.shared.ui.haptics.MetrolistHapticsProvider
 
 private val LightColors =
     lightColorScheme(
-        primary = Color(0xFF4A7A12),
+        primary = Color(0xFF2F5AA8),
         onPrimary = Color.White,
-        secondary = Color(0xFF5C8A1E),
+        secondary = Color(0xFF6A4FB0),
         onSecondary = Color.White,
         background = Color(0xFFF4F4EE),
         onBackground = Color(0xFF1D2018),
@@ -27,10 +27,10 @@ private val LightColors =
 
 private val DarkColors =
     darkColorScheme(
-        primary = NoctoneClay.Accent,
-        onPrimary = NoctoneClay.OnLime,
-        secondary = NoctoneClay.LimeDark,
-        onSecondary = NoctoneClay.OnLime,
+        primary = NoctoneClay.Moonlight,
+        onPrimary = NoctoneClay.Midnight,
+        secondary = NoctoneClay.LavenderDusk,
+        onSecondary = Color(0xFF241640),
         background = Color(0xFF101010),
         onBackground = Color(0xFFF2F2ED),
         surface = NoctoneClay.ClayBottom,

@@ -153,6 +153,24 @@ def save_density_assets(master: Image.Image, stem: str) -> None:
         mono.resize((size, size), Image.Resampling.LANCZOS).save(out_dir / f"{stem}_monochrome.png", optimize=True)
 
 
+def save_widget_glyph(master: Image.Image) -> None:
+    """White Miyu silhouette for widget placeholders (tint slot)."""
+    alpha = np.array(master)[:, :, 3]
+    box = bbox(alpha > 0)
+    glyph = Image.fromarray(
+        np.dstack([np.full_like(alpha, 255), np.full_like(alpha, 255), np.full_like(alpha, 255), alpha]),
+        "RGBA",
+    ).crop(box)
+    sizes = {"drawable-mdpi": 72, "drawable-hdpi": 108, "drawable-xhdpi": 144, "drawable-xxhdpi": 216, "drawable-xxxhdpi": 288}
+    for folder, size in sizes.items():
+        canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        target = round(size * 0.8)
+        scale = target / max(glyph.width, glyph.height)
+        resized = glyph.resize((round(glyph.width * scale), round(glyph.height * scale)), Image.Resampling.LANCZOS)
+        canvas.alpha_composite(resized, ((size - resized.width) // 2, (size - resized.height) // 2))
+        canvas.save(ROOT / "androidApp/src/main/res" / folder / "noctone_widget_glyph.png", optimize=True)
+
+
 def save_mark(master: Image.Image) -> None:
     # In-app mark: same centred Miyu artwork on a transparent 512 px canvas.
     mark = master.resize((512, 512), Image.Resampling.LANCZOS)
@@ -251,6 +269,7 @@ def main() -> None:
         masters[name], metrics[name] = centred_master(image, core_box)
     save_density_assets(masters["Miyu"], "noctone")
     save_density_assets(masters["Sayuri"], "noctone_alt")
+    save_widget_glyph(masters["Miyu"])
     save_mark(masters["Miyu"])
     make_proof(masters, metrics)
     report = {"before_v6": before, "after_v7": metrics}

@@ -202,7 +202,7 @@ private fun SectionActionButton(
                 Icon(
                     imageVector = icon,
                     contentDescription = contentDescription,
-                    tint = NoctoneClay.OnLime,
+                    tint = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.size(iconSize),
                 )
             }
@@ -210,19 +210,19 @@ private fun SectionActionButton(
         val pillShape = RoundedCornerShape(100.dp)
         if (onClick != null) {
             Surface(
-                modifier = surfaceSize.noctoneClay(pillShape, NoctoneClayVariant.LIME, elevation = 4.dp),
+                modifier = surfaceSize.noctoneClay(pillShape, NoctoneClayVariant.SOFT, elevation = 4.dp),
                 shape = pillShape,
                 color = Color.Transparent,
-                contentColor = NoctoneClay.OnLime,
+                contentColor = MaterialTheme.colorScheme.primary,
                 onClick = onClick,
                 content = content,
             )
         } else {
             Surface(
-                modifier = surfaceSize.noctoneClay(pillShape, NoctoneClayVariant.LIME, elevation = 4.dp),
+                modifier = surfaceSize.noctoneClay(pillShape, NoctoneClayVariant.SOFT, elevation = 4.dp),
                 shape = pillShape,
                 color = Color.Transparent,
-                contentColor = NoctoneClay.OnLime,
+                contentColor = MaterialTheme.colorScheme.primary,
                 content = content,
             )
         }
