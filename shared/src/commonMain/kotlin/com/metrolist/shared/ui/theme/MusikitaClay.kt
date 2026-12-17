@@ -81,7 +81,7 @@ private fun clayPaint(
             if (dark) {
                 ClayPaint(
                     body = listOf(MusikitaClay.InsetTop, MusikitaClay.InsetBottom),
-                    highlight = Color.White.copy(alpha = 0.05f),
+                    highlight = Color.White.copy(alpha = 0.08f),
                     innerShadow = Color.Black.copy(alpha = 0.65f),
                     dropShadow = Color.Black.copy(alpha = 0.3f),
                 )
@@ -99,7 +99,7 @@ private fun clayPaint(
             if (dark) {
                 ClayPaint(
                     body = listOf(MusikitaClay.SoftTop, MusikitaClay.SoftMid, MusikitaClay.SoftBottom),
-                    highlight = Color.White.copy(alpha = 0.08f),
+                    highlight = Color.White.copy(alpha = 0.14f),
                     innerShadow = Color.Black.copy(alpha = 0.5f),
                     dropShadow = Color.Black.copy(alpha = 0.42f),
                 )
@@ -107,7 +107,7 @@ private fun clayPaint(
                 ClayPaint(
                     body = listOf(Color(0xFFF7F7F0), Color(0xFFEDEDE2), Color(0xFFE2E2D6)),
                     highlight = Color.White.copy(alpha = 0.8f),
-                    innerShadow = Color.Black.copy(alpha = 0.1f),
+                    innerShadow = Color.Black.copy(alpha = 0.14f),
                     dropShadow = Color.Black.copy(alpha = 0.14f),
                 )
             }
@@ -117,7 +117,7 @@ private fun clayPaint(
             if (dark) {
                 ClayPaint(
                     body = listOf(MusikitaClay.ClayTop, MusikitaClay.ClayMid, MusikitaClay.ClayBottom),
-                    highlight = Color.White.copy(alpha = 0.1f),
+                    highlight = Color.White.copy(alpha = 0.17f),
                     innerShadow = Color.Black.copy(alpha = 0.55f),
                     dropShadow = Color.Black.copy(alpha = 0.5f),
                 )
@@ -125,7 +125,7 @@ private fun clayPaint(
                 ClayPaint(
                     body = listOf(Color.White, Color(0xFFF2F2EA), Color(0xFFE4E4DA)),
                     highlight = Color.White.copy(alpha = 0.9f),
-                    innerShadow = Color.Black.copy(alpha = 0.12f),
+                    innerShadow = Color.Black.copy(alpha = 0.16f),
                     dropShadow = Color.Black.copy(alpha = 0.16f),
                 )
             }
@@ -169,7 +169,7 @@ fun Modifier.musikitaClay(
                         end = Offset(size.width, size.height),
                     ),
             )
-            val edgeWidth = 3.dp.toPx()
+            val edgeWidth = 3.5.dp.toPx()
             val glowWidth = 10.dp.toPx()
             val topLeftBrush =
                 Brush.linearGradient(
@@ -215,6 +215,34 @@ fun Modifier.musikitaClay(
                 style = Stroke(width = edgeWidth),
             )
         }
+}
+
+/**
+ * Full-screen clay backdrop: a soft vertical fall from the raised surface
+ * tone into the background, with a faint accent glow pooling at the
+ * top-left so cards read as inflated clay resting on a lit surface.
+ * Colours come from the active scheme, so dynamic schemes keep their own
+ * hues and only borrow the depth.
+ */
+@Composable
+fun Modifier.musikitaClayBackground(): Modifier {
+    val scheme = MaterialTheme.colorScheme
+    return drawBehind {
+        drawRect(
+            brush =
+                Brush.verticalGradient(
+                    colors = listOf(scheme.surfaceContainerHigh, scheme.background, scheme.surfaceContainerLowest),
+                ),
+        )
+        drawRect(
+            brush =
+                Brush.radialGradient(
+                    colors = listOf(scheme.primary.copy(alpha = 0.07f), Color.Transparent),
+                    center = Offset(size.width * 0.18f, size.height * 0.04f),
+                    radius = size.maxDimension * 0.55f,
+                ),
+        )
+    }
 }
 
 /** Radial white knob from the original design (.clay-ball). */

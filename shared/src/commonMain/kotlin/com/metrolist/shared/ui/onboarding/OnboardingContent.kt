@@ -30,6 +30,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.Button
@@ -72,6 +73,9 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.musikitaClayBackground
 import androidx.graphics.shapes.Morph
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -200,7 +204,7 @@ private fun OnboardingPageLayout(
                     val pageWelcome = pageContent.page == OnboardingPage.WELCOME
                     val scrollState = rememberScrollState()
                     Column(
-                        Modifier.fillMaxSize().background(if (pageWelcome) Color.Transparent else MaterialTheme.colorScheme.surface),
+                        Modifier.fillMaxSize().then(if (pageWelcome) Modifier.background(Color.Transparent) else Modifier.musikitaClayBackground()),
                     ) {
                         if (pageWelcome) {
                             Row(
@@ -208,8 +212,20 @@ private fun OnboardingPageLayout(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(10.dp),
                             ) {
-                                welcomeContent(Modifier.size(24.dp))
-                                Text(stringResource(Res.string.app_name), style = MaterialTheme.typography.titleMedium)
+                                Box(
+                                    modifier =
+                                        Modifier
+                                            .size(42.dp)
+                                            .musikitaClay(RoundedCornerShape(14.dp), MusikitaClayVariant.LIME, elevation = 6.dp),
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    welcomeContent(Modifier.size(26.dp))
+                                }
+                                Text(
+                                    stringResource(Res.string.app_name),
+                                    style = MaterialTheme.typography.titleLarge,
+                                    fontWeight = FontWeight.Bold,
+                                )
                                 Spacer(Modifier.weight(1f))
                                 IconButton(onClick = { onPausedChange(!paused) }, shapes = IconButtonDefaults.shapes()) {
                                     Icon(

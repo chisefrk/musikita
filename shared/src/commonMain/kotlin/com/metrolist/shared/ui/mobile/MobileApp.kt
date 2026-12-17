@@ -36,6 +36,7 @@ import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.union
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -147,6 +148,7 @@ import com.metrolist.shared.generated.resources.error_occurred
 import com.metrolist.shared.generated.resources.error_unknown
 import com.metrolist.shared.generated.resources.export_logs
 import com.metrolist.shared.generated.resources.filter_library
+import com.metrolist.shared.generated.resources.app_name
 import com.metrolist.shared.generated.resources.home
 import com.metrolist.shared.generated.resources.home_load_failed
 import com.metrolist.shared.generated.resources.lastfm_session_expired_description
@@ -290,6 +292,10 @@ import com.metrolist.shared.ui.settings.rememberIosFontActions
 import com.metrolist.shared.ui.settings.rememberIosLogExportAction
 import com.metrolist.shared.ui.theme.MdSpacing
 import com.metrolist.shared.ui.theme.MetrolistTheme
+import com.metrolist.shared.ui.theme.MusikitaClay
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.musikitaClayBackground
 import com.metrolist.shared.ui.theme.rememberArtworkSeedColor
 import com.metrolist.shared.ui.theme.resolveThemeSeedColor
 import com.metrolist.shared.ui.utils.rememberFileSizeFormatter
@@ -930,18 +936,41 @@ fun MobileApp(
                         }
                     },
                     // The floating bar already reserves the bottom system inset.
-                    modifier = Modifier.consumeWindowInsets(PaddingValues(bottom = floatingContentInset)),
-                    containerColor = MaterialTheme.colorScheme.surface,
+                    modifier = Modifier.musikitaClayBackground().consumeWindowInsets(PaddingValues(bottom = floatingContentInset)),
+                    containerColor = Color.Transparent,
                     topBar = {
                         if (isTopLevelRoute) {
                             TopAppBar(
                                 title = {
-                                    Text(
-                                        text =
-                                            when (selectedTab) {
-                                                MobileRoute.Home -> {
-                                                    stringResource(Res.string.home)
-                                                }
+                                    if (selectedTab == MobileRoute.Home) {
+                                        Row(verticalAlignment = Alignment.CenterVertically) {
+                                            Box(
+                                                modifier =
+                                                    Modifier
+                                                        .size(32.dp)
+                                                        .musikitaClay(RoundedCornerShape(11.dp), MusikitaClayVariant.LIME, elevation = 5.dp),
+                                                contentAlignment = Alignment.Center,
+                                            ) {
+                                                Icon(
+                                                    MetrolistIcons.Filled.MusicNote,
+                                                    contentDescription = null,
+                                                    tint = MusikitaClay.OnLime,
+                                                    modifier = Modifier.size(19.dp),
+                                                )
+                                            }
+                                            Spacer(Modifier.width(10.dp))
+                                            Text(
+                                                text = stringResource(Res.string.app_name),
+                                                style = MaterialTheme.typography.titleLargeEmphasized,
+                                            )
+                                        }
+                                    } else {
+                                        Text(
+                                            text =
+                                                when (selectedTab) {
+                                                    MobileRoute.Home -> {
+                                                        stringResource(Res.string.home)
+                                                    }
 
                                                 MobileRoute.Library -> {
                                                     stringResource(Res.string.filter_library)
@@ -951,12 +980,13 @@ fun MobileApp(
                                                     stringResource(Res.string.mysterious_fourth_tab)
                                                 }
 
-                                                else -> {
-                                                    ""
-                                                }
-                                            },
-                                        style = MaterialTheme.typography.titleLargeEmphasized,
-                                    )
+                                                    else -> {
+                                                        ""
+                                                    }
+                                                },
+                                            style = MaterialTheme.typography.titleLargeEmphasized,
+                                        )
+                                    }
                                 },
                                 subtitle = {
                                     if (selectedTab == MobileRoute.Home && !playbackNetworkState.connected) {

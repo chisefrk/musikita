@@ -112,6 +112,8 @@ import com.metrolist.shared.ui.components.RefreshIndicator
 import com.metrolist.shared.ui.components.SwipeBackLayout
 import com.metrolist.shared.ui.components.focusOutline
 import com.metrolist.shared.ui.components.singleLineMarquee
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
 import com.metrolist.shared.ui.equalizer.MetroEqScreen
 import com.metrolist.shared.ui.haptics.rememberMetrolistHaptics
 import com.metrolist.shared.ui.icons.MetrolistIcons
@@ -1020,18 +1022,13 @@ internal fun SettingsNavigationRow(
     val interactionSource = remember { MutableInteractionSource() }
     val pressed by interactionSource.collectIsPressedAsState()
     val shape = segmentedGroupShape(first, last, pressed)
-    val containerColor by animateColorAsState(
-        if (pressed) MaterialTheme.colorScheme.surfaceContainerHighest else MaterialTheme.colorScheme.surfaceContainer,
-        label = "settingsRootRow",
-    )
     Row(
         modifier =
             modifier
                 .fillMaxWidth()
                 .heightIn(min = 72.dp)
                 .then(focusModifier(shape))
-                .clip(shape)
-                .background(containerColor)
+                .musikitaClay(shape, if (pressed) MusikitaClayVariant.INSET else MusikitaClayVariant.SOFT, elevation = 4.dp)
                 .focusOutline(shape)
                 .clickable(interactionSource = interactionSource, indication = ripple(), onClick = onClick)
                 .padding(horizontal = 16.dp, vertical = 16.dp),
@@ -1150,10 +1147,11 @@ private fun SettingsItemRow(
         return
     }
     if (item.control == SettingsControl.CUSTOM) {
-        Surface(
-            modifier = Modifier.fillMaxWidth(),
-            shape = connectedShape(first, last, outer = 20.dp, inner = 5.dp),
-            color = MaterialTheme.colorScheme.settingsRowContainerColor(),
+        Box(
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .musikitaClay(connectedShape(first, last, outer = 20.dp, inner = 5.dp), MusikitaClayVariant.SOFT, elevation = 4.dp),
         ) {
             Box(Modifier.alpha(if (item.enabled) 1f else 0.38f)) {
                 item.customContent?.invoke(onSettingValueChanged)
@@ -1164,11 +1162,6 @@ private fun SettingsItemRow(
     val interactionSource = remember { MutableInteractionSource() }
     val pressed by interactionSource.collectIsPressedAsState()
     val shape = segmentedGroupShape(first, last, pressed)
-    val background by animateColorAsState(
-        targetValue =
-            if (highlighted) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.settingsRowContainerColor(pressed),
-        label = "settingsItemRow",
-    )
     val titleColor by animateColorAsState(
         if (highlighted) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface,
         label = "settingsItemTitle",
@@ -1198,9 +1191,17 @@ private fun SettingsItemRow(
                     .bringIntoViewRequester(bringIntoViewRequester)
                     .fillMaxWidth()
                     .heightIn(min = 72.dp)
-                    .clip(shape)
-                    .background(background)
-                    .focusOutline(shape)
+                    .then(
+                        if (highlighted) {
+                            Modifier.clip(shape).background(MaterialTheme.colorScheme.primaryContainer)
+                        } else {
+                            Modifier.musikitaClay(
+                                shape,
+                                if (pressed) MusikitaClayVariant.INSET else MusikitaClayVariant.SOFT,
+                                elevation = 4.dp,
+                            )
+                        },
+                    ).focusOutline(shape)
                     .then(
                         if (item.control == SettingsControl.SWITCH && item.checked != null) {
                             Modifier.toggleable(
@@ -1346,18 +1347,19 @@ private fun NavigationPaneItem(
     last: Boolean,
     onClick: () -> Unit,
 ) {
-    val background by animateColorAsState(
-        if (selected) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceContainer,
-        label = "settingsNavigationItem",
-    )
+    val shape = connectedShape(first, last, outer = 20.dp, inner = 5.dp)
     Row(
         modifier =
             Modifier
                 .fillMaxWidth()
                 .heightIn(min = 64.dp)
-                .clip(connectedShape(first, last, outer = 20.dp, inner = 5.dp))
-                .background(background)
-                .selectable(selected = selected, role = Role.Tab, onClick = onClick)
+                .then(
+                    if (selected) {
+                        Modifier.clip(shape).background(MaterialTheme.colorScheme.secondaryContainer)
+                    } else {
+                        Modifier.musikitaClay(shape, MusikitaClayVariant.SOFT, elevation = 4.dp)
+                    },
+                ).selectable(selected = selected, role = Role.Tab, onClick = onClick)
                 .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

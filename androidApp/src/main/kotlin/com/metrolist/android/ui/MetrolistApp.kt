@@ -47,7 +47,10 @@ import androidx.compose.foundation.layout.navigationBarsIgnoringVisibility
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.union
 import androidx.compose.foundation.layout.widthIn
@@ -364,6 +367,11 @@ import com.metrolist.shared.ui.screens.SupportPrompt
 import com.metrolist.shared.ui.screens.pageKey
 import com.metrolist.shared.ui.screens.toHomeSection
 import com.metrolist.shared.ui.settings.SettingsPageId
+import com.metrolist.shared.generated.resources.app_name
+import com.metrolist.shared.ui.theme.MusikitaClay
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.musikitaClayBackground
 import com.metrolist.shared.ui.theme.resolveThemeSeedColor
 import com.metrolist.shared.ui.tv.tvFocusHighlight
 import com.metrolist.shared.ui.utils.LocalMouseScrollFactors
@@ -1042,6 +1050,7 @@ fun MetrolistApp(
                     .fillMaxSize()
                     .then(if (isAndroidTv) Modifier.onFocusChanged { tvAppHasFocus = it.hasFocus }.focusGroup() else Modifier)
                     .contextMenuAnchor(menuAnchor)
+                    .musikitaClayBackground()
                     .drawBehind {
                         val left = horizontalSystemBars.getLeft(this, layoutDirection).toFloat()
                         val right = horizontalSystemBars.getRight(this, layoutDirection).toFloat()
@@ -1493,7 +1502,14 @@ fun MetrolistApp(
                                                 exit = if (navigationMotion.enabled) fadeOut(topBarEffectsSpec) else ExitTransition.None,
                                             ) {
                                                 val topBarTitle: @Composable () -> Unit = {
-                                                    AppTitleWithUpdateWarning(
+                                                    if (displayedTopBarRoute == Screen.Home) {
+                                                        MusikitaWordmark(
+                                                            showWarning =
+                                                                hasPendingUpdate &&
+                                                                    playbackNetworkState.connected,
+                                                        )
+                                                    } else {
+                                                        AppTitleWithUpdateWarning(
                                                         title =
                                                             when (displayedTopBarRoute) {
                                                                 Screen.Home -> {
@@ -1512,12 +1528,13 @@ fun MetrolistApp(
                                                                     ""
                                                                 }
                                                             },
-                                                        // Offline the update cannot be fetched anyway, and the account badge still shows it.
-                                                        showWarning =
-                                                            hasPendingUpdate &&
-                                                                displayedTopBarRoute == Screen.Home &&
-                                                                playbackNetworkState.connected,
-                                                    )
+                                                            // Offline the update cannot be fetched anyway, and the account badge still shows it.
+                                                            showWarning =
+                                                                hasPendingUpdate &&
+                                                                    displayedTopBarRoute == Screen.Home &&
+                                                                    playbackNetworkState.connected,
+                                                        )
+                                                    }
                                                 }
                                                 val topBarSubtitle: @Composable () -> Unit = {
                                                     if (displayedTopBarRoute == Screen.Home &&
@@ -2205,6 +2222,45 @@ private fun TopBarProfileAvatar(
                     fontWeight = FontWeight.Bold,
                 )
             }
+        }
+    }
+}
+
+/** Musikita wordmark for the home top bar: a clay-lime note tile beside the app name. */
+@Composable
+private fun MusikitaWordmark(showWarning: Boolean) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Box(
+            modifier =
+                Modifier
+                    .size(32.dp)
+                    .musikitaClay(RoundedCornerShape(11.dp), MusikitaClayVariant.LIME, elevation = 5.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(
+                MetrolistIcons.Filled.MusicNote,
+                contentDescription = null,
+                tint = MusikitaClay.OnLime,
+                modifier = Modifier.size(19.dp),
+            )
+        }
+        Spacer(Modifier.width(10.dp))
+        Text(
+            text = stringResource(Res.string.app_name),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            style = MaterialTheme.typography.titleLargeEmphasized,
+        )
+        if (showWarning) {
+            Text(
+                text = stringResource(Res.string.updates_pending_parenthetical),
+                modifier = Modifier.weight(1f, fill = false).padding(start = 8.dp),
+                color = MaterialTheme.colorScheme.error,
+                style = MaterialTheme.typography.labelLarge,
+                fontWeight = FontWeight.Bold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
         }
     }
 }
