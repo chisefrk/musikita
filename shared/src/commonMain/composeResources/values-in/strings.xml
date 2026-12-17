@@ -1304,7 +1304,7 @@
     <string name="available_devices">Perangkat tersedia</string>
     <string name="no_device_connected">Tidak ada perangkat terhubung</string>
     <string name="no_device_found">Tidak ditemukan perangkat</string>
-    <string name="no_compatible_devices">Tidak ditemukan perangkat yang kompatibel dengan Google Cast, FCast, DLNA, atau Metrolist.</string>
+    <string name="no_compatible_devices">Tidak ditemukan perangkat yang kompatibel dengan Google Cast, FCast, DLNA, atau Musikita.</string>
     <string name="show_player_cast_button">Tombol cast</string>
     <string name="show_player_video_button">Pemilih audio/video</string>
     <string name="onboarding_language_lyrics_description">Pilih bahasa aplikasi dan cara menampilkan lirik.</string>
@@ -2146,7 +2146,7 @@
     <string name="charts">Tangga lagu</string>
     <string name="recap_playlists">Playlist rekap</string>
     <string name="settings_default">Default</string>
-    <string name="equalizer_usage_warning">Tim Metrolist tidak bertanggung jawab atas penggunaan MetroEQ oleh Anda.</string>
+    <string name="equalizer_usage_warning">Tidak ada tanggung jawab yang ditanggung atas penggunaan MetroEQ oleh Anda.</string>
     <string name="login">Masuk</string>
     <string name="app_version">Versi aplikasi</string>
     <string name="yeah">Ya!</string>
@@ -2506,7 +2506,7 @@
     <string name="window_title_now_playing">%1$s • %2$s</string>
     <string name="desktop_omarchy_unsupported">Musikita tidak berjalan di Omarchy. Gunakan distribusi Linux lain, Windows 10 atau lebih baru, atau macOS.</string>
     <string name="add_to_library">Tambahkan ke koleksi</string>
-    <string name="support_prompt_message">Dukung perkembangan Metrolist dengan memberikan dukungan kepada para pengembang di baliknya. Ketuk nama seseorang untuk membuka halaman dukungan mereka.</string>
+    <string name="support_prompt_message">Dukung para pengembang di balik Musikita dengan mendukung orang-orang yang membangunnya. Ketuk nama seseorang untuk membuka halaman dukungan mereka.</string>
     <string name="support_prompt_never_show">Jangan tampilkan lagi</string>
     <string name="blocked_songs_empty">Tidak ada lagu yang diblokir</string>
     <string name="classic_recommendations">Rekomendasi klasik</string>
@@ -2539,8 +2539,8 @@
     <string name="clearing_search_history">Menghapus riwayat pencarian…</string>
     <string name="search_online_short">Daring</string>
     <string name="lyrics_search_online_query">Lirik %1$s %2$s</string>
-    <string name="classic_recommendations_desc">Bangun Pilihan Cepat dari riwayat mendengarkan Anda dan putar daftar “Berikutnya” YouTube pribadi Anda secara berurutan, seperti Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Putar daftar “Berikutnya” YouTube pribadi Anda secara berurutan, seperti Metrolist 13</string>
+    <string name="classic_recommendations_desc">Bangun Pilihan Cepat dari riwayat mendengarkan Anda dan putar daftar “Berikutnya” YouTube pribadi Anda secara berurutan, seperti gaya klasik versi 13</string>
+    <string name="classic_recommendations_desc_desktop">Putar daftar “Berikutnya” YouTube pribadi Anda secara berurutan, seperti gaya klasik versi 13</string>
     <string name="devtools_playback_log_title">Log peristiwa aplikasi</string>
     <string name="devtools_playback_log_count">%1$d peristiwa terekam</string>
     <string name="devtools_playback_log_cleared">Log aplikasi telah dihapus</string>
