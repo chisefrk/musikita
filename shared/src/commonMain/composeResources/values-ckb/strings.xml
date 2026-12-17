@@ -181,8 +181,8 @@
     <string name="auto_load_more">گۆرانیی هاوشێوە خۆکارانە زیاد بکە</string>
     <string name="auto_load_more_desc">کاتێک ڕیزەکانی ڕادیۆ و تێکەڵە لە کۆتایی نزیک دەبنەوە، خۆکارانە گۆرانیی هاوشێوە زیاد بکە</string>
     <string name="classic_recommendations">پێشنیارە کلاسیکییەکان</string>
-    <string name="classic_recommendations_desc">هەڵبژاردە خێراکان لە مێژووی گوێگرتنی خۆت دروست بکە و وەک Metrolist 13 پێشنیارەکانی دواتری YouTube بۆ تۆ بە ڕیز پەخش بکە</string>
-    <string name="classic_recommendations_desc_desktop">وەک Metrolist 13 پێشنیارەکانی دواتری YouTube بۆ تۆ بە ڕیز پەخش بکە</string>
+    <string name="classic_recommendations_desc">هەڵبژاردە خێراکان لە مێژووی گوێگرتنی خۆت دروست بکە و وەک وەشانی کلاسیک 13 پێشنیارەکانی دواتری YouTube بۆ تۆ بە ڕیز پەخش بکە</string>
+    <string name="classic_recommendations_desc_desktop">وەک وەشانی کلاسیک 13 پێشنیارەکانی دواتری YouTube بۆ تۆ بە ڕیز پەخش بکە</string>
     <string name="skip_silence">بەشی بێدەنگ تێپەڕێنە</string>
     <string name="audio_normalization">یەکسانکردنی ئاستی دەنگ</string>
     <string name="auto_skip_next_on_error">لە کاتی هەڵەدا بڕۆ بۆ گۆرانیی دواتر</string>
@@ -309,16 +309,16 @@
     <string name="open_github_profile">پرۆفایلی GitHub بکەرەوە</string>
     <string name="sponsor_developer">پشتیوانیی دارایی لە گەشەپێدەر بکە</string>
     <string name="support_prompt_title">بەرنامەکەت بەدڵە؟</string>
-    <string name="support_prompt_message">بە پشتیوانی لە گەشەپێدەرەکان یارمەتیی گەشەپێدانی Metrolist بدە. لەسەر کەسێک بدە بۆ کردنەوەی پەڕەی پشتیوانییەکەی.</string>
+    <string name="support_prompt_message">بە پشتیوانی لە گەشەپێدەرەکان یارمەتیی گەشەپێدانی Noctone بدە. لەسەر کەسێک بدە بۆ کردنەوەی پەڕەی پشتیوانییەکەی.</string>
     <string name="support_prompt_never_show">چیتر ئەمە پیشان مەدە</string>
     <string name="credits_license_name">مۆڵەتنامە</string>
-    <string name="credits_license_desc">Metrolist بە مۆڵەتنامەی GPL-3.0 بڵاو کراوەتەوە</string>
+    <string name="credits_license_desc">Noctone لەسەر بنەمای Metrolist دروست کراوە و بە مۆڵەتی GPL-3.0 بڵاو کراوەتەوە</string>
     <string name="credits_collaborators_section">هاوکاران</string>
     <string name="credits_leads_section">سەرپەرشتیاران</string>
     <string name="credits_creator_section">دروستکەر</string>
     <string name="devmode_already_active" translatable="true">دۆخی گەشەپێدەر پێشتر چالاک کراوە</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">گوێ لە Noctone بگرە</string>
+    <string name="discord_listen_to_noctone">گوێ لە Noctone بگرە</string>
     <string name="discord_login_description">هەژماری Discordەکەت پەیوەست بکە</string>
     <string name="discord_rich_presence">دۆخی ورد</string>
     <string name="discord_state">دۆخ</string>
@@ -403,7 +403,7 @@
     <string name="song_artwork_colors">ڕەنگەکانی وێنەی گۆرانی</string>
     <string name="song_artwork_colors_description">ئەگەر وێنەی گۆرانیی ئێستا بەردەست بوو، ڕەنگەکانی لە جیاتی ڕەنگەکانی بەرنامە بەکاربهێنە</string>
     <string name="matugen_colors">ڕەنگەکانی Matugen</string>
-    <string name="matugen_colors_description">کۆمەڵە ڕەنگی پاشبنەما بەکاربهێنە کە Matugen لە ~/.config/metrolist/matugen.properties دەینووسێت</string>
+    <string name="matugen_colors_description">کۆمەڵە ڕەنگی پاشبنەما بەکاربهێنە کە Matugen لە ~/.config/noctone/matugen.properties دەینووسێت</string>
     <string name="theme_palette_content">ناوەڕۆک</string>
     <string name="theme_palette_dynamic">گۆڕاو</string>
     <string name="theme_palette_style">شێوازی کۆمەڵە ڕەنگ</string>
@@ -1633,7 +1633,7 @@
     <string name="menu_keyboard_shortcuts">کورتبڕەکانی تەختەکلیل</string>
     <string name="menu_application_logs">تۆمارەکانی بەرنامە</string>
     <string name="menu_report_issue">کێشەیەک ڕاپۆرت بکە…</string>
-    <string name="menu_about_metrolist">دەربارەی Noctone</string>
+    <string name="menu_about_noctone">دەربارەی Noctone</string>
     <string name="menu_song">گۆرانی</string>
     <string name="menu_stop">بیوەستێنە</string>
     <string name="menu_go_to_current_song">بڕۆ بۆ گۆرانیی ئێستا</string>
@@ -1887,7 +1887,7 @@
     <string name="tray_show_miniplayer">پەخشکەری بچووک پیشان بدە</string>
     <string name="tray_hide_miniplayer">پەخشکەری بچووک بشارەوە</string>
     <string name="tray_settings">ڕێکخستنەکان</string>
-    <string name="tray_quit_metrolist">لە Noctone دەربچۆ</string>
+    <string name="tray_quit_noctone">لە Noctone دەربچۆ</string>
     <string name="sign_in_discord">بچۆ ژوورەوە بۆ Discord</string>
     <string name="discord_continue_in_browser">لە وێبگەڕەکەت بەردەوام بە لە چوونەژوورەوە بۆ Discord. کە تەواو بوویت بگەڕێوە بۆ Noctone.</string>
     <string name="discord_open_browser_again">دووبارە بکەرەوە</string>
@@ -2127,7 +2127,7 @@
     <string name="no_device_connected">هیچ ئامێرێک پەیوەست نییە</string>
     <string name="no_other_devices_nearby">هیچ ئامێرێکی تر لە نزیکدا نییە</string>
     <string name="no_device_found">هیچ ئامێرێک نەدۆزرایەوە</string>
-    <string name="no_compatible_devices">هیچ ئامێرێکی گونجاوی Google Cast، FCast، DLNA یان Metrolist نەدۆزرایەوە.</string>
+    <string name="no_compatible_devices">هیچ ئامێرێکی گونجاوی Google Cast، FCast، DLNA یان Noctone نەدۆزرایەوە.</string>
     <string name="playlist_order_original">ڕیزبەندیی لیستی پەخش</string>
     <string name="album_order_original">ڕیزبەندیی ئەلبووم</string>
     <string name="show_player_cast_button">دوگمەی ناردنی پەخش</string>
@@ -2205,7 +2205,7 @@
     <string name="import_error_playlist_tracks_unavailable">تراکەکانی لیستی پەخش لە %1$s بار نەکران. لیستەکە هەناردە بکە و لیستی تراکەکان بلکێنە.</string>
     <string name="import_error_album_tracks_unavailable">تراکەکانی ئەلبووم لە %1$s بار نەکران. ئەلبوومەکە هەناردە بکە و لیستی تراکەکان بلکێنە.</string>
     <string name="audio_boost">پێشبەهێزکەری دەنگ</string>
-    <string name="equalizer_usage_warning">تیمی Metrolist هیچ بەرپرسیارییەکی بەکارهێنانی MetroEQ لەلایەن تۆوە لە ئەستۆ ناگرێت.</string>
+    <string name="equalizer_usage_warning">تیمی Noctone هیچ بەرپرسیارییەکی بەکارهێنانی MetroEQ لەلایەن تۆوە لە ئەستۆ ناگرێت.</string>
     <string name="playlist_cover_updated">بەرگی لیستی پەخش نوێ کرایەوە</string>
     <string name="playlist_cover_removed">بەرگی تایبەت لابرا</string>
     <string name="login">چوونەژوورەوە</string>

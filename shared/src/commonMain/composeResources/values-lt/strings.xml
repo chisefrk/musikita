@@ -50,7 +50,7 @@
     <string name="available_devices">Pasiekiami įrenginiai</string>
     <string name="no_device_connected">Nėra prijungtų įrenginių</string>
     <string name="no_device_found">Įrenginių nerasta</string>
-    <string name="no_compatible_devices">Nerasta su „Google Cast“, „FCast“, „DLNA“ ar „Metrolist“ suderinamų įrenginių.</string>
+    <string name="no_compatible_devices">Nerasta su „Google Cast“, „FCast“, „DLNA“ ar „Noctone“ suderinamų įrenginių.</string>
     <string name="show_player_cast_button">Rodyti perdavimo mygtuką</string>
     <string name="show_player_video_button">Rodyti garso ir vaizdo parinkiklį</string>
     <string name="onboarding_language_lyrics_description">Pasirinkite programėlės kalbą ir dainų žodžių rodymo būdą.</string>
@@ -1169,7 +1169,7 @@
     <string name="page_load_failed_with_error">Nepavyko įkelti puslapio: %1$s</string>
     <string name="discord_error_denied">„Discord“ nesuteikė prieigos.</string>
     <string name="song_already_in_playlist">„%1$s“ jau yra šiame grojaraštyje.</string>
-    <string name="tray_quit_metrolist">Išjungti „Noctone“</string>
+    <string name="tray_quit_noctone">Išjungti „Noctone“</string>
     <string name="appearance_mini_player">Mažasis grotuvas</string>
     <string name="artwork">Viršelis</string>
     <string name="device_connect_pair_same_account_message">„%1$s“ naudoja tą pačią paskyrą. Patvirtinti šį įrenginį?</string>
@@ -1178,7 +1178,7 @@
     <string name="artist_monthly_audience">Mėnesio auditorija</string>
     <string name="playback_error_unknown">Nežinoma atkūrimo klaida.</string>
     <string name="lyrics_romanization_larger_text_description">Pasirinkite, kurį tekstą rodyti didesnį, kai rodomi ir dainos žodžiai, ir romanizuotas tekstas.</string>
-    <string name="equalizer_usage_warning">„Metrolist“ komanda neprisiima atsakomybės už tai, kaip naudojate „MetroEQ“.</string>
+    <string name="equalizer_usage_warning">„Noctone“ komanda neprisiima atsakomybės už tai, kaip naudojate „MetroEQ“.</string>
     <string name="copied">Nukopijuota į iškarpinę</string>
     <string name="settings_room_blocks_summary">Žmonės, kuriems uždraudėte prisijungti prie savo kambarių</string>
     <string name="duplicate_song">Pasikartojanti daina</string>
@@ -1202,7 +1202,7 @@
     <string name="appearance_misc">Kita</string>
     <string name="listen_together_log_server_error">Serverio klaida</string>
     <string name="clearing_signin_session">Valomas nebaigtas prisijungimo seansas…</string>
-    <string name="menu_about_metrolist">Apie „Noctone“</string>
+    <string name="menu_about_noctone">Apie „Noctone“</string>
     <string name="retry">Bandyti dar kartą</string>
     <string name="song_cache_location_internal_desc">Paslėpta programos saugykloje</string>
     <string name="about_play_favorite_song">Ar norite paleisti šio žmogaus mėgstamiausią dainą?</string>
@@ -1303,7 +1303,7 @@
     <string name="import_paste_apple_music_link">Įklijuoti „Apple Music“ nuorodą</string>
     <string name="select_all">Pasirinkti visus</string>
     <string name="restore_stage_reading_backup">Skaitomas atsarginės kopijos failas</string>
-    <string name="discord_listen_to_metrolist">Klausytis per „Noctone“</string>
+    <string name="discord_listen_to_noctone">Klausytis per „Noctone“</string>
     <string name="delete_all_recent_searches_question">Ištrinti visas naujausias paieškas?</string>
     <string name="listen_together_custom_server_name">Pasirinktinis serveris</string>
     <string name="device_connect_offline">Neprisijungus</string>
@@ -2161,7 +2161,7 @@
     <string name="settings_log_directory_summary">Naršyti išsaugotus žurnalų failus failų tvarkytuvėje</string>
     <string name="action_login">Prisijungti</string>
     <string name="token_login_sensitive_warning_generic">NESIDALYKITE prieigos raktu.</string>
-    <string name="credits_license_desc">„Metrolist“ platinama pagal GPL-3.0 licenciją</string>
+    <string name="credits_license_desc">Noctone sukurtas remiantis Metrolist ir licencijuojamas pagal GPL-3.0</string>
     <string name="update_pending">Laukiama atnaujinimo</string>
     <string name="token_login_title">Prisijungimo prieigos raktas</string>
     <string name="metroeq_preset_rock">Rokas</string>
@@ -2269,7 +2269,7 @@
     <string name="search_episodes">Ieškoti epizodų</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Perjungti į vaizdą</string>
-    <string name="matugen_colors_description">Naudoti ekrano fono paletę, kurią „Matugen“ įrašo į ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Naudoti ekrano fono paletę, kurią „Matugen“ įrašo į ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">„Matugen“ spalvos</string>
     <string name="skip_silence_instant">Momentinis tylos praleidimas</string>
@@ -2427,13 +2427,13 @@
         <item quantity="other">%1$d kūrinių · %2$s</item>
     </plurals>
     <string name="classic_recommendations">Klasikinės rekomendacijos</string>
-    <string name="classic_recommendations_desc">Sudaryti greito pasirinkimo sąrašą pagal jūsų klausymosi istoriją ir iš eilės leisti jums „YouTube“ siūlomas dainas kaip „Metrolist 13“</string>
-    <string name="classic_recommendations_desc_desktop">Iš eilės leisti jums „YouTube“ siūlomas dainas kaip „Metrolist 13“</string>
+    <string name="classic_recommendations_desc">Sudaryti greito pasirinkimo sąrašą pagal jūsų klausymosi istoriją ir iš eilės leisti jums „YouTube“ siūlomas dainas kaip klasikinėje versijoje 13</string>
+    <string name="classic_recommendations_desc_desktop">Iš eilės leisti jums „YouTube“ siūlomas dainas kaip klasikinėje versijoje 13</string>
     <string name="clearing_search_history">Valoma paieškos istorija…</string>
     <string name="clearing_search_history_progress">Valoma paieškos istorija… „YouTube Music“ pateikta pašalinti: %1$d</string>
     <string name="credits_desktop_lead">Pagrindinis kompiuteriams skirtos versijos kūrėjas</string>
     <string name="support_prompt_title">Patinka programa?</string>
-    <string name="support_prompt_message">Prisidėkite prie „Metrolist“ kūrimo paremdami jos kūrėjus. Palieskite kūrėjo vardą, kad atvertumėte jo paramos puslapį.</string>
+    <string name="support_prompt_message">Prisidėkite prie „Noctone“ kūrimo paremdami jos kūrėjus. Palieskite kūrėjo vardą, kad atvertumėte jo paramos puslapį.</string>
     <string name="support_prompt_never_show">Daugiau nerodyti</string>
     <string name="discord_activity_sharing_hint">Jei kiti nemato jūsų klausomos muzikos, šios paskyros „Discord“ nustatymuose patikrinkite parinktį „Bendrinti mano veiklą“.</string>
     <string name="discord_browsing">Naršoma</string>

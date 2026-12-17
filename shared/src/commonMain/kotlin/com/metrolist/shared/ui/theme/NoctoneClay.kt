@@ -69,6 +69,7 @@ enum class NoctoneClayVariant {
     SOFT,
     INSET,
     LIME,
+    MOONLIGHT,
     MIDNIGHT,
 }
 
@@ -99,6 +100,15 @@ private fun clayPaint(
                 highlight = Color.White.copy(alpha = 0.55f),
                 innerShadow = Color(0xFF5A820A).copy(alpha = 0.45f),
                 dropShadow = Color.Black.copy(alpha = 0.4f),
+            )
+        }
+
+        NoctoneClayVariant.MOONLIGHT -> {
+            ClayPaint(
+                body = listOf(Color(0xFFC4E4FF), NoctoneClay.Moonlight, Color(0xFF8FC3F5)),
+                highlight = Color.White.copy(alpha = 0.6f),
+                innerShadow = Color(0xFF3D6FA8).copy(alpha = 0.35f),
+                dropShadow = Color.Black.copy(alpha = 0.35f),
             )
         }
 

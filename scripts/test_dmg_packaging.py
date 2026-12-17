@@ -178,7 +178,7 @@ tasks.register("proguardReleaseJars") {
             ('win-x64', 'win', 'x86_64', 'x86_64'), ('win-arm64', 'win', 'aarch64', 'aarch64'),
         ):
             production = (selection + trimming).replace('System.getProperty("os.arch")', f'"{host_arch}"')
-            arguments = [f'-Ptest.os={os_name}', f'-Pmetrolist.desktop.arch={arch}']
+            arguments = [f'-Ptest.os={os_name}', f'-Pnoctone.desktop.arch={arch}']
             jars = cls.root / name / 'jars'
             jars.mkdir(parents=True)
             for jar, entries in {

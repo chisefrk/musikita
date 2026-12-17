@@ -72,8 +72,8 @@ object DesktopBackupRestoreManager {
     internal var databaseFileOverride: File? = null
     internal var restoreDirOverride: File? = null
     internal val backupLock = ReentrantLock()
-    private val databaseFile get() = databaseFileOverride ?: File(XdgUtils.getXdgDataHome(), "metrolist/metrolist.db")
-    private val restoreDir get() = restoreDirOverride ?: File(XdgUtils.getXdgStateHome(), "metrolist/pending-restore")
+    private val databaseFile get() = databaseFileOverride ?: File(XdgUtils.getXdgDataHome(), "noctone/noctone.db")
+    private val restoreDir get() = restoreDirOverride ?: File(XdgUtils.getXdgStateHome(), "noctone/pending-restore")
 
     fun backup(destination: File): Result<Unit> =
         backupLock.withLock {
@@ -400,7 +400,7 @@ object DesktopBackupRestoreManager {
                             "sh",
                             "-c",
                             $$"while kill -0 \"$1\" 2>/dev/null; do sleep 0.1; done; shift; exec \"$@\"",
-                            "metrolist-restart",
+                            "noctone-restart",
                             ProcessHandle.current().pid().toString(),
                         ) +
                             appCommand,

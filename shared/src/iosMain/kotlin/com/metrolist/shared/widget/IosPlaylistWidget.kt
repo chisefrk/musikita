@@ -187,10 +187,10 @@ private fun WidgetQuickPick.artworkName(): String? = thumbnailUrl?.let { widgetI
 private fun WidgetQuickPick.openUrl(): String {
     val builtin = widgetBuiltinPlaylist(targetType, targetId)
     return when {
-        builtin == BuiltinPlaylist.HISTORY -> "metrolist://history"
-        builtin?.collectionType != null -> "metrolist://auto-playlist/${builtin.collectionType}"
-        targetType == WidgetPlaylistTargetType.LOCAL || builtin != null -> "metrolist://local-playlist/$targetId"
-        else -> "metrolist://playlist/${targetId.removePrefix("VL")}"
+        builtin == BuiltinPlaylist.HISTORY -> "noctone://history"
+        builtin?.collectionType != null -> "noctone://auto-playlist/${builtin.collectionType}"
+        targetType == WidgetPlaylistTargetType.LOCAL || builtin != null -> "noctone://local-playlist/$targetId"
+        else -> "noctone://playlist/${targetId.removePrefix("VL")}"
     }
 }
 

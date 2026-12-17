@@ -211,8 +211,8 @@
     <string name="auto_load_more">Tambahaké lagu sing mirip kanthi otomatis</string>
     <string name="auto_load_more_desc">Tambahaké lagu sing mirip kanthi otomatis nalika antrèan radio lan campuran mèh entèk</string>
     <string name="classic_recommendations">Rekomendasi klasik</string>
-    <string name="classic_recommendations_desc">Susun Pilihan cepet saka riwayatmu ngrungokaké lagu lan puter antrèan pribadimu saka YouTube kanthi urut, kaya ing Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Puter antrèan pribadimu saka YouTube kanthi urut, kaya ing Metrolist 13</string>
+    <string name="classic_recommendations_desc">Susun Pilihan cepet saka riwayatmu ngrungokaké lagu lan puter antrèan pribadimu saka YouTube kanthi urut, kaya ing versi klasik 13</string>
+    <string name="classic_recommendations_desc_desktop">Puter antrèan pribadimu saka YouTube kanthi urut, kaya ing versi klasik 13</string>
     <string name="skip_silence">Langkahi pérangan sing sepi</string>
     <string name="audio_normalization">Normalisasi audio</string>
     <string name="auto_skip_next_on_error">Langsung menyang lagu sakbanjuré yèn ana masalah</string>
@@ -339,16 +339,16 @@
     <string name="open_github_profile">Bukak profil GitHub</string>
     <string name="sponsor_developer">Dadi sponsor pangembang</string>
     <string name="support_prompt_title">Seneng nganggo aplikasi iki?</string>
-    <string name="support_prompt_message">Sengkuyung pangembangan Metrolist kanthi nyengkuyung para pangembangé. Tutul jenengé kanggo mbukak kaca dhukungané.</string>
+    <string name="support_prompt_message">Sengkuyung pangembangan Noctone kanthi nyengkuyung para pangembangé. Tutul jenengé kanggo mbukak kaca dhukungané.</string>
     <string name="support_prompt_never_show">Aja ditampilaké manèh</string>
     <string name="credits_license_name">Lisènsi</string>
-    <string name="credits_license_desc">Metrolist nganggo lisènsi GPL-3.0</string>
+    <string name="credits_license_desc">Noctone adhedhasar Metrolist lan dilisensi GPL-3.0</string>
     <string name="credits_collaborators_section">Para mitra</string>
     <string name="credits_leads_section">Pangarsa</string>
     <string name="credits_creator_section">Pangripta</string>
     <string name="devmode_already_active" translatable="true">Mode pangembang wis aktif</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Rungokaké Noctone</string>
+    <string name="discord_listen_to_noctone">Rungokaké Noctone</string>
     <string name="discord_login_description">Sambungaké akun Discord-mu</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Kahanan</string>
@@ -433,7 +433,7 @@
     <string name="song_artwork_colors">Warna saka gambar lagu</string>
     <string name="song_artwork_colors_description">Ganti warna aplikasi manut gambar lagu sing lagi diputer yèn ana</string>
     <string name="matugen_colors">Warna Matugen</string>
-    <string name="matugen_colors_description">Gunakaké palèt warna latar layar sing ditulis Matugen ing ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Gunakaké palèt warna latar layar sing ditulis Matugen ing ~/.config/noctone/matugen.properties</string>
     <string name="theme_palette_content">Kontèn</string>
     <string name="theme_palette_dynamic">Dinamis</string>
     <string name="theme_palette_style">Gaya palèt</string>
@@ -1753,7 +1753,7 @@
     <string name="menu_keyboard_shortcuts">Trabasan papan tombol</string>
     <string name="menu_application_logs">Cathetan aplikasi</string>
     <string name="menu_report_issue">Laporaké masalah…</string>
-    <string name="menu_about_metrolist">Babagan Noctone</string>
+    <string name="menu_about_noctone">Babagan Noctone</string>
     <string name="menu_song">Lagu</string>
     <string name="menu_stop">Mandheg</string>
     <string name="menu_go_to_current_song">Menyang lagu saiki</string>
@@ -2022,7 +2022,7 @@
     <string name="tray_show_miniplayer">Tampilaké pamuter mini</string>
     <string name="tray_hide_miniplayer">Dhelikaké pamuter mini</string>
     <string name="tray_settings">Setèlan</string>
-    <string name="tray_quit_metrolist">Metu saka Noctone</string>
+    <string name="tray_quit_noctone">Metu saka Noctone</string>
     <string name="sign_in_discord">Mlebu menyang Discord</string>
     <string name="discord_continue_in_browser">Terusaké mlebu menyang Discord ing browsermu. Bali menyang Noctone yèn wis rampung.</string>
     <string name="discord_open_browser_again">Bukak manèh</string>
@@ -2262,7 +2262,7 @@
     <string name="no_device_connected">Ora ana piranti sing nyambung</string>
     <string name="no_other_devices_nearby">Ora ana piranti liya ing cedhakmu</string>
     <string name="no_device_found">Ora ana piranti sing ketemu</string>
-    <string name="no_compatible_devices">Ora ana piranti Google Cast, FCast, DLNA, utawa Metrolist sing cocog.</string>
+    <string name="no_compatible_devices">Ora ana piranti Google Cast, FCast, DLNA, utawa Noctone sing cocog.</string>
     <string name="playlist_order_original">Urutan dhaptar lagu</string>
     <string name="album_order_original">Urutan album</string>
     <string name="show_player_cast_button">Tombol transmisi</string>
@@ -2349,7 +2349,7 @@
     <string name="import_error_playlist_tracks_unavailable">Ora bisa ngamot trek dhaptar lagu saka %1$s. Èkspor dhaptar lagu banjur tèmpèlaké dhaptar treké.</string>
     <string name="import_error_album_tracks_unavailable">Ora bisa ngamot trek album saka %1$s. Èkspor album banjur tèmpèlaké dhaptar treké.</string>
     <string name="audio_boost">Preamp</string>
-    <string name="equalizer_usage_warning">Tim Metrolist ora tanggung jawab marang caramu nganggo MetroEQ.</string>
+    <string name="equalizer_usage_warning">Tim Noctone ora tanggung jawab marang caramu nganggo MetroEQ.</string>
     <string name="playlist_cover_updated">Sampul dhaptar lagu wis dianyari</string>
     <string name="playlist_cover_removed">Sampul pilihanmu wis dibusak</string>
     <string name="login">Mlebu</string>

@@ -228,7 +228,7 @@
     <string name="available_devices">Налични устройства</string>
     <string name="no_device_connected">Няма свързано устройство</string>
     <string name="no_device_found">Няма намерено устройство</string>
-    <string name="no_compatible_devices">Не е открито устройство, съвместимо с Google Cast, FCast, DLNA или Metrolist.</string>
+    <string name="no_compatible_devices">Не е открито устройство, съвместимо с Google Cast, FCast, DLNA или Noctone.</string>
     <string name="show_player_cast_button">Бутон за предаване</string>
     <string name="show_player_video_button">Превключвател за аудио и видео</string>
     <string name="onboarding_language_lyrics_description">Изберете езика на приложението и начина, по който се показват текстовете на песните.</string>
@@ -1261,7 +1261,7 @@
     <string name="page_load_failed_with_error">Неуспешно зареждане на страницата: %1$s</string>
     <string name="discord_error_denied">Удостоверяването беше отказано от Discord.</string>
     <string name="song_already_in_playlist">%1$s вече е в този плейлист.</string>
-    <string name="tray_quit_metrolist">Изход от Noctone</string>
+    <string name="tray_quit_noctone">Изход от Noctone</string>
     <string name="appearance_mini_player">Миниплейър</string>
     <string name="artwork">Обложка</string>
     <string name="device_connect_pair_same_account_message">%1$s използва същия профил. Одобрявате ли това устройство?</string>
@@ -1270,7 +1270,7 @@
     <string name="artist_monthly_audience">Месечна аудитория</string>
     <string name="playback_error_unknown">Неизвестна грешка при възпроизвеждане.</string>
     <string name="lyrics_romanization_larger_text_description">Изберете кой текст да е по-едър, когато се показват и оригиналът, и транслитерацията.</string>
-    <string name="equalizer_usage_warning">Екипът на Metrolist не носи отговорност за начина, по който използвате MetroEQ.</string>
+    <string name="equalizer_usage_warning">Екипът на Noctone не носи отговорност за начина, по който използвате MetroEQ.</string>
     <string name="duplicate_song">Дублирана песен</string>
     <string name="no_track_playing">Нищо не се възпроизвежда</string>
     <string name="no_shortcuts_matching">Няма клавишни комбинации, съответстващи на %1$s</string>
@@ -1288,7 +1288,7 @@
     <string name="ai_test_connection">Провери връзката</string>
     <string name="listen_together_log_server_error">Грешка в сървъра</string>
     <string name="clearing_signin_session">Изчистване на незавършената сесия за вход…</string>
-    <string name="menu_about_metrolist">Относно Noctone</string>
+    <string name="menu_about_noctone">Относно Noctone</string>
     <string name="song_cache_location_internal_desc">Скрито в съхранението на приложението</string>
     <string name="about_play_favorite_song">Искате ли да пуснете любимата им песен?</string>
     <string name="download_not_found">Изтегленият файл не е намерен</string>
@@ -1370,7 +1370,7 @@
     <string name="import_paste_apple_music_link">Поставете връзка от Apple Music</string>
     <string name="select_all">Избери всички</string>
     <string name="restore_stage_reading_backup">Четене на файла с резервното копие</string>
-    <string name="discord_listen_to_metrolist">Слушай в Noctone</string>
+    <string name="discord_listen_to_noctone">Слушай в Noctone</string>
     <string name="delete_all_recent_searches_question">Да се изтрият ли всички последни търсения?</string>
     <string name="listen_together_custom_server_name">Собствен сървър</string>
     <string name="device_connect_offline">Офлайн</string>
@@ -2177,7 +2177,7 @@
     <string name="search_episodes">Търсене на епизоди</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Превключи към видео</string>
-    <string name="matugen_colors_description">Използвай палитрата на тапета, която Matugen записва в ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Използвай палитрата на тапета, която Matugen записва в ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Цветове от Matugen</string>
     <string name="skip_silence_instant">Мигновено пропускане на тишина</string>
@@ -2330,7 +2330,7 @@
     <string name="yeah">Супер!</string>
     <string name="enable_landscape_scaling">Мащабиране в пейзажен режим</string>
     <string name="credits_license_name">Лиценз</string>
-    <string name="credits_license_desc">Metrolist е лицензирано под GPL-3.0</string>
+    <string name="credits_license_desc">Noctone е базирано на Metrolist и е лицензирано под GPL-3.0</string>
     <string name="enable_landscape_scaling_desc">Мащабиране на интерфейса за по-големи екрани в пейзажен режим</string>
     <string name="text_color">Цвят на текста</string>
     <string name="customize_colors">Персонализиране на цветовете</string>
@@ -2379,8 +2379,8 @@
     <string name="application_failure_log_raw_description">Тук се записват събитията при възпроизвеждане и грешките в приложението. Събитията от интерфейса не се записват.</string>
     <string name="application_failure_log_raw_empty">Все още няма записани събития.</string>
     <string name="equalizer_band_gain">%1$s Hz · %2$s dB</string>
-    <string name="classic_recommendations_desc">Съставяй „Бързи избори“ според историята си на слушане и пускай песните от личната си опашка „Следва“ в YouTube поред, както в Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Пускай песните от личната си опашка „Следва“ в YouTube поред, както в Metrolist 13</string>
+    <string name="classic_recommendations_desc">Съставяй „Бързи избори“ според историята си на слушане и пускай песните от личната си опашка „Следва“ в YouTube поред, както в класическата версия 13</string>
+    <string name="classic_recommendations_desc_desktop">Пускай песните от личната си опашка „Следва“ в YouTube поред, както в класическата версия 13</string>
     <string name="credits_desktop_lead">Водещ разработчик на настолната версия</string>
     <plurals name="download_notification_progress">
         <item quantity="one">Изтеглени песни: %1$d от %2$d, неуспешни: %3$d</item>
@@ -2416,7 +2416,7 @@
     </plurals>
     <string name="clearing_search_history_progress">Изчистване на историята на търсене… Изпратени до YouTube Music за премахване: %1$d</string>
     <string name="support_prompt_title">Харесва ли ви приложението?</string>
-    <string name="support_prompt_message">Помогнете за развитието на Metrolist, като подкрепите разработчиците му. Докоснете име, за да отворите страницата за подкрепа на този разработчик.</string>
+    <string name="support_prompt_message">Помогнете за развитието на Noctone, като подкрепите разработчиците му. Докоснете име, за да отворите страницата за подкрепа на този разработчик.</string>
     <string name="support_prompt_never_show">Не показвай повече</string>
     <string name="discord_activity_sharing_hint">Ако другите не виждат какво слушате, проверете „Споделяне на активността ми“ в настройките на този профил в Discord.</string>
     <string name="discord_browsing">Разглежда</string>

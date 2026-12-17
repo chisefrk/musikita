@@ -267,11 +267,11 @@
     <string name="open_github_profile">Otevřít GitHub profil</string>
     <string name="sponsor_developer">Podpořit vývojáře</string>
     <string name="credits_license_name">Licence</string>
-    <string name="credits_license_desc">Metrolist je licencován pod GPL-3.0</string>
+    <string name="credits_license_desc">Noctone vychází z Metrolistu a je licencován pod GPL-3.0</string>
     <string name="credits_collaborators_section">Přispěvatelé</string>
     <string name="devmode_already_active" translatable="true">Vývojářský režim je již aktivní</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Poslouchej Noctone</string>
+    <string name="discord_listen_to_noctone">Poslouchej Noctone</string>
     <string name="discord_login_description">Připojte svůj Discord účet</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="discord_state">Stav</string>
@@ -1396,7 +1396,7 @@
     <string name="menu_keyboard_shortcuts">Klávesové zkratky</string>
     <string name="menu_application_logs">Záznamy aplikace</string>
     <string name="menu_report_issue">Nahlásit problém…</string>
-    <string name="menu_about_metrolist">O aplikaci Noctone</string>
+    <string name="menu_about_noctone">O aplikaci Noctone</string>
     <string name="menu_song">Skladba</string>
     <string name="menu_stop">Zastavit</string>
     <string name="menu_go_to_current_song">Přejít na současnou skladbu</string>
@@ -1698,7 +1698,7 @@
     <string name="tray_show_window">Zobrazit okno</string>
     <string name="tray_show_miniplayer">Zobrazit mini přehrávač</string>
     <string name="tray_settings">Nastavení</string>
-    <string name="tray_quit_metrolist">Ukončit Noctone</string>
+    <string name="tray_quit_noctone">Ukončit Noctone</string>
     <string name="sign_in_discord">Přihlásit se k Discordu</string>
     <string name="discord_sign_in_unavailable">Přihlášení přes Discord není dostupné</string>
     <string name="sign_in_youtube_music">Přihlásit se k YouTube Music</string>
@@ -1874,7 +1874,7 @@
     <string name="available_devices">Dostupná zařízení</string>
     <string name="no_device_connected">Žádné připojené zařízení</string>
     <string name="no_device_found">Nebylo nalezeno žádné zařízení</string>
-    <string name="no_compatible_devices">Nebylo nalezeno zařízení kompatibilní s Google Cast, FCast, DLNA nebo Metrolist.</string>
+    <string name="no_compatible_devices">Nebylo nalezeno zařízení kompatibilní s Google Cast, FCast, DLNA nebo Noctone.</string>
     <string name="show_player_cast_button">Zobrazit tlačítko odesílání</string>
     <string name="show_player_video_button">Zobrazit přepínač zvuku a videa</string>
     <string name="onboarding_language_lyrics_description">Vyberte jazyk aplikace a způsob zobrazení textů skladeb.</string>
@@ -2587,14 +2587,14 @@
     <string name="ai_setup_key_limits">Zkontrolovat limity klíče</string>
     <string name="hide_recent_searches">Skrýt „Z nedávných vyhledávání“</string>
     <string name="credits_multiplatform_developer">Multiplatformní vývojář</string>
-    <string name="matugen_colors_description">Použít paletu pozadí, kterou Matugen zapisuje do ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Použít paletu pozadí, kterou Matugen zapisuje do ~/.config/noctone/matugen.properties</string>
     <string name="matugen_colors">Barvy Matugen</string>
     <string name="credits_leads_section">Hlavní vývojáři</string>
     <string name="credits_creator_section">Autor</string>
     <string name="devtools_render_backend">Vykreslovací backend</string>
     <string name="devtools_render_backend_description">Změny se projeví po restartu. Přednost mají předvolby z prostředí a JVM renderovacího API. Pokud se vybraný backend nepodaří inicializovat, Skiko může přepnout na záložní.</string>
     <string name="support_prompt_title">Užíváte si aplikaci?</string>
-    <string name="support_prompt_message">Podpořte vývoj aplikace Metrolist tím, že podpoříte její vývojáře. Klepnutím na někoho otevřete jeho stránku podpory.</string>
+    <string name="support_prompt_message">Podpořte vývoj aplikace Noctone tím, že podpoříte její vývojáře. Klepnutím na někoho otevřete jeho stránku podpory.</string>
     <string name="support_prompt_never_show">Už znovu nezobrazovat</string>
     <string name="lyrics_active_by_real_timing">Zvýrazňovat text skladby podle časových značek</string>
     <string name="lyrics_plus_lighter">Aditivní zesvětlení</string>
@@ -2630,8 +2630,8 @@
     <string name="lyrics_share_story_image">Obrázek příběhu</string>
     <string name="prefer_word_synced_lyrics_description">Před použitím textu skladby synchronizovaného po řádcích nebo prostého textu prohledá povolené zdroje, zda obsahují časování po slovech</string>
     <string name="classic_recommendations">Klasická doporučení</string>
-    <string name="classic_recommendations_desc">Vytvoří rychlé výběry z vaší historie poslechu a popořadě přehraje vaši frontu z YouTube, stejně jako v Metrolistu 13</string>
-    <string name="classic_recommendations_desc_desktop">Popořadě přehraje vaši frontu z YouTube, stejně jako v Metrolistu 13</string>
+    <string name="classic_recommendations_desc">Vytvoří rychlé výběry z vaší historie poslechu a popořadě přehraje vaši frontu z YouTube, stejně jako v klasické verzi 13</string>
+    <string name="classic_recommendations_desc_desktop">Popořadě přehraje vaši frontu z YouTube, stejně jako v klasické verzi 13</string>
     <string name="devtools_playback_log_cleared">Protokol aplikace byl vymazán</string>
     <string name="devtools_playback_log_export_failed">Nepodařilo se exportovat protokol aplikace</string>
     <string name="devtools_playback_log_share_title">Exportovat protokol aplikace</string>
@@ -2655,7 +2655,7 @@
     <string name="settings_cast_title">Odesílání</string>
     <string name="about_play_favorite_song">Chcete přehrát jejich oblíbenou skladbu?</string>
     <string name="audio_boost">Předzesilovač</string>
-    <string name="equalizer_usage_warning">Tým Metrolist nenese žádnou odpovědnost za vaše používání MetroEQ.</string>
+    <string name="equalizer_usage_warning">Tým Noctone nenese žádnou odpovědnost za vaše používání MetroEQ.</string>
     <string name="together">Společné</string>
     <string name="equalizer_create_custom">Vytvořit vlastní ekvalizér</string>
     <string name="credits">Poděkování</string>

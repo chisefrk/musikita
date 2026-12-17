@@ -251,10 +251,10 @@
     <string name="open_github_profile">GitHub प्रोफाइल खोल्नुहोस्</string>
     <string name="sponsor_developer">विकासकर्तालाई प्रायोजन गर्नुहोस्</string>
     <string name="credits_license_name">लाइसेन्स</string>
-    <string name="credits_license_desc">Metrolist ले GPL-3.0 अन्तर्गत लाइसेन्स पाएको छ</string>
+    <string name="credits_license_desc">Noctone, Metrolist मा आधारित छ र GPL-3.0 इजाजतपत्र अन्तर्गत छ</string>
     <string name="devmode_already_active" translatable="true">डेभलपर मोड पहिले नै सक्रिय छ</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Noctone सुन्नुहोस्</string>
+    <string name="discord_listen_to_noctone">Noctone सुन्नुहोस्</string>
     <string name="discord_login_description">आफ्नो Discord खाता जोड्नुहोस्</string>
     <string name="discord_rich_presence">रिच प्रेजेन्स</string>
     <string name="discord_state">स्थिति</string>
@@ -882,7 +882,7 @@
     <string name="available_devices">उपलब्ध उपकरणहरू</string>
     <string name="no_device_connected">कुनै उपकरण जडान भएको छैन</string>
     <string name="no_device_found">कुनै उपकरण फेला परेन</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA वा Metrolist सँग मिल्ने कुनै उपकरण फेला परेन।</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA वा Noctone सँग मिल्ने कुनै उपकरण फेला परेन।</string>
     <string name="show_player_cast_button">कास्ट बटन</string>
     <string name="show_player_video_button">अडियो/भिडियो चयनकर्ता</string>
     <string name="onboarding_language_lyrics_description">एपको भाषा र गीतका शब्द देखाउने तरिका छान्नुहोस्।</string>
@@ -1743,12 +1743,12 @@
     <string name="ai_provider_group_services">अनुवाद सेवाहरू</string>
     <string name="page_load_failed_with_error">पृष्ठ लोड गर्न सकिएन: %1$s</string>
     <string name="song_already_in_playlist">%1$s यो प्लेलिस्टमा पहिले नै छ।</string>
-    <string name="tray_quit_metrolist">Noctone बन्द गर्नुहोस्</string>
+    <string name="tray_quit_noctone">Noctone बन्द गर्नुहोस्</string>
     <string name="tv_sign_in_warning">रिमोटले Google का लग इन पृष्ठहरू चलाउन गाह्रो हुन सक्छ। D-प्याडले कुनै फिल्डमा पुग्न नसकेमा किबोर्ड वा माउस जोड्नुहोस्।</string>
     <string name="artist_monthly_audience">मासिक श्रोता</string>
     <string name="playback_error_unknown">प्लेब्याकमा अज्ञात त्रुटि भयो।</string>
     <string name="lyrics_romanization_larger_text_description">दुवै देखाउँदा लिरिक्स र रोमन लिप्यन्तरणमध्ये कुन ठूलो देखाउने हो छान्नुहोस्।</string>
-    <string name="equalizer_usage_warning">तपाईंले MetroEQ प्रयोग गर्दा हुने कुनै पनि परिणामको जिम्मेवारी Metrolist टोलीले लिँदैन।</string>
+    <string name="equalizer_usage_warning">तपाईंले MetroEQ प्रयोग गर्दा हुने कुनै पनि परिणामको जिम्मेवारी Noctone टोलीले लिँदैन।</string>
     <string name="settings_room_blocks_summary">तपाईंले आफ्ना कोठामा सामेल हुनबाट रोकेका व्यक्तिहरू</string>
     <string name="no_shortcuts_matching">%1$s सँग मिल्ने सर्टकट छैनन्</string>
     <string name="device_connect_direct_failed">जडान गर्न वा जोडा मिलाउन सकिएन। ठेगाना, जडान स्वीकार गर्ने पोर्ट, VPN पहुँच र जोडा मिलाउने स्वीकृति जाँचेर फेरि प्रयास गर्नुहोस्।</string>
@@ -1763,7 +1763,7 @@
     <string name="mute">आवाज बन्द गर्नुहोस्</string>
     <string name="ai_test_connection">जडान जाँच्नुहोस्</string>
     <string name="clearing_signin_session">अधुरो लग इन सत्र हटाउँदै…</string>
-    <string name="menu_about_metrolist">Noctone बारे</string>
+    <string name="menu_about_noctone">Noctone बारे</string>
     <string name="about_play_favorite_song">के तपाईं उहाँको मनपर्ने गीत बजाउन चाहनुहुन्छ?</string>
     <string name="playback_error_unable_to_play_link">अनुरोध गरिएको लिङ्क बजाउन सकिएन।</string>
     <string name="download_filter_not_in_playlist">प्लेलिस्टमा छैन</string>
@@ -2417,7 +2417,7 @@
     <string name="search_episodes">एपिसोडहरू खोज्नुहोस्</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">भिडियोमा जानुहोस्</string>
-    <string name="matugen_colors_description">Matugen ले ~/.config/metrolist/matugen.properties मा लेख्ने वालपेपरको रङ प्यालेट प्रयोग गर्नुहोस्</string>
+    <string name="matugen_colors_description">Matugen ले ~/.config/noctone/matugen.properties मा लेख्ने वालपेपरको रङ प्यालेट प्रयोग गर्नुहोस्</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen का रङहरू</string>
     <string name="recently_played">हालै बजाइएका</string>
@@ -2447,12 +2447,12 @@
     <string name="stopping_at_end_of_playlist">प्लेलिस्टको अन्त्यमा रोकिन्छ</string>
     <string name="external_activity_unavailable">यो कार्य गर्न सक्ने कुनै एप उपलब्ध छैन वा पहुँच दिइएन।</string>
     <string name="classic_recommendations">पुरानै शैलीका सिफारिसहरू</string>
-    <string name="classic_recommendations_desc">Metrolist 13 मा जस्तै आफ्नो सुनाइ इतिहासबाट छिटो छान्न मिल्ने गीतहरूको सूची बनाउनुहोस् र YouTube ले तपाईंका लागि छानेका आगामी गीतहरू क्रमैसँग बजाउनुहोस्</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13 मा जस्तै YouTube ले तपाईंका लागि छानेका आगामी गीतहरू क्रमैसँग बजाउनुहोस्</string>
+    <string name="classic_recommendations_desc">क्लासिक संस्करण 13 मा जस्तै आफ्नो सुनाइ इतिहासबाट छिटो छान्न मिल्ने गीतहरूको सूची बनाउनुहोस् र YouTube ले तपाईंका लागि छानेका आगामी गीतहरू क्रमैसँग बजाउनुहोस्</string>
+    <string name="classic_recommendations_desc_desktop">क्लासिक संस्करण 13 मा जस्तै YouTube ले तपाईंका लागि छानेका आगामी गीतहरू क्रमैसँग बजाउनुहोस्</string>
     <string name="clearing_search_history">खोज इतिहास हटाउँदै…</string>
     <string name="clearing_search_history_progress">खोज इतिहास हटाउँदै… %1$d वटा खोज हटाउन YouTube Music मा अनुरोध पठाइयो</string>
     <string name="support_prompt_title">एप मन पर्‍यो?</string>
-    <string name="support_prompt_message">Metrolist बनाउने विकासकर्ताहरूलाई सहयोग गरेर यसको विकासमा सघाउनुहोस्। सहयोग पृष्ठ खोल्न सम्बन्धित व्यक्तिको नाममा ट्याप गर्नुहोस्।</string>
+    <string name="support_prompt_message">Noctone बनाउने विकासकर्ताहरूलाई सहयोग गरेर यसको विकासमा सघाउनुहोस्। सहयोग पृष्ठ खोल्न सम्बन्धित व्यक्तिको नाममा ट्याप गर्नुहोस्।</string>
     <string name="support_prompt_never_show">यो फेरि कहिल्यै नदेखाउनुहोस्</string>
     <string name="discord_activity_sharing_hint">अरूले तपाईंको सङ्गीत देख्न सकेनन् भने यस खाताको Discord सेटिङ्समा “मेरो गतिविधि साझा गर्नुहोस्” जाँच्नुहोस्।</string>
     <string name="discord_browsing">ब्राउज गर्दै</string>

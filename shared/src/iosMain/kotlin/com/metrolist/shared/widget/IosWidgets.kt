@@ -98,7 +98,7 @@ object IosWidgets {
         }
     }
 
-    /** Whether [url] is the recognizer widget's link, as opposed to a metrolist://recognize link from anywhere else. */
+    /** Whether [url] is the recognizer widget's link, as opposed to a noctone://recognize link from anywhere else. */
     fun isRecognizeLink(url: String): Boolean {
         val token = defaults?.stringForKey(RECOGNIZE_TOKEN_KEY) ?: return false
         return url == "metrolist://recognize?token=$token"

@@ -242,10 +242,10 @@
     <string name="open_website">Buksan ang website</string>
     <string name="open_github_profile">Buksan ang GitHub profile</string>
     <string name="credits_license_name">Lisensya</string>
-    <string name="credits_license_desc">Lisensyado ang Metrolist sa ilalim ng GPL-3.0</string>
+    <string name="credits_license_desc">Ang Noctone ay batay sa Metrolist at lisensyado sa ilalim ng GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Aktibo na ang developer mode</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Makinig sa Noctone</string>
+    <string name="discord_listen_to_noctone">Makinig sa Noctone</string>
     <string name="discord_login_description">Ikonekta ang iyong Discord account</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Estado</string>
@@ -1326,7 +1326,7 @@
     <string name="menu_miniplayer">Miniplayer</string>
     <string name="menu_application_logs">Mga log ng app</string>
     <string name="menu_report_issue">Mag-report ng problema…</string>
-    <string name="menu_about_metrolist">Tungkol sa Noctone</string>
+    <string name="menu_about_noctone">Tungkol sa Noctone</string>
     <string name="menu_song">Kanta</string>
     <string name="menu_stop">Hinto</string>
     <string name="menu_go_to_current_song">Pumunta sa kasalukuyang kanta</string>
@@ -1567,7 +1567,7 @@
     <string name="tray_show_window">Ipakita ang window</string>
     <string name="tray_show_miniplayer">Ipakita ang miniplayer</string>
     <string name="tray_settings">Mga setting</string>
-    <string name="tray_quit_metrolist">Isara ang Noctone</string>
+    <string name="tray_quit_noctone">Isara ang Noctone</string>
     <string name="sign_in_discord">Mag-sign in sa Discord</string>
     <string name="discord_sign_in_unavailable">Hindi available ang sign-in sa Discord</string>
     <string name="sign_in_youtube_music">Mag-sign in sa YouTube Music</string>
@@ -1716,7 +1716,7 @@
     <string name="available_devices">Mga available na device</string>
     <string name="no_device_connected">Walang nakakonektang device</string>
     <string name="no_device_found">Walang nahanap na device</string>
-    <string name="no_compatible_devices">Walang nahanap na device na tugma sa Google Cast, FCast, DLNA, o Metrolist.</string>
+    <string name="no_compatible_devices">Walang nahanap na device na tugma sa Google Cast, FCast, DLNA, o Noctone.</string>
     <string name="show_player_cast_button">Button sa pag-cast</string>
     <string name="show_player_video_button">Tagapili ng audio/video</string>
     <string name="onboarding_language_lyrics_description">Piliin ang wika ng app at kung paano ipapakita ang liriko.</string>
@@ -2194,7 +2194,7 @@
     <string name="android_auto_driving_playlists">Mga playlist sa pagmamaneho</string>
     <string name="artist_monthly_audience">Buwanang audience</string>
     <string name="lyrics_romanization_larger_text_description">Piliin kung alin ang mas malaki kapag parehong ipinapakita ang liriko at romanisasyon.</string>
-    <string name="equalizer_usage_warning">Walang pananagutan ang team ng Metrolist sa paggamit mo ng MetroEQ.</string>
+    <string name="equalizer_usage_warning">Walang pananagutan ang team ng Noctone sa paggamit mo ng MetroEQ.</string>
     <string name="device_connect_direct_failed">Hindi makakonekta o makumpleto ang pagpapares. Suriin ang address, port na pinakikinggan, access sa VPN, at pag-apruba sa pagpapares, pagkatapos ay subukang muli.</string>
     <string name="choose_cover_image">Pumili ng larawan</string>
     <string name="desktop_tray_toggle_on_click_desc_mac">Bubuksan o isasara ang window ng Noctone kapag nag-right click sa icon sa tray</string>
@@ -2493,7 +2493,7 @@
     <string name="search_episodes">Maghanap ng mga episode</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Lumipat sa video</string>
-    <string name="matugen_colors_description">Gamitin ang palette ng wallpaper na isinusulat ng Matugen sa ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Gamitin ang palette ng wallpaper na isinusulat ng Matugen sa ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Mga kulay ng Matugen</string>
     <string name="recently_played">Mga pinatugtog kamakailan</string>
@@ -2504,8 +2504,8 @@
     <string name="playlist_cover_local_description">Palitan ang cover sa device na ito nang hindi binabago ang YouTube Music.</string>
     <string name="playlist_cover_youtube">I-sync sa YouTube Music</string>
     <string name="external_activity_unavailable">Walang available na app para buksan ang aksyong ito, o tinanggihan ang access.</string>
-    <string name="classic_recommendations_desc">Gumawa ng mga Quick Pick batay sa iyong history ng pakikinig at i-play ang sarili mong YouTube Up Next nang sunod-sunod, gaya ng sa Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">I-play ang sarili mong YouTube Up Next nang sunod-sunod, gaya ng sa Metrolist 13</string>
+    <string name="classic_recommendations_desc">Gumawa ng mga Quick Pick batay sa iyong history ng pakikinig at i-play ang sarili mong YouTube Up Next nang sunod-sunod, gaya ng sa classic na bersyon 13</string>
+    <string name="classic_recommendations_desc_desktop">I-play ang sarili mong YouTube Up Next nang sunod-sunod, gaya ng sa classic na bersyon 13</string>
     <string name="display_density">Densidad ng display</string>
     <string name="seek_seconds_addup">Pahabang paglaktaw</string>
     <string name="text_color">Kulay ng teksto</string>
@@ -2542,7 +2542,7 @@
     <string name="clearing_search_history">Inaalis ang history ng paghahanap…</string>
     <string name="clearing_search_history_progress">Inaalis ang history ng paghahanap… %1$d na ang ipinadala sa YouTube Music para alisin</string>
     <string name="support_prompt_title">Nagugustuhan mo ba ang app?</string>
-    <string name="support_prompt_message">Tumulong sa pagbuo ng Metrolist sa pamamagitan ng pagsuporta sa mga developer nito. Mag-tap ng pangalan para buksan ang page ng developer para sa suporta.</string>
+    <string name="support_prompt_message">Tumulong sa pagbuo ng Noctone sa pamamagitan ng pagsuporta sa mga developer nito. Mag-tap ng pangalan para buksan ang page ng developer para sa suporta.</string>
     <string name="support_prompt_never_show">Huwag na itong ipakita</string>
     <string name="discord_activity_sharing_hint">Kung hindi nakikita ng iba ang musika mo, tingnan ang Ibahagi ang aking aktibidad sa mga setting ng Discord ng account na ito.</string>
     <string name="discord_browsing">Nagba-browse</string>

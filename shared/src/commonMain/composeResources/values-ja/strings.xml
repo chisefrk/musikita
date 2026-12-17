@@ -221,7 +221,7 @@
     <string name="available_devices">利用可能なデバイス</string>
     <string name="no_device_connected">デバイスが接続されていません</string>
     <string name="no_device_found">デバイスが見つかりません</string>
-    <string name="no_compatible_devices">Google Cast、FCast、DLNA、Metrolistに対応するデバイスが見つかりません。</string>
+    <string name="no_compatible_devices">Google Cast、FCast、DLNA、Noctoneに対応するデバイスが見つかりません。</string>
     <string name="show_player_cast_button">キャストボタンを表示</string>
     <string name="show_player_video_button">音声・動画の切り替えを表示</string>
     <string name="onboarding_language_lyrics_description">アプリの言語と歌詞の表示方法を選びましょう。</string>
@@ -1345,7 +1345,7 @@
     <string name="page_load_failed_with_error">ページを読み込めませんでした: %1$s</string>
     <string name="discord_error_denied">認証はDiscordに拒否されました。</string>
     <string name="song_already_in_playlist">%1$sはすでにこのプレイリストにあります。</string>
-    <string name="tray_quit_metrolist">Noctoneを終了</string>
+    <string name="tray_quit_noctone">Noctoneを終了</string>
     <string name="appearance_mini_player">ミニプレイヤー</string>
     <string name="artwork">アートワーク</string>
     <string name="device_connect_pair_same_account_message">%1$sは同じアカウントを使用しています。このデバイスを承認しますか？</string>
@@ -1354,7 +1354,7 @@
     <string name="artist_monthly_audience">月間リスナー数</string>
     <string name="playback_error_unknown">不明な再生エラーが発生しました。</string>
     <string name="lyrics_romanization_larger_text_description">歌詞とローマ字を両方表示するとき、どちらを大きく表示するか選択します。</string>
-    <string name="equalizer_usage_warning">MetrolistチームはMetroEQの使用について一切の責任を負いません。</string>
+    <string name="equalizer_usage_warning">NoctoneチームはMetroEQの使用について一切の責任を負いません。</string>
     <string name="duplicate_song">重複した曲</string>
     <string name="no_track_playing">再生していません</string>
     <string name="no_shortcuts_matching">%1$sに一致するショートカットはありません</string>
@@ -1377,7 +1377,7 @@
     <string name="ai_test_connection">接続テスト</string>
     <string name="listen_together_log_server_error">サーバーエラー</string>
     <string name="clearing_signin_session">未完了のログインセッションを消去しています…</string>
-    <string name="menu_about_metrolist">Noctoneについて</string>
+    <string name="menu_about_noctone">Noctoneについて</string>
     <string name="about_play_favorite_song">この人のお気に入りの曲を再生しますか？</string>
     <string name="download_not_found">ダウンロードが見つかりません</string>
     <string name="playback_error_unable_to_play_link">指定されたリンクを再生できません。</string>
@@ -1452,7 +1452,7 @@
     <string name="import_paste_apple_music_link">Apple Musicのリンクを貼り付け</string>
     <string name="select_all">すべて選択</string>
     <string name="restore_stage_reading_backup">バックアップファイルの読み込み</string>
-    <string name="discord_listen_to_metrolist">Noctoneで聴く</string>
+    <string name="discord_listen_to_noctone">Noctoneで聴く</string>
     <string name="delete_all_recent_searches_question">最近の検索をすべて削除しますか？</string>
     <string name="listen_together_custom_server_name">カスタムサーバー</string>
     <string name="device_connect_offline">オフライン</string>
@@ -2245,7 +2245,7 @@
     </plurals>
     <string name="duration_three_units">%1$s、%2$s、%3$s</string>
     <string name="switch_to_video">動画に切り替え</string>
-    <string name="matugen_colors_description">Matugen が ~/.config/metrolist/matugen.properties に書き込む壁紙のカラーパレットを使用します</string>
+    <string name="matugen_colors_description">Matugen が ~/.config/noctone/matugen.properties に書き込む壁紙のカラーパレットを使用します</string>
     <string name="duration_two_units">%1$s、%2$s</string>
     <string name="matugen_colors">Matugen のカラー</string>
     <string name="listen_together_not_configured">Listen Togetherが設定されていません。「設定」の「連携機能」から「Listen Together」を開き、サーバーURLを設定してください。</string>
@@ -2404,12 +2404,12 @@
     <string name="widget_description">再生操作ができる音楽プレイヤーウィジェット</string>
     <string name="continue_action">続行</string>
     <string name="approve">承認</string>
-    <string name="credits_license_desc">MetrolistはGPL-3.0ライセンスの下で提供されています</string>
+    <string name="credits_license_desc">Noctone は Metrolist をベースにしており、GPL-3.0 ライセンスで提供されます</string>
     <string name="cached_playlist">キャッシュ済み</string>
     <string name="listen_together_disconnected">未接続</string>
     <string name="ai_deepl_formality_more">よりフォーマル</string>
     <string name="listen_together_room_created">ルームを作成しました: %1$s</string>
-    <string name="classic_recommendations_desc">Metrolist 13のように、再生履歴からおすすめを作成し、YouTubeがあなた向けに選んだ「次に再生」の曲を順番に再生します</string>
+    <string name="classic_recommendations_desc">クラシック版13のように、再生履歴からおすすめを作成し、YouTubeがあなた向けに選んだ「次に再生」の曲を順番に再生します</string>
     <string name="choose_youtube_channel_description">このGoogleアカウントには複数のチャンネルがあります。使用するチャンネルを選択してください。</string>
     <string name="authentication_data_extraction_failed">認証情報を抽出できませんでした。もう一度お試しください。</string>
     <string name="enable_landscape_scaling">横画面の表示倍率</string>
@@ -2468,7 +2468,7 @@
     <string name="clear_fetched_lyrics_description">現在のプロパイダから歌詞を再度取得します。ご自身の歌詞、選択した歌詞、歌詞のオフセットは維持されます。</string>
     <string name="clearing_search_history">検索履歴を削除しています…</string>
     <string name="support_prompt_title">アプリを楽しんでいますか？</string>
-    <string name="support_prompt_message">Metrolistを支える開発者を支援して、Metrolistの発展に貢献しましょう。各開発者をタップすると、その人の支援ページが開きます。</string>
+    <string name="support_prompt_message">Noctoneを支える開発者を支援して、Noctoneの発展に貢献しましょう。各開発者をタップすると、その人の支援ページが開きます。</string>
     <string name="support_prompt_never_show">二度と表示しない</string>
     <string name="import_from_file">ファイルからインポート</string>
     <string name="widget_playlists_description">ミニプレイヤーで操作できるプレイリストのショートカット</string>
@@ -2512,7 +2512,7 @@
     <string name="sleep_timer_end_of_playlist_description">スリープタイマー: プレイリストの最後</string>
     <string name="stopping_at_end_of_playlist">プレイリストの最後で停止します</string>
     <string name="classic_recommendations">従来のおすすめ</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13のように、YouTubeがあなた向けに選んだ「次に再生」の曲を順番に再生します</string>
+    <string name="classic_recommendations_desc_desktop">クラシック版13のように、YouTubeがあなた向けに選んだ「次に再生」の曲を順番に再生します</string>
     <string name="queue_youtube_history_when_offline_desc">再生記録をこのデバイスに保存し、接続が回復したらアプリの実行中に送信を再試行します。履歴の記録を停止している間は再生を記録しません。</string>
     <string name="hide_recent_searches">「最近の検索から」を非表示</string>
     <string name="clearing_search_history_progress">検索履歴を削除しています… YouTube Musicに%1$d件の削除を依頼しました</string>

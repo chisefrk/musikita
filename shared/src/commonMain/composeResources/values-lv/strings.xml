@@ -49,7 +49,7 @@
     <string name="available_devices">Pieejamās ierīces</string>
     <string name="no_device_connected">Nav pievienotu ierīču</string>
     <string name="no_device_found">Neviena ierīce nav atrasta</string>
-    <string name="no_compatible_devices">Nav atrasta neviena ar Google Cast, FCast, DLNA vai Metrolist saderīga ierīce.</string>
+    <string name="no_compatible_devices">Nav atrasta neviena ar Google Cast, FCast, DLNA vai Noctone saderīga ierīce.</string>
     <string name="show_player_cast_button">Rādīt apraides pogu</string>
     <string name="show_player_video_button">Rādīt audio/video pārslēgu</string>
     <string name="onboarding_language_lyrics_description">Izvēlies lietotnes valodu un dziesmu vārdu rādīšanas veidu.</string>
@@ -1197,7 +1197,7 @@
     <string name="page_load_failed_with_error">Neizdevās ielādēt lapu: %1$s</string>
     <string name="discord_error_denied">Discord noraidīja autorizāciju.</string>
     <string name="song_already_in_playlist">“%1$s” jau ir šajā atskaņošanas sarakstā.</string>
-    <string name="tray_quit_metrolist">Iziet no Noctone</string>
+    <string name="tray_quit_noctone">Iziet no Noctone</string>
     <string name="appearance_mini_player">Mazais atskaņotājs</string>
     <string name="artwork">Vāka attēls</string>
     <string name="device_connect_pair_same_account_message">Ierīcē %1$s tiek izmantots tas pats konts. Apstiprināt šo ierīci?</string>
@@ -1206,7 +1206,7 @@
     <string name="artist_monthly_audience">Klausītāji mēnesī</string>
     <string name="playback_error_unknown">Nezināma atskaņošanas kļūda.</string>
     <string name="lyrics_romanization_larger_text_description">Izvēlies, kuru tekstu rādīt lielāku, kad redzami gan dziesmas vārdi, gan to atveide latīņu burtiem.</string>
-    <string name="equalizer_usage_warning">Metrolist komanda neuzņemas atbildību par to, kā tu izmanto MetroEQ.</string>
+    <string name="equalizer_usage_warning">Noctone komanda neuzņemas atbildību par to, kā tu izmanto MetroEQ.</string>
     <string name="copied">Kopēts starpliktuvē</string>
     <string name="settings_room_blocks_summary">Personas, kurām esi liedzis pievienoties tavām istabām</string>
     <string name="duplicate_song">Dziesmas dublikāts</string>
@@ -1230,7 +1230,7 @@
     <string name="appearance_misc">Dažādi</string>
     <string name="listen_together_log_server_error">Servera kļūda</string>
     <string name="clearing_signin_session">Notīra nepabeigto pierakstīšanās sesiju…</string>
-    <string name="menu_about_metrolist">Par Noctone</string>
+    <string name="menu_about_noctone">Par Noctone</string>
     <string name="retry">Mēģināt vēlreiz</string>
     <string name="song_cache_location_internal_desc">Paslēpta lietotnes krātuvē</string>
     <string name="about_play_favorite_song">Vai vēlies atskaņot šī cilvēka iecienītāko dziesmu?</string>
@@ -1333,7 +1333,7 @@
     <string name="import_paste_apple_music_link">Ielīmēt Apple Music saiti</string>
     <string name="select_all">Atlasīt visu</string>
     <string name="restore_stage_reading_backup">Dublējuma faila lasīšana</string>
-    <string name="discord_listen_to_metrolist">Klausīties Noctone</string>
+    <string name="discord_listen_to_noctone">Klausīties Noctone</string>
     <string name="delete_all_recent_searches_question">Dzēst visus nesenos meklējumus?</string>
     <string name="listen_together_custom_server_name">Pielāgots serveris</string>
     <string name="device_connect_offline">Bezsaistē</string>
@@ -2222,7 +2222,7 @@
     <string name="settings_log_directory_summary">Pārlūkot saglabātos žurnālfailus failu pārvaldniekā</string>
     <string name="action_login">Pierakstīties</string>
     <string name="token_login_sensitive_warning_generic">NEKOPĪGO pilnvaru.</string>
-    <string name="credits_license_desc">Uz Metrolist attiecas GPL-3.0 licence</string>
+    <string name="credits_license_desc">Noctone ir balstīts uz Metrolist un licencēts saskaņā ar GPL-3.0</string>
     <string name="update_pending">Gaida atjaunināšanu</string>
     <string name="token_login_title">Pierakstīšanās pilnvara</string>
     <string name="metroeq_preset_rock">Roks</string>
@@ -2332,7 +2332,7 @@
     <string name="search_episodes">Meklēt epizodes</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Pārslēgt uz video</string>
-    <string name="matugen_colors_description">Izmantot fona attēla paleti, ko Matugen ieraksta failā ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Izmantot fona attēla paleti, ko Matugen ieraksta failā ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen krāsas</string>
     <string name="recently_played">Nesen atskaņots</string>
@@ -2365,13 +2365,13 @@
     <string name="stopping_at_end_of_playlist">Atskaņošana apstāsies saraksta beigās</string>
     <string name="external_activity_unavailable">Neviena pieejamā lietotne nevar veikt šo darbību vai arī piekļuve ir liegta.</string>
     <string name="classic_recommendations">Klasiskie ieteikumi</string>
-    <string name="classic_recommendations_desc">Veidot ātro izvēli pēc tavas klausīšanās vēstures un secīgi atskaņot tavu personisko YouTube rindu kā lietotnē Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Secīgi atskaņot tavu personisko YouTube rindu kā lietotnē Metrolist 13</string>
+    <string name="classic_recommendations_desc">Veidot ātro izvēli pēc tavas klausīšanās vēstures un secīgi atskaņot tavu personisko YouTube rindu kā klasiskajā versijā 13</string>
+    <string name="classic_recommendations_desc_desktop">Secīgi atskaņot tavu personisko YouTube rindu kā klasiskajā versijā 13</string>
     <string name="clearing_search_history">Notīra meklēšanas vēsturi…</string>
     <string name="clearing_search_history_progress">Notīra meklēšanas vēsturi… Dzēšanai pakalpojumā YouTube Music nosūtīts: %1$d</string>
     <string name="credits_desktop_lead">Vadošais datora versijas izstrādātājs</string>
     <string name="support_prompt_title">Patīk lietotne?</string>
-    <string name="support_prompt_message">Atbalsti Metrolist izstrādi, finansiāli palīdzot tās izstrādātājiem. Pieskaries izstrādātāja vārdam, lai atvērtu atbalsta lapu.</string>
+    <string name="support_prompt_message">Atbalsti Noctone izstrādi, finansiāli palīdzot tās izstrādātājiem. Pieskaries izstrādātāja vārdam, lai atvērtu atbalsta lapu.</string>
     <string name="support_prompt_never_show">Vairs nerādīt</string>
     <string name="discord_activity_sharing_hint">Ja citi neredz, ko klausies, pārbaudi šī Discord konta iestatījumu “Kopīgot manas darbības”.</string>
     <string name="discord_browsing">Pārlūkošana</string>

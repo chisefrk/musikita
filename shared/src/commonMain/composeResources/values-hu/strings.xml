@@ -228,7 +228,7 @@
     <string name="available_devices">Elérhető eszközök</string>
     <string name="no_device_connected">Nincs csatlakoztatott eszköz</string>
     <string name="no_device_found">Nem található eszköz</string>
-    <string name="no_compatible_devices">Nem található Google Cast-, FCast-, DLNA- vagy Metrolist-kompatibilis eszköz.</string>
+    <string name="no_compatible_devices">Nem található Google Cast-, FCast-, DLNA- vagy Noctone-kompatibilis eszköz.</string>
     <string name="show_player_cast_button">Átküldés gomb megjelenítése</string>
     <string name="show_player_video_button">Hang- és videóválasztó megjelenítése</string>
     <string name="onboarding_language_lyrics_description">Válaszd ki az alkalmazás nyelvét és a dalszövegek megjelenítését.</string>
@@ -1250,7 +1250,7 @@
     <string name="page_load_failed_with_error">Nem sikerült betölteni az oldalt: %1$s</string>
     <string name="discord_error_denied">A Discord megtagadta az engedélyt.</string>
     <string name="song_already_in_playlist">%1$s már szerepel ezen a lejátszási listán.</string>
-    <string name="tray_quit_metrolist">Kilépés a Noctoneból</string>
+    <string name="tray_quit_noctone">Kilépés a Noctoneból</string>
     <string name="appearance_mini_player">Minilejátszó</string>
     <string name="artwork">Borító</string>
     <string name="device_connect_pair_same_account_message">%1$s ugyanazt a fiókot használja. Jóváhagyod ezt az eszközt?</string>
@@ -1259,7 +1259,7 @@
     <string name="artist_monthly_audience">Havi hallgatóság</string>
     <string name="playback_error_unknown">Ismeretlen lejátszási hiba.</string>
     <string name="lyrics_romanization_larger_text_description">Válaszd ki, hogy a dalszöveg vagy a latin betűs átírás jelenjen meg nagyobb méretben, ha mindkettő látható.</string>
-    <string name="equalizer_usage_warning">A Metrolist csapata nem vállal felelősséget a MetroEQ használatáért.</string>
+    <string name="equalizer_usage_warning">A Noctone csapata nem vállal felelősséget a MetroEQ használatáért.</string>
     <string name="duplicate_song">Ismétlődő dal</string>
     <string name="no_track_playing">Nincs lejátszás</string>
     <string name="no_shortcuts_matching">Nincs ennek megfelelő billentyűparancs: %1$s</string>
@@ -1277,7 +1277,7 @@
     <string name="ai_test_connection">Kapcsolat tesztelése</string>
     <string name="listen_together_log_server_error">Szerverhiba</string>
     <string name="clearing_signin_session">Befejezetlen bejelentkezési munkamenet törlése…</string>
-    <string name="menu_about_metrolist">A Noctone névjegye</string>
+    <string name="menu_about_noctone">A Noctone névjegye</string>
     <string name="song_cache_location_internal_desc">Rejtve az alkalmazás tárhelyén</string>
     <string name="about_play_favorite_song">Lejátszod a kedvenc dalát?</string>
     <string name="download_not_found">A letöltés nem található</string>
@@ -1359,7 +1359,7 @@
     <string name="import_paste_apple_music_link">Apple Music-hivatkozás beillesztése</string>
     <string name="select_all">Összes kijelölése</string>
     <string name="restore_stage_reading_backup">Biztonsági mentés beolvasása</string>
-    <string name="discord_listen_to_metrolist">Hallgatás a Noctoneban</string>
+    <string name="discord_listen_to_noctone">Hallgatás a Noctoneban</string>
     <string name="delete_all_recent_searches_question">Törlöd az összes legutóbbi keresést?</string>
     <string name="listen_together_custom_server_name">Egyéni szerver</string>
     <string name="device_connect_offline">Offline</string>
@@ -2159,7 +2159,7 @@
     <string name="search_episodes">Epizódok keresése</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Váltás videóra</string>
-    <string name="matugen_colors_description">A háttérkép színpalettájának használata a Matugen által írt ~/.config/metrolist/matugen.properties fájlból</string>
+    <string name="matugen_colors_description">A háttérkép színpalettájának használata a Matugen által írt ~/.config/noctone/matugen.properties fájlból</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen-színek</string>
     <string name="edit_playlist_cover">Lejátszási lista borítójának szerkesztése</string>
@@ -2262,7 +2262,7 @@
     <string name="wizard_multiple_variants">Több változat érhető el</string>
     <string name="new_episodes">Új epizódok</string>
     <string name="widget_description">Zenelejátszó widget lejátszásvezérlőkkel</string>
-    <string name="credits_license_desc">A Metrolist a GPL-3.0 licenc hatálya alá tartozik</string>
+    <string name="credits_license_desc">A Noctone a Metrolistra épül, és GPL-3.0 licenc alatt érhető el</string>
     <string name="ai_deepl_formality_more">Hivatalosabb</string>
     <string name="listen_together_room_created">Szoba létrehozva: %1$s</string>
     <string name="password">Jelszó</string>
@@ -2405,13 +2405,13 @@
         <item quantity="other">%1$d szám · %2$s</item>
     </plurals>
     <string name="classic_recommendations">Klasszikus ajánlások</string>
-    <string name="classic_recommendations_desc">A Gyors választások összeállítása a hallgatási előzményeid alapján és a YouTube által neked ajánlott következő dalok lejátszása sorrendben, ahogy a Metrolist 13-ban</string>
-    <string name="classic_recommendations_desc_desktop">A YouTube által neked ajánlott következő dalok lejátszása sorrendben, ahogy a Metrolist 13-ban</string>
+    <string name="classic_recommendations_desc">A Gyors választások összeállítása a hallgatási előzményeid alapján és a YouTube által neked ajánlott következő dalok lejátszása sorrendben, ahogy a klasszikus 13-as verzióban</string>
+    <string name="classic_recommendations_desc_desktop">A YouTube által neked ajánlott következő dalok lejátszása sorrendben, ahogy a klasszikus 13-as verzióban</string>
     <string name="clearing_search_history">Keresési előzmények törlése…</string>
     <string name="clearing_search_history_progress">Keresési előzmények törlése… %1$d törlési kérés elküldve a YouTube Musicnak</string>
     <string name="credits_desktop_lead">Az asztali alkalmazás vezető fejlesztője</string>
     <string name="support_prompt_title">Tetszik az alkalmazás?</string>
-    <string name="support_prompt_message">A fejlesztők támogatásával segítheted a Metrolist fejlesztését. Koppints egy fejlesztőre a támogatási oldalának megnyitásához.</string>
+    <string name="support_prompt_message">A fejlesztők támogatásával segítheted a Noctone fejlesztését. Koppints egy fejlesztőre a támogatási oldalának megnyitásához.</string>
     <string name="support_prompt_never_show">Ne jelenjen meg többé</string>
     <string name="discord_activity_sharing_hint">Ha mások nem látják, mit hallgatsz, ellenőrizd a tevékenységmegosztást a fiók Discord-beállításaiban.</string>
     <string name="discord_browsing">Böngészés</string>

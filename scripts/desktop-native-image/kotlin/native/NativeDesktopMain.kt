@@ -37,7 +37,7 @@ fun main(args: Array<String>) {
             }
         }
     }
-    if (System.getProperty("metrolist.native.backendSmoke").toBoolean()) {
+    if (System.getProperty("noctone.native.backendSmoke").toBoolean()) {
         nativeBackendSmoke()
     } else {
         desktopMain(args)

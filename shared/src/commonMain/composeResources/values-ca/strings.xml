@@ -254,10 +254,10 @@
     <string name="open_github_profile">Obre el perfil de GitHub</string>
     <string name="sponsor_developer">Patrocina el desenvolupador</string>
     <string name="credits_license_name">Llicència</string>
-    <string name="credits_license_desc">Metrolist està sota la llicència GPL-3.0.</string>
+    <string name="credits_license_desc">Noctone es basa en Metrolist i té llicència GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">El mode de desenvolupament ja està activat</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Escolta Noctone</string>
+    <string name="discord_listen_to_noctone">Escolta Noctone</string>
     <string name="discord_login_description">Connecta el teu compte de Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Estat</string>
@@ -1352,7 +1352,7 @@
     <string name="menu_keyboard_shortcuts">Dreceres de teclat</string>
     <string name="menu_application_logs">Registres de l’aplicació</string>
     <string name="menu_report_issue">Informa d’un problema…</string>
-    <string name="menu_about_metrolist">Quant a Noctone</string>
+    <string name="menu_about_noctone">Quant a Noctone</string>
     <string name="menu_song">Cançó</string>
     <string name="menu_stop">Atura</string>
     <string name="menu_go_to_current_song">Ves a la cançó actual</string>
@@ -1592,7 +1592,7 @@
     <string name="tray_show_window">Mostra la finestra</string>
     <string name="tray_show_miniplayer">Mostra el minireproductor</string>
     <string name="tray_settings">Paràmetres</string>
-    <string name="tray_quit_metrolist">Tanca Noctone</string>
+    <string name="tray_quit_noctone">Tanca Noctone</string>
     <string name="sign_in_discord">Inicia la sessió a Discord</string>
     <string name="discord_sign_in_unavailable">Inici de sessió de Discord no disponible</string>
     <string name="sign_in_youtube_music">Inicia la sessió a YouTube Music</string>
@@ -1823,7 +1823,7 @@
     <string name="available_devices">Dispositius disponibles</string>
     <string name="no_device_connected">Cap dispositiu connectat</string>
     <string name="no_device_found">No s’ha trobat cap dispositiu</string>
-    <string name="no_compatible_devices">No s’ha trobat cap dispositiu compatible amb Google Cast, FCast, DLNA o Metrolist.</string>
+    <string name="no_compatible_devices">No s’ha trobat cap dispositiu compatible amb Google Cast, FCast, DLNA o Noctone.</string>
     <string name="show_player_cast_button">Mostra el botó de transmissió</string>
     <string name="show_player_video_button">Mostra el selector d’àudio i vídeo</string>
     <string name="onboarding_language_lyrics_description">Tria l’idioma de l’aplicació i com es mostren les lletres.</string>
@@ -2315,7 +2315,7 @@
     <string name="playback_event_log_raw_description">Diagnòstics de reproducció sempre actius. Copia o exporta aquest registre en brut quan falli la reproducció.</string>
     <string name="playback_event_log_raw_empty">Encara no s’ha registrat cap esdeveniment de reproducció. Reprodueix una pista per recopilar informació de diagnòstic.</string>
     <string name="audio_boost">Preamplificació</string>
-    <string name="equalizer_usage_warning">L’equip de Metrolist no es fa responsable de l’ús que facis de MetroEQ.</string>
+    <string name="equalizer_usage_warning">L’equip de Noctone no es fa responsable de l’ús que facis de MetroEQ.</string>
     <string name="playlist_cover_updated">S’ha actualitzat la portada de la llista de reproducció</string>
     <string name="playlist_cover_removed">S’ha eliminat la portada personalitzada</string>
     <string name="login">Inicia la sessió</string>
@@ -2609,7 +2609,7 @@
     <string name="search_episodes">Cerca episodis</string>
     <string name="duration_three_units">%1$s, %2$s i %3$s</string>
     <string name="switch_to_video">Canvia a vídeo</string>
-    <string name="matugen_colors_description">Fes servir la paleta del fons de pantalla que Matugen desa a ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Fes servir la paleta del fons de pantalla que Matugen desa a ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s i %2$s</string>
     <string name="matugen_colors">Colors de Matugen</string>
     <string name="support_prompt_title">T’agrada l’aplicació?</string>
@@ -2617,7 +2617,7 @@
     <string name="updates_force_install">Instal·la de totes maneres</string>
     <string name="account_downloading_nightly_update">S’està descarregant l’actualització Nightly</string>
     <string name="account_nightly_update_available">Nova versió Nightly disponible</string>
-    <string name="support_prompt_message">Dona suport al desenvolupament de Metrolist fent costat als desenvolupadors que hi ha darrere. Toca algú per a obrir la seva pàgina de suport.</string>
+    <string name="support_prompt_message">Dona suport al desenvolupament de Noctone fent costat als desenvolupadors que hi ha darrere. Toca algú per a obrir la seva pàgina de suport.</string>
     <string name="lastfm_session_expired_title">Ha caducat la sessió de Last.fm</string>
     <string name="lastfm_session_expired">Inicia sessió a Last.fm de nou</string>
     <string name="lastfm_session_expired_description">La teva sessió de Last.fm ja no és vàlida. Les reproduccions es guarden i s'envien en iniciar sessió.</string>
@@ -2649,8 +2649,8 @@
     <string name="stopping_at_end_of_playlist">La reproducció s’aturarà al final de la llista</string>
     <string name="external_activity_unavailable">No hi ha cap aplicació disponible que pugui executar aquesta acció o s’ha denegat l’accés.</string>
     <string name="classic_recommendations">Recomanacions clàssiques</string>
-    <string name="classic_recommendations_desc">Crea les seleccions ràpides a partir del teu historial d’escolta i reprodueix en ordre la teva cua personalitzada de YouTube, com a Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Reprodueix en ordre la teva cua personalitzada de YouTube, com a Metrolist 13</string>
+    <string name="classic_recommendations_desc">Crea les seleccions ràpides a partir del teu historial d’escolta i reprodueix en ordre la teva cua personalitzada de YouTube, com a la versió clàssica 13</string>
+    <string name="classic_recommendations_desc_desktop">Reprodueix en ordre la teva cua personalitzada de YouTube, com a la versió clàssica 13</string>
     <string name="clearing_search_history">S’està esborrant l’historial de cerques…</string>
     <string name="clearing_search_history_progress">S’està esborrant l’historial de cerques… Cerques enviades a YouTube Music perquè les suprimeixi: %1$d</string>
     <string name="discord_activity_sharing_hint">Si els altres no veuen la música que escoltes, comprova l’opció «Comparteix la meva activitat» als paràmetres de Discord d’aquest compte.</string>

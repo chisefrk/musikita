@@ -259,10 +259,10 @@
     <string name="open_github_profile">Apri profilo GitHub</string>
     <string name="sponsor_developer">Sostieni lo sviluppatore</string>
     <string name="credits_license_name">Licenza</string>
-    <string name="credits_license_desc">Metrolist è concesso in licenza sotto GPL-3.0</string>
+    <string name="credits_license_desc">Noctone è basato su Metrolist ed è concesso in licenza GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">La modalità sviluppatore è già attiva</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Ascolta su Noctone</string>
+    <string name="discord_listen_to_noctone">Ascolta su Noctone</string>
     <string name="discord_login_description">Connetti il tuo account Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Stato</string>
@@ -1418,7 +1418,7 @@
     <string name="menu_keyboard_shortcuts">Scorciatoie da tastiera</string>
     <string name="menu_application_logs">Log dell'applicazione</string>
     <string name="menu_report_issue">Segnala un problema…</string>
-    <string name="menu_about_metrolist">Info su Noctone</string>
+    <string name="menu_about_noctone">Info su Noctone</string>
     <string name="menu_song">Brano</string>
     <string name="menu_stop">Ferma</string>
     <string name="menu_go_to_current_song">Vai al brano in riproduzione</string>
@@ -1656,7 +1656,7 @@
     <string name="tray_show_window">Mostra finestra</string>
     <string name="tray_show_miniplayer">Mostra mini lettore</string>
     <string name="tray_settings">Impostazioni</string>
-    <string name="tray_quit_metrolist">Esci da Noctone</string>
+    <string name="tray_quit_noctone">Esci da Noctone</string>
     <string name="sign_in_discord">Accedi a Discord</string>
     <string name="discord_sign_in_unavailable">Accesso a Discord non disponibile</string>
     <string name="sign_in_youtube_music">Accedi a YouTube Music</string>
@@ -1836,7 +1836,7 @@
     <string name="available_devices">Dispositivi disponibili</string>
     <string name="no_device_connected">Nessun dispositivo connesso</string>
     <string name="no_device_found">Nessun dispositivo trovato</string>
-    <string name="no_compatible_devices">Nessun dispositivo compatibile con Google Cast, FCast, DLNA o Metrolist trovato.</string>
+    <string name="no_compatible_devices">Nessun dispositivo compatibile con Google Cast, FCast, DLNA o Noctone trovato.</string>
     <string name="show_player_cast_button">Pulsante di trasmissione</string>
     <string name="show_player_video_button">Selettore audio/video</string>
     <string name="onboarding_language_lyrics_description">Scegli la lingua dell’app e come mostrare i testi.</string>
@@ -2098,7 +2098,7 @@
     <string name="canvas">Canvas</string>
     <string name="library_grid_columns">Colonne griglia libreria</string>
     <string name="canvas_cache">Cache canvas</string>
-    <string name="equalizer_usage_warning">Il team di Metrolist non si assume alcuna responsabilità per l’uso di MetroEQ.</string>
+    <string name="equalizer_usage_warning">Il team di Noctone non si assume alcuna responsabilità per l’uso di MetroEQ.</string>
     <string name="metroeq_profiles">Profili salvati</string>
     <string name="metroeq_preset_treble">Alti potenziati</string>
     <string name="metroeq_save_as">Salva con nome</string>
@@ -2602,7 +2602,7 @@
     <string name="search_episodes">Cerca episodi</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Passa al video</string>
-    <string name="matugen_colors_description">Usa la palette dello sfondo che Matugen salva in ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Usa la palette dello sfondo che Matugen salva in ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Colori Matugen</string>
     <string name="lyrics_romanization_show_romanization">Mostra romanizzazione</string>
@@ -2620,7 +2620,7 @@
         <item quantity="other">%1$d giorni</item>
     </plurals>
     <string name="support_prompt_title">Ti piace l'app?</string>
-    <string name="support_prompt_message">Sostieni lo sviluppo di Metrolist supportando gli sviluppatori dietro il progetto. Tocca uno di loro per aprire la loro pagina di supporto.</string>
+    <string name="support_prompt_message">Sostieni lo sviluppo di Noctone supportando gli sviluppatori dietro il progetto. Tocca uno di loro per aprire la loro pagina di supporto.</string>
     <string name="support_prompt_never_show">Non mostrarmelo più</string>
     <string name="account_downloading_nightly_update">Scarica aggiornamento nightly</string>
     <string name="account_nightly_update_available">Nuova nightly disponibile</string>
@@ -2630,8 +2630,8 @@
     <string name="tray_hide_miniplayer">Nascondi miniplayer</string>
     <string name="updates_force_install">Installa comunque</string>
     <string name="classic_recommendations">Consigli classici</string>
-    <string name="classic_recommendations_desc">Crea Scelte rapide dalla tua cronologia di ascolto e riproduci in ordine la coda personalizzata di YouTube, come in Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Riproduci in ordine la coda personalizzata di YouTube, come in Metrolist 13</string>
+    <string name="classic_recommendations_desc">Crea Scelte rapide dalla tua cronologia di ascolto e riproduci in ordine la coda personalizzata di YouTube, come nella versione classica 13</string>
+    <string name="classic_recommendations_desc_desktop">Riproduci in ordine la coda personalizzata di YouTube, come nella versione classica 13</string>
     <string name="devtools_playback_log_title">Log degli eventi dell'app</string>
     <string name="devtools_playback_log_count">%1$d eventi acquisiti</string>
     <string name="devtools_playback_log_cleared">Log dell'app eliminato</string>

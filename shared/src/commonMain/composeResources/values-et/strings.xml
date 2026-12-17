@@ -251,10 +251,10 @@
     <string name="open_github_profile">Ava GitHubi profiil</string>
     <string name="sponsor_developer">Sponsoreeri arendajat</string>
     <string name="credits_license_name">Litsents</string>
-    <string name="credits_license_desc">Metrolist kasutab GPL-3.0 litsentsi</string>
+    <string name="credits_license_desc">Noctone põhineb Metrolistil ja on litsentseeritud GPL-3.0 alusel</string>
     <string name="devmode_already_active" translatable="true">Arendajarežiim on juba aktiivne</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Kuula Noctonei</string>
+    <string name="discord_listen_to_noctone">Kuula Noctonei</string>
     <string name="discord_login_description">Ühenda oma Discordi konto</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Staatus</string>
@@ -355,7 +355,7 @@
     <string name="available_devices">Saadaolevad seadmed</string>
     <string name="no_device_connected">Ühtegi seadet pole ühendatud</string>
     <string name="no_device_found">Ühtegi seadet ei leitud</string>
-    <string name="no_compatible_devices">Ühtegi Google Casti, FCasti, DLNA või Metrolistiga ühilduvat seadet ei leitud.</string>
+    <string name="no_compatible_devices">Ühtegi Google Casti, FCasti, DLNA või Noctone'ga ühilduvat seadet ei leitud.</string>
     <string name="show_player_cast_button">Kuva ülekandenupp</string>
     <string name="show_player_video_button">Kuva heli ja video valik</string>
     <string name="onboarding_language_lyrics_description">Vali rakenduse keel ja laulusõnade kuvamise viis.</string>
@@ -1368,7 +1368,7 @@
     <string name="android_auto_driving_playlists">Esitusloendid autos kuulamiseks</string>
     <string name="page_load_failed_with_error">Lehe laadimine nurjus: %1$s</string>
     <string name="song_already_in_playlist">„%1$s“ on juba selles esitusloendis.</string>
-    <string name="tray_quit_metrolist">Sulge Noctone</string>
+    <string name="tray_quit_noctone">Sulge Noctone</string>
     <string name="appearance_mini_player">Minimängija</string>
     <string name="artwork">Kaanepilt</string>
     <string name="device_connect_pair_same_account_message">Seade %1$s kasutab sama kontot. Kas kinnitada see seade?</string>
@@ -1377,7 +1377,7 @@
     <string name="artist_monthly_audience">Kuulajaid kuus</string>
     <string name="playback_error_unknown">Tundmatu esitusviga.</string>
     <string name="lyrics_romanization_larger_text_description">Vali, kas mõlema kuvamisel näidatakse suuremalt laulusõnu või latiniseeringut.</string>
-    <string name="equalizer_usage_warning">Metrolisti meeskond ei vastuta selle eest, kuidas sa MetroEQ-d kasutad.</string>
+    <string name="equalizer_usage_warning">Noctone meeskond ei vastuta selle eest, kuidas sa MetroEQ-d kasutad.</string>
     <string name="settings_room_blocks_summary">Inimesed, kellel oled keelanud oma ruumidega liituda</string>
     <string name="duplicate_song">Korduv lugu</string>
     <string name="no_track_playing">Esitus ei käi</string>
@@ -1398,7 +1398,7 @@
     <string name="ai_test_connection">Kontrolli ühendust</string>
     <string name="listen_together_log_server_error">Serveri viga</string>
     <string name="clearing_signin_session">Pooleli jäänud sisselogimisseansi kustutamine…</string>
-    <string name="menu_about_metrolist">Noctonei teave</string>
+    <string name="menu_about_noctone">Noctonei teave</string>
     <string name="about_play_favorite_song">Kas soovid kuulata tema lemmiklugu?</string>
     <string name="download_not_found">Allalaaditud faili ei leitud</string>
     <string name="playback_error_unable_to_play_link">Selle lingi sisu ei saa esitada.</string>
@@ -2292,7 +2292,7 @@
     <string name="search_episodes">Otsi osi</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Lülitu videole</string>
-    <string name="matugen_colors_description">Kasuta taustapildi värvipaletti, mille Matugen kirjutab faili ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Kasuta taustapildi värvipaletti, mille Matugen kirjutab faili ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugeni värvid</string>
     <string name="text_color">Teksti värv</string>
@@ -2357,8 +2357,8 @@
     <string name="external_activity_unavailable">Ükski rakendus ei saa seda toimingut avada või juurdepääs on keelatud.</string>
     <string name="lyrics_curated_by">(lisas %1$s)</string>
     <string name="classic_recommendations">Klassikalised soovitused</string>
-    <string name="classic_recommendations_desc">Koosta kiirvalikud oma kuulamisajaloo põhjal ja esita YouTube'i isikliku esitusjärjekorra lood järjest nagu Metrolist 13-s</string>
-    <string name="classic_recommendations_desc_desktop">Esita YouTube'i isikliku esitusjärjekorra lood järjest nagu Metrolist 13-s</string>
+    <string name="classic_recommendations_desc">Koosta kiirvalikud oma kuulamisajaloo põhjal ja esita YouTube'i isikliku esitusjärjekorra lood järjest nagu klassikalises versioonis 13</string>
+    <string name="classic_recommendations_desc_desktop">Esita YouTube'i isikliku esitusjärjekorra lood järjest nagu klassikalises versioonis 13</string>
     <string name="clearing_search_history">Otsinguajaloo kustutamine…</string>
     <string name="clearing_search_history_progress">Otsinguajaloo kustutamine… YouTube Musicule on kustutamiseks saadetud %1$d otsingut</string>
     <string name="hide_from_home">Peida avalehelt</string>
@@ -2373,7 +2373,7 @@
     <string name="unblock_artist_title">Kas tühistada esitaja blokeering?</string>
     <string name="unblock_artist_message">Kas lubada „%1$s“ taas esitusjärjekordadesse, soovitustesse ja statistikasse?</string>
     <string name="support_prompt_title">Kas sulle meeldib see rakendus?</string>
-    <string name="support_prompt_message">Toeta Metrolisti arendust, toetades selle arendajaid. Arendaja toetuslehe avamiseks puuduta tema nime.</string>
+    <string name="support_prompt_message">Toeta Noctone arendust, toetades selle arendajaid. Arendaja toetuslehe avamiseks puuduta tema nime.</string>
     <string name="support_prompt_never_show">Ära seda enam näita</string>
     <string name="credits_leads_section">Juhtivarendajad</string>
     <string name="credits_creator_section">Looja</string>

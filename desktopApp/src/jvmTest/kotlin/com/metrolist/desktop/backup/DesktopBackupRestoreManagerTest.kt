@@ -55,7 +55,7 @@ class DesktopBackupRestoreManagerTest {
     fun setUp() {
         Settings.replaceSharedForTest(Settings(PropertiesSettings(Properties())))
         root = Files.createTempDirectory("metrolist restore 'quoted' ").toFile()
-        database = File(root, "data/metrolist.db")
+        database = File(root, "data/noctone.db")
         val sharedMemory = File("/dev/shm").takeIf { it.isDirectory && it.canWrite() }
         restore = Files.createTempDirectory(sharedMemory?.toPath() ?: root.toPath(), "metrolist-restore-").resolve("pending").toFile()
         DesktopBackupRestoreManager.databaseFileOverride = database

@@ -259,10 +259,10 @@
     <string name="open_github_profile">Abrir perfil do GitHub</string>
     <string name="sponsor_developer">Patrocinar desenvolvedor</string>
     <string name="credits_license_name">Licença</string>
-    <string name="credits_license_desc">Metrolist é licenciado sob a GPL-3.0</string>
+    <string name="credits_license_desc">O Noctone é baseado no Metrolist e licenciado sob GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">O modo de desenvolvedor já está ativo</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Ouvir Noctone</string>
+    <string name="discord_listen_to_noctone">Ouvir Noctone</string>
     <string name="discord_login_description">Conecte sua conta do Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Estado</string>
@@ -1469,7 +1469,7 @@
     <string name="menu_keyboard_shortcuts">Teclas de atalho</string>
     <string name="menu_application_logs">Registros do aplicativo</string>
     <string name="menu_report_issue">Reportar um problema…</string>
-    <string name="menu_about_metrolist">Sobre o Noctone</string>
+    <string name="menu_about_noctone">Sobre o Noctone</string>
     <string name="menu_go_to_current_song">Ir para a música atual</string>
     <string name="menu_set_volume_maximum">Colocar o volume no máximo</string>
     <string name="menu_set_volume_minimum">Colocar o volume no mínimo</string>
@@ -1610,7 +1610,7 @@
     <string name="available_devices">Dispositivos disponíveis</string>
     <string name="no_device_connected">Nenhum dispositivo conectado</string>
     <string name="no_device_found">Nenhum dispositivo encontrado</string>
-    <string name="no_compatible_devices">Nenhum dispositivo compatível com Google Cast, FCast, DLNA ou Metrolist foi encontrado.</string>
+    <string name="no_compatible_devices">Nenhum dispositivo compatível com Google Cast, FCast, DLNA ou Noctone foi encontrado.</string>
     <string name="show_player_cast_button">Botão de transmissão</string>
     <string name="show_player_video_button">Seletor de áudio/vídeo</string>
     <string name="onboarding_language_lyrics_description">Escolha o idioma do aplicativo e como as letras são exibidas.</string>
@@ -1671,7 +1671,7 @@
     <string name="tray_hide_window">Esconder janela</string>
     <string name="tray_show_window">Mostrar janela</string>
     <string name="tray_show_miniplayer">Mostrar o minirreprodutor</string>
-    <string name="tray_quit_metrolist">Sair do Noctone</string>
+    <string name="tray_quit_noctone">Sair do Noctone</string>
     <string name="sign_in_discord">Entrar no Discord</string>
     <string name="discord_sign_in_unavailable">Login do Discord indisponível</string>
     <string name="sign_in_youtube_music">Entrar no YouTube Music</string>
@@ -2442,7 +2442,7 @@
     <string name="appearance_floating_bottom_nav">Barra de navegação flutuante</string>
     <string name="artist_monthly_audience">Ouvintes mensais</string>
     <string name="lyrics_romanization_larger_text_description">Escolha se a letra ou a romanização deve aparecer em tamanho maior quando ambas forem exibidas.</string>
-    <string name="equalizer_usage_warning">A equipe do Metrolist não se responsabiliza pelo seu uso do MetroEQ.</string>
+    <string name="equalizer_usage_warning">A equipe do Noctone não se responsabiliza pelo seu uso do MetroEQ.</string>
     <string name="device_connect_direct_failed">Não foi possível conectar ou concluir o pareamento. Verifique o endereço, a porta de escuta, o acesso à VPN e a confirmação de pareamento e tente novamente.</string>
     <string name="choose_cover_image">Escolher imagem</string>
     <string name="desktop_tray_toggle_on_click_desc_mac">Clicar com o botão direito no ícone da bandeja abrirá ou fechará a janela do Noctone</string>
@@ -2594,7 +2594,7 @@
     <string name="search_episodes">Buscar episódios</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Alternar para vídeo</string>
-    <string name="matugen_colors_description">Usar a paleta do papel de parede que o Matugen salva em ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Usar a paleta do papel de parede que o Matugen salva em ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Cores do Matugen</string>
     <string name="recently_played">Reproduzidos recentemente</string>
@@ -2613,7 +2613,7 @@
     <string name="playlist_cover_youtube">Sincronizar com o YouTube Music</string>
     <string name="external_activity_unavailable">Nenhum aplicativo disponível pode executar esta ação ou o acesso foi negado.</string>
     <string name="support_prompt_title">Curtindo o aplicativo?</string>
-    <string name="support_prompt_message">Apoie o desenvolvimento do Metrolist apoiando os desenvolvedores por trás dele. Toque em alguém para abrir a página de suporte dessa pessoa.</string>
+    <string name="support_prompt_message">Apoie o desenvolvimento do Noctone apoiando os desenvolvedores por trás dele. Toque em alguém para abrir a página de suporte dessa pessoa.</string>
     <string name="support_prompt_never_show">Nunca mostrar isso novamente</string>
     <string name="discord_browsing">Navegando</string>
     <string name="devtools_playback_log_title">Log de eventos do app</string>
@@ -2823,8 +2823,8 @@
     <string name="linux_audio_legacy_fallback">O Noctone usa o PipeWire para áudio no Linux. O PipeWire está indisponível, portanto a reprodução está usando a saída de áudio legada. Usuários do PulseAudio podem continuar ouvindo ou migrar para o PipeWire.</string>
     <string name="history_sort_date_listened">Data de escuta</string>
     <string name="classic_recommendations">Recomendações clássicas</string>
-    <string name="classic_recommendations_desc">Criar as Escolhas rápidas com base no seu histórico de reprodução e tocar na ordem as sugestões personalizadas do YouTube para ouvir em seguida, como no Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Tocar na ordem as sugestões personalizadas do YouTube para ouvir em seguida, como no Metrolist 13</string>
+    <string name="classic_recommendations_desc">Criar as Escolhas rápidas com base no seu histórico de reprodução e tocar na ordem as sugestões personalizadas do YouTube para ouvir em seguida, como na versão clássica 13</string>
+    <string name="classic_recommendations_desc_desktop">Tocar na ordem as sugestões personalizadas do YouTube para ouvir em seguida, como na versão clássica 13</string>
     <string name="download_cancel_all_confirmation">Cancelar todos os downloads na fila? Os downloads concluídos serão mantidos.</string>
     <string name="sleep_timer_stop_playback">Parar a reprodução</string>
     <string name="sleep_timer_mode_in">em</string>

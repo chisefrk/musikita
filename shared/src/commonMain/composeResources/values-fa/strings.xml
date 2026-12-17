@@ -274,9 +274,9 @@
     <string name="open_website">باز کردن وب‌سایت</string>
     <string name="open_github_profile">باز کردن نمایهٔ GitHub</string>
     <string name="credits_license_name">مجوز</string>
-    <string name="credits_license_desc">Metrolist با مجوز GPL-3.0 منتشر می‌شود</string>
+    <string name="credits_license_desc">Noctone بر پایه Metrolist ساخته شده و تحت مجوز GPL-3.0 منتشر می‌شود</string>
     <string name="devmode_already_active" translatable="true">حالت برنامه‌نویسی از قبل فعال شده است</string>
-    <string name="discord_listen_to_metrolist">گوش دادن به Noctone</string>
+    <string name="discord_listen_to_noctone">گوش دادن به Noctone</string>
     <string name="discord_login_description">اتصال حساب Discord</string>
     <string name="discord_state">حالت</string>
     <string name="discord_button1_text_default">گوش دادن در YouTube Music</string>
@@ -317,7 +317,7 @@
     <string name="available_devices">دستگاه‌های در دسترس</string>
     <string name="no_device_connected">دستگاهی متصل نیست</string>
     <string name="no_device_found">دستگاهی پیدا نشد</string>
-    <string name="no_compatible_devices">هیچ دستگاه سازگاری با Google Cast، FCast، DLNA یا Metrolist پیدا نشد.</string>
+    <string name="no_compatible_devices">هیچ دستگاه سازگاری با Google Cast، FCast، DLNA یا Noctone پیدا نشد.</string>
     <string name="show_player_cast_button">نمایش دکمهٔ پخش روی دستگاه</string>
     <string name="show_player_video_button">نمایش انتخابگر صدا و ویدیو</string>
     <string name="onboarding_language_lyrics_description">زبان برنامه و شیوهٔ نمایش متن ترانه‌ها را انتخاب کنید.</string>
@@ -1400,7 +1400,7 @@
     <string name="android_auto_driving_playlists">فهرست‌پخش‌های رانندگی</string>
     <string name="page_load_failed_with_error">بارگذاری صفحه ناموفق بود: %1$s</string>
     <string name="song_already_in_playlist">%1$s از قبل در این فهرست‌پخش است.</string>
-    <string name="tray_quit_metrolist">خروج از Noctone</string>
+    <string name="tray_quit_noctone">خروج از Noctone</string>
     <string name="appearance_mini_player">پخش‌کنندهٔ کوچک</string>
     <string name="artwork">تصویر</string>
     <string name="device_connect_pair_same_account_message">%1$s از همین حساب استفاده می‌کند. این دستگاه را تأیید می‌کنید؟</string>
@@ -1409,7 +1409,7 @@
     <string name="artist_monthly_audience">مخاطبان ماهانه</string>
     <string name="playback_error_unknown">خطای ناشناخته در پخش.</string>
     <string name="lyrics_romanization_larger_text_description">انتخاب کنید وقتی هر دو نمایش داده می‌شوند، متن ترانه بزرگ‌تر باشد یا لاتین‌نویسی آن.</string>
-    <string name="equalizer_usage_warning">تیم Metrolist هیچ مسئولیتی در قبال استفادهٔ شما از MetroEQ نمی‌پذیرد.</string>
+    <string name="equalizer_usage_warning">تیم Noctone هیچ مسئولیتی در قبال استفادهٔ شما از MetroEQ نمی‌پذیرد.</string>
     <string name="duplicate_song">آهنگ تکراری</string>
     <string name="no_track_playing">در حال پخش نیست</string>
     <string name="no_shortcuts_matching">میان‌بری مطابق با %1$s پیدا نشد</string>
@@ -1429,7 +1429,7 @@
     <string name="appearance_misc">متفرقه</string>
     <string name="listen_together_log_server_error">خطای سرور</string>
     <string name="clearing_signin_session">در حال پاک‌سازی نشست ورود ناتمام…</string>
-    <string name="menu_about_metrolist">دربارهٔ Noctone</string>
+    <string name="menu_about_noctone">دربارهٔ Noctone</string>
     <string name="song_cache_location_internal_desc">پنهان در حافظهٔ برنامه</string>
     <string name="about_play_favorite_song">می‌خواهید آهنگ مورد علاقه‌شان را پخش کنید؟</string>
     <string name="download_not_found">دانلود پیدا نشد</string>
@@ -2352,7 +2352,7 @@
     <string name="search_episodes">جستجوی قسمت‌ها</string>
     <string name="duration_three_units">%1$s، %2$s، %3$s</string>
     <string name="switch_to_video">تغییر به ویدیو</string>
-    <string name="matugen_colors_description">استفاده از پالت تصویر زمینه که Matugen در ‎~/.config/metrolist/matugen.properties‎ می‌نویسد</string>
+    <string name="matugen_colors_description">استفاده از پالت تصویر زمینه که Matugen در ‎~/.config/noctone/matugen.properties‎ می‌نویسد</string>
     <string name="duration_two_units">%1$s، %2$s</string>
     <string name="matugen_colors">رنگ‌های Matugen</string>
     <string name="display_density">تراکم نمایش</string>
@@ -2406,12 +2406,12 @@
     <string name="stopping_at_end_of_playlist">توقف در پایان فهرست‌پخش</string>
     <string name="external_activity_unavailable">برنامه‌ای برای انجام این کار وجود ندارد یا اجازهٔ دسترسی داده نشد.</string>
     <string name="classic_recommendations">پیشنهادهای کلاسیک</string>
-    <string name="classic_recommendations_desc">مانند Metrolist 13، انتخاب‌های سریع را بر اساس سابقهٔ شنیدن شما بساز و پیشنهادهای بعدی YouTube را به ترتیب شخصی‌سازی‌شده برای شما پخش کن</string>
-    <string name="classic_recommendations_desc_desktop">مانند Metrolist 13، پیشنهادهای بعدی YouTube را به ترتیب شخصی‌سازی‌شده برای شما پخش کن</string>
+    <string name="classic_recommendations_desc">مانند نسخه کلاسیک 13، انتخاب‌های سریع را بر اساس سابقهٔ شنیدن شما بساز و پیشنهادهای بعدی YouTube را به ترتیب شخصی‌سازی‌شده برای شما پخش کن</string>
+    <string name="classic_recommendations_desc_desktop">مانند نسخه کلاسیک 13، پیشنهادهای بعدی YouTube را به ترتیب شخصی‌سازی‌شده برای شما پخش کن</string>
     <string name="clearing_search_history">در حال پاک کردن تاریخچهٔ جستجو…</string>
     <string name="clearing_search_history_progress">در حال پاک کردن تاریخچهٔ جستجو… درخواست حذف %1$d مورد به YouTube Music ارسال شد</string>
     <string name="support_prompt_title">از برنامه لذت می‌برید؟</string>
-    <string name="support_prompt_message">با حمایت از برنامه‌نویسان Metrolist به توسعهٔ آن کمک کنید. روی نام هر شخص بزنید تا صفحهٔ حمایت از او باز شود.</string>
+    <string name="support_prompt_message">با حمایت از برنامه‌نویسان Noctone به توسعهٔ آن کمک کنید. روی نام هر شخص بزنید تا صفحهٔ حمایت از او باز شود.</string>
     <string name="support_prompt_never_show">دیگر نشان نده</string>
     <string name="discord_activity_sharing_hint">اگر دیگران موسیقی شما را نمی‌بینند، گزینهٔ «اشتراک‌گذاری فعالیت من» را در تنظیمات Discord این حساب بررسی کنید.</string>
     <string name="discord_browsing">در حال مرور</string>

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Noctone
+Comment=Stream and manage your YouTube Music library
+Exec=com.noctone.desktop %u
+Icon=com.noctone.desktop
+Terminal=false
+Categories=AudioVideo;Player;Music;
+StartupWMClass=Noctone
+Keywords=music;player;youtube;streaming;
+MimeType=x-scheme-handler/noctone;x-scheme-handler/metrolist;x-scheme-handler/metrolist-auth;

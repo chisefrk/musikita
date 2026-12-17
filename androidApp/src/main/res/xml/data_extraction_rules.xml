@@ -15,10 +15,14 @@
         <exclude domain="database" path="exoplayer_internal.db" />
         <exclude domain="external" path="Noctone/Downloads" />
         <exclude domain="external" path="Musikita/Downloads" />
-        <exclude domain="external" path="Metrolist/Downloads" />
+        <exclude domain="external" path="Noctone/Downloads" />
+    <exclude domain="external" path="Musikita/Downloads" />
+    <exclude domain="external" path="Metrolist/Downloads" />
         <exclude domain="external" path="Noctone/Cache" />
         <exclude domain="external" path="Musikita/Cache" />
-        <exclude domain="external" path="Metrolist/Cache" />
+        <exclude domain="external" path="Noctone/Cache" />
+    <exclude domain="external" path="Musikita/Cache" />
+    <exclude domain="external" path="Metrolist/Cache" />
     </cloud-backup>
     <device-transfer>
         <exclude domain="file" path="datastore/settings.preferences_pb" />
@@ -35,9 +39,13 @@
         <exclude domain="database" path="exoplayer_internal.db" />
         <exclude domain="external" path="Noctone/Downloads" />
         <exclude domain="external" path="Musikita/Downloads" />
-        <exclude domain="external" path="Metrolist/Downloads" />
+        <exclude domain="external" path="Noctone/Downloads" />
+    <exclude domain="external" path="Musikita/Downloads" />
+    <exclude domain="external" path="Metrolist/Downloads" />
         <exclude domain="external" path="Noctone/Cache" />
         <exclude domain="external" path="Musikita/Cache" />
-        <exclude domain="external" path="Metrolist/Cache" />
+        <exclude domain="external" path="Noctone/Cache" />
+    <exclude domain="external" path="Musikita/Cache" />
+    <exclude domain="external" path="Metrolist/Cache" />
     </device-transfer>
 </data-extraction-rules>

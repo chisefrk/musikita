@@ -152,8 +152,8 @@
     <string name="auto_load_more">Oxşar mahnıları avtomatik əlavə et</string>
     <string name="auto_load_more_desc">Radio və qarışıq növbələr sona yaxınlaşdıqda oxşar mahnıları avtomatik əlavə et</string>
     <string name="classic_recommendations">Klassik tövsiyələr</string>
-    <string name="classic_recommendations_desc">Dinləmə tarixçənizə əsasən sürətli seçimlər yaradın və şəxsi YouTube növbənizdəki mahnıları Metrolist 13-dəki kimi ardıcıl oxudun</string>
-    <string name="classic_recommendations_desc_desktop">Şəxsi YouTube növbə siyahınızı Metrolist 13-dəki kimi ardıcıl oxudun</string>
+    <string name="classic_recommendations_desc">Dinləmə tarixçənizə əsasən sürətli seçimlər yaradın və şəxsi YouTube növbənizdəki mahnıları klassik 13-cü versiyadakı kimi ardıcıl oxudun</string>
+    <string name="classic_recommendations_desc_desktop">Şəxsi YouTube növbə siyahınızı klassik 13-cü versiyadakı kimi ardıcıl oxudun</string>
     <string name="skip_silence">Səssizliyi ötür</string>
     <string name="audio_normalization">Səsin normallaşdırılması</string>
     <string name="auto_skip_next_on_error">Xəta zamanı növbəti mahnıya keç</string>
@@ -349,16 +349,16 @@
     <string name="open_github_profile">GitHub profilini aç</string>
     <string name="sponsor_developer">Tərtibatçıya sponsor ol</string>
     <string name="support_prompt_title">Tətbiqi bəyənirsiniz?</string>
-    <string name="support_prompt_message">Tərtibatçılara dəstək verməklə Metrolist-in inkişafına kömək edin. Dəstək səhifəsini açmaq üçün tərtibatçının adına toxunun.</string>
+    <string name="support_prompt_message">Tərtibatçılara dəstək verməklə Noctone-un inkişafına kömək edin. Dəstək səhifəsini açmaq üçün tərtibatçının adına toxunun.</string>
     <string name="support_prompt_never_show">Bir daha göstərmə</string>
     <string name="credits_license_name">Lisenziya</string>
-    <string name="credits_license_desc">Metrolist GPL-3.0 lisenziyası ilə yayımlanır</string>
+    <string name="credits_license_desc">Noctone, Metrolist əsasında hazırlanıb və GPL-3.0 lisenziyası ilə yayımlanır</string>
     <string name="credits_collaborators_section">Əməkdaşlar</string>
     <string name="credits_leads_section">Rəhbərlər</string>
     <string name="credits_creator_section">Yaradıcı</string>
     <string name="devmode_already_active" translatable="true">Tərtibatçı rejimi artıq aktivdir</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Noctone-i dinlə</string>
+    <string name="discord_listen_to_noctone">Noctone-i dinlə</string>
     <string name="discord_login_description">Discord hesabınızı qoşun</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Vəziyyət</string>
@@ -443,7 +443,7 @@
     <string name="song_artwork_colors">Mahnının üz qabığının rəngləri</string>
     <string name="song_artwork_colors_description">Mümkün olduqda tətbiqin rənglərini cari mahnının üz qabığından götür</string>
     <string name="matugen_colors">Matugen rəngləri</string>
-    <string name="matugen_colors_description">Matugen-in ~/.config/metrolist/matugen.properties faylına yazdığı divar kağızı palitrasından istifadə et</string>
+    <string name="matugen_colors_description">Matugen-in ~/.config/noctone/matugen.properties faylına yazdığı divar kağızı palitrasından istifadə et</string>
     <string name="theme_palette_content">Məzmun</string>
     <string name="theme_palette_dynamic">Dinamik</string>
     <string name="theme_palette_style">Palitra üslubu</string>
@@ -1793,7 +1793,7 @@
     <string name="menu_keyboard_shortcuts">Klaviatura qısayolları</string>
     <string name="menu_application_logs">Tətbiq jurnalları</string>
     <string name="menu_report_issue">Problem bildir…</string>
-    <string name="menu_about_metrolist">Noctone haqqında</string>
+    <string name="menu_about_noctone">Noctone haqqında</string>
     <string name="menu_song">Mahnı</string>
     <string name="menu_stop">Durdur</string>
     <string name="menu_go_to_current_song">Cari mahnıya keç</string>
@@ -2067,7 +2067,7 @@
     <string name="tray_show_miniplayer">Mini pleyeri göstər</string>
     <string name="tray_hide_miniplayer">Mini pleyeri gizlət</string>
     <string name="tray_settings">Ayarlar</string>
-    <string name="tray_quit_metrolist">Noctone-dən çıx</string>
+    <string name="tray_quit_noctone">Noctone-dən çıx</string>
     <string name="sign_in_discord">Discord-a daxil ol</string>
     <string name="discord_continue_in_browser">Discord-a girişi brauzerinizdə davam etdirin. Bitirdikdən sonra Noctone-ə qayıdın.</string>
     <string name="discord_open_browser_again">Yenidən aç</string>
@@ -2307,7 +2307,7 @@
     <string name="no_device_connected">Heç bir cihaz qoşulmayıb</string>
     <string name="no_other_devices_nearby">Yaxınlıqda başqa cihaz yoxdur</string>
     <string name="no_device_found">Cihaz tapılmadı</string>
-    <string name="no_compatible_devices">Uyğun Google Cast, FCast, DLNA və ya Metrolist cihazı tapılmadı.</string>
+    <string name="no_compatible_devices">Uyğun Google Cast, FCast, DLNA və ya Noctone cihazı tapılmadı.</string>
     <string name="playlist_order_original">Pleylist sırası</string>
     <string name="album_order_original">Albom sırası</string>
     <string name="show_player_cast_button">Yayım düyməsi</string>
@@ -2397,7 +2397,7 @@
     <string name="import_error_playlist_tracks_unavailable">Pleylistin treklərini %1$s xidmətindən yükləmək mümkün olmadı. Pleylisti ixrac edin və trek siyahısını yapışdırın.</string>
     <string name="import_error_album_tracks_unavailable">Albomun treklərini %1$s xidmətindən yükləmək mümkün olmadı. Albomu ixrac edin və trek siyahısını yapışdırın.</string>
     <string name="audio_boost">İlkin gücləndirici</string>
-    <string name="equalizer_usage_warning">Metrolist komandası MetroEQ-dən istifadənizə görə məsuliyyət daşımır.</string>
+    <string name="equalizer_usage_warning">Noctone komandası MetroEQ-dən istifadənizə görə məsuliyyət daşımır.</string>
     <string name="playlist_cover_updated">Pleylistin üz qabığı yeniləndi</string>
     <string name="playlist_cover_removed">Fərdi üz qabığı silindi</string>
     <string name="login">Giriş</string>

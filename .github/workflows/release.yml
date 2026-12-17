@@ -292,32 +292,32 @@ jobs:
           set -euo pipefail
           # Native packages keep the stable names the updater, manager and package recipes download.
           mv \
-            "release-assets/metrolist-desktop-native-windows-x64-${APP_VERSION}.zip" \
-            release-assets/Metrolist-Desktop-windows.zip
+            "release-assets/noctone-desktop-native-windows-x64-${APP_VERSION}.zip" \
+            release-assets/Noctone-Desktop-windows.zip
           mv \
-            "release-assets/metrolist-desktop-native-linux-x64-${APP_VERSION}.AppImage" \
-            "release-assets/metrolist-desktop-linux-x64-${APP_VERSION}.AppImage"
+            "release-assets/noctone-desktop-native-linux-x64-${APP_VERSION}.AppImage" \
+            "release-assets/noctone-desktop-linux-x64-${APP_VERSION}.AppImage"
           mv \
-            release-assets/Metrolist-Desktop-Windows-arm64.zip \
-            "release-assets/metrolist-desktop-windows-arm64-${APP_VERSION}.zip"
-          if [[ -f release-assets/Metrolist.ipa ]]; then
+            release-assets/Noctone-Desktop-Windows-arm64.zip \
+            "release-assets/noctone-desktop-windows-arm64-${APP_VERSION}.zip"
+          if [[ -f release-assets/Noctone.ipa ]]; then
             python3 scripts/generate_altstore_source.py \
-              "$GITHUB_REPOSITORY" "$APP_VERSION" release-assets/Metrolist.ipa release-assets/metrolist-altstore.json
+              "$GITHUB_REPOSITORY" "$APP_VERSION" release-assets/Noctone.ipa release-assets/noctone-altstore.json
           fi
           expected=(
-            "release-assets/Metrolist.apk"
+            "release-assets/Noctone.apk"
             # Publish the FOSS APK with a flavor-specific asset name.
-            "release-assets/Metrolist-foss.apk"
-            "release-assets/Metrolist-mapping.txt"
-            "release-assets/Metrolist.ipa"
-            "release-assets/metrolist-altstore.json"
-            "release-assets/Metrolist-Desktop-windows.zip"
-            "release-assets/metrolist-installer-windows-x64-${APP_VERSION}.exe"
-            "release-assets/metrolist-desktop-windows-arm64-${APP_VERSION}.zip"
-            "release-assets/metrolist-desktop-linux-x64-${APP_VERSION}.AppImage"
-            "release-assets/metrolist-desktop-linux-arm64-${APP_VERSION}.AppImage"
-            "release-assets/metrolist-desktop-macos-arm64-${APP_VERSION}.dmg"
-            "release-assets/metrolist-desktop-macos-x64-${APP_VERSION}.dmg"
+            "release-assets/Noctone-foss.apk"
+            "release-assets/Noctone-mapping.txt"
+            "release-assets/Noctone.ipa"
+            "release-assets/noctone-altstore.json"
+            "release-assets/Noctone-Desktop-windows.zip"
+            "release-assets/noctone-installer-windows-x64-${APP_VERSION}.exe"
+            "release-assets/noctone-desktop-windows-arm64-${APP_VERSION}.zip"
+            "release-assets/noctone-desktop-linux-x64-${APP_VERSION}.AppImage"
+            "release-assets/noctone-desktop-linux-arm64-${APP_VERSION}.AppImage"
+            "release-assets/noctone-desktop-macos-arm64-${APP_VERSION}.dmg"
+            "release-assets/noctone-desktop-macos-x64-${APP_VERSION}.dmg"
           )
           for file in "${expected[@]}"; do
             test -f "$file" || { echo "Missing release asset: $file" >&2; exit 1; }
@@ -412,9 +412,9 @@ jobs:
             --json tagName,isDraft,isPrerelease,url,publishedAt,body,assets > release.json
           gh release download "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
             --dir distribution-assets --pattern SHA256SUMS \
-            --pattern 'metrolist-installer-windows-*.exe' \
-            --pattern 'metrolist-desktop-linux-*.AppImage' \
-            --pattern 'metrolist-desktop-macos-*.dmg'
+            --pattern 'noctone-installer-windows-*.exe' \
+            --pattern 'noctone-desktop-linux-*.AppImage' \
+            --pattern 'noctone-desktop-macos-*.dmg'
 
       - name: Generate recipes from verified assets
         run: >-
@@ -526,7 +526,7 @@ jobs:
           identifier: MetrolistGroup.Metrolist
           version: ${{ needs.prepare.outputs.version }}
           release-tag: ${{ github.ref_name }}
-          installers-regex: 'metrolist-installer-windows-x64-.*\.exe$'
+          installers-regex: 'noctone-installer-windows-x64-.*\.exe$'
           token: ${{ secrets.WINGET_TOKEN }}
           fork-user: MetrolistGroup
 
@@ -541,7 +541,7 @@ jobs:
       # The release is published with GITHUB_TOKEN, so an `on: release` workflow would never run.
       - uses: flatpark/publish-action@b67fca1b80b095541bc011967e0a35292bed14d8 # v1.0.2
         with:
-          app-id: com.metrolist.desktop
+          app-id: com.noctone.desktop
           tag: ${{ github.ref_name }}
 
   # Each package repository keeps its update logic in a reusable workflow and pushes with its own deploy key.

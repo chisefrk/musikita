@@ -204,7 +204,7 @@
     <string name="available_devices">Даступныя прылады</string>
     <string name="no_device_connected">Няма падключаных прылад</string>
     <string name="no_device_found">Прылады не знойдзены</string>
-    <string name="no_compatible_devices">Сумяшчальныя прылады Google Cast, FCast, DLNA або Metrolist не знойдзены.</string>
+    <string name="no_compatible_devices">Сумяшчальныя прылады Google Cast, FCast, DLNA або Noctone не знойдзены.</string>
     <string name="show_player_cast_button">Кнопка трансляцыі</string>
     <string name="show_player_video_button">Пераключальнік аўдыя і відэа</string>
     <string name="onboarding_language_lyrics_description">Выберыце мову праграмы і выгляд тэкстаў песень.</string>
@@ -1266,7 +1266,7 @@
     <string name="page_load_failed_with_error">Не ўдалося загрузіць старонку: %1$s</string>
     <string name="discord_error_denied">Discord адмовіў у аўтарызацыі.</string>
     <string name="song_already_in_playlist">«%1$s» ужо ёсць у гэтым плэй-лісце.</string>
-    <string name="tray_quit_metrolist">Выйсці з Noctone</string>
+    <string name="tray_quit_noctone">Выйсці з Noctone</string>
     <string name="appearance_mini_player">Міні-прайгравальнік</string>
     <string name="artwork">Вокладка</string>
     <string name="device_connect_pair_same_account_message">На прыладзе %1$s выкарыстоўваецца той жа ўліковы запіс. Ухваліць прыладу?</string>
@@ -1275,7 +1275,7 @@
     <string name="artist_monthly_audience">Аўдыторыя за месяц</string>
     <string name="playback_error_unknown">Невядомая памылка прайгравання.</string>
     <string name="lyrics_romanization_larger_text_description">Выберыце, што паказваць буйнейшым шрыфтам, калі бачныя і арыгінал, і лацінка.</string>
-    <string name="equalizer_usage_warning">Каманда Metrolist не нясе адказнасці за тое, як вы карыстаецеся MetroEQ.</string>
+    <string name="equalizer_usage_warning">Каманда Noctone не нясе адказнасці за тое, як вы карыстаецеся MetroEQ.</string>
     <string name="settings_room_blocks_summary">Людзі, якім вы забаранілі далучацца да вашых пакояў</string>
     <string name="duplicate_song">Дублікат песні</string>
     <string name="no_track_playing">Нічога не прайграецца</string>
@@ -1298,7 +1298,7 @@
     <string name="appearance_misc">Рознае</string>
     <string name="listen_together_log_server_error">Памылка сервера</string>
     <string name="clearing_signin_session">Ачыстка незавершанага сеанса ўваходу…</string>
-    <string name="menu_about_metrolist">Пра Noctone</string>
+    <string name="menu_about_noctone">Пра Noctone</string>
     <string name="song_cache_location_internal_desc">Схавана ў сховішчы праграмы</string>
     <string name="about_play_favorite_song">Хочаце прайграць любімую песню гэтага ўдзельніка праекта?</string>
     <string name="download_not_found">Спампоўка не знойдзена</string>
@@ -1392,7 +1392,7 @@
     <string name="import_paste_apple_music_link">Уставіць спасылку Apple Music</string>
     <string name="select_all">Выбраць усё</string>
     <string name="restore_stage_reading_backup">Чытанне файла рэзервовай копіі</string>
-    <string name="discord_listen_to_metrolist">Слухаць у Noctone</string>
+    <string name="discord_listen_to_noctone">Слухаць у Noctone</string>
     <string name="delete_all_recent_searches_question">Выдаліць усе нядаўнія пошукі?</string>
     <string name="listen_together_custom_server_name">Уласны сервер</string>
     <string name="device_connect_offline">Па-за сеткай</string>
@@ -2199,7 +2199,7 @@
     <string name="settings_log_directory_summary">Праглядаць захаваныя файлы журналаў у файлавым менеджары</string>
     <string name="action_login">Увайсці</string>
     <string name="token_login_sensitive_warning_generic">НІКОМУ не перадавайце токен.</string>
-    <string name="credits_license_desc">Metrolist распаўсюджваецца на ўмовах ліцэнзіі GPL-3.0</string>
+    <string name="credits_license_desc">Noctone заснаваны на Metrolist і распаўсюджваецца на ўмовах ліцэнзіі GPL-3.0</string>
     <string name="update_pending">Абнаўленне ў чаканні</string>
     <string name="token_login_title">Токен уваходу</string>
     <string name="metroeq_preset_rock">Рок</string>
@@ -2300,7 +2300,7 @@
     <string name="search_episodes">Пошук выпускаў</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Пераключыцца на відэа</string>
-    <string name="matugen_colors_description">Выкарыстоўваць палітру шпалер, якую Matugen запісвае ў ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Выкарыстоўваць палітру шпалер, якую Matugen запісвае ў ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Колеры Matugen</string>
     <string name="skip_silence_instant">Імгненны пропуск цішыні</string>
@@ -2403,13 +2403,13 @@
     <string name="stopping_at_end_of_playlist">Прайграванне спыніцца ў канцы плэй-ліста</string>
     <string name="external_activity_unavailable">Няма даступнай праграмы для гэтага дзеяння або ў доступе адмоўлена.</string>
     <string name="classic_recommendations">Класічныя рэкамендацыі</string>
-    <string name="classic_recommendations_desc">Фарміраваць «Хуткі выбар» з вашай гісторыі праслухоўвання і прайграваць асабістую чаргу YouTube па парадку, як у Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Прайграваць асабістую чаргу YouTube па парадку, як у Metrolist 13</string>
+    <string name="classic_recommendations_desc">Фарміраваць «Хуткі выбар» з вашай гісторыі праслухоўвання і прайграваць асабістую чаргу YouTube па парадку, як у класічнай версіі 13</string>
+    <string name="classic_recommendations_desc_desktop">Прайграваць асабістую чаргу YouTube па парадку, як у класічнай версіі 13</string>
     <string name="clearing_search_history">Ачыстка гісторыі пошуку…</string>
     <string name="clearing_search_history_progress">Ачыстка гісторыі пошуку… Перададзена ў YouTube Music для выдалення: %1$d</string>
     <string name="credits_desktop_lead">Вядучы распрацоўшчык настольнай версіі</string>
     <string name="support_prompt_title">Вам падабаецца праграма?</string>
-    <string name="support_prompt_message">Дапамажыце развіццю Metrolist, падтрымаўшы распрацоўшчыкаў. Націсніце на імя, каб адкрыць старонку падтрымкі.</string>
+    <string name="support_prompt_message">Дапамажыце развіццю Noctone, падтрымаўшы распрацоўшчыкаў. Націсніце на імя, каб адкрыць старонку падтрымкі.</string>
     <string name="support_prompt_never_show">Больш не паказваць</string>
     <string name="discord_activity_sharing_hint">Калі іншыя не бачаць вашу музыку, праверце параметр «Дзяліцца маёй актыўнасцю» ў наладах гэтага ўліковага запісу Discord.</string>
     <string name="discord_browsing">Прагляд</string>

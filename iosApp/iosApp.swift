@@ -32,9 +32,13 @@ struct MetrolistApp: App {
             PlayPlaylistIntent.handler = { IosPlaylistWidget.shared.play(type: $0, id: $1, title: $2) }
         }
         if UserDefaults.standard.object(forKey: "iosOnboardingComplete") == nil {
-            let existingDatabase = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)
-                .first?.appendingPathComponent("metrolist/metrolist.db")
-            let isUpgrade = existingDatabase.map { FileManager.default.fileExists(atPath: $0.path) } ?? false
+            let supportDirectory = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
+            let existingDatabase = supportDirectory?.appendingPathComponent("noctone/noctone.db")
+            // Pre-rename installs still hold the legacy path until the shared layer migrates it.
+            let legacyDatabase = supportDirectory?.appendingPathComponent("metrolist/metrolist.db")
+            let isUpgrade = [existingDatabase, legacyDatabase].contains { url in
+                url.map { FileManager.default.fileExists(atPath: $0.path) } ?? false
+            }
             UserDefaults.standard.set(isUpgrade, forKey: "iosOnboardingComplete")
         }
         if !IosCrashRecovery.shared.hasPendingReport {
@@ -189,7 +193,7 @@ private struct AppHostView: View {
             .onOpenURL { url in
                 // The recognizer widget opens this link because recording needs the app in the foreground.
                 // Links from anywhere else only open the app.
-                if url.scheme == "metrolist", url.host == "recognize" {
+                if url.scheme == "noctone" || url.scheme == "metrolist", url.host == "recognize" {
                     guard IosWidgets.shared.isRecognizeLink(url: url.absoluteString) else { return }
                     IosRecognitionWidget.shared.showListening()
                     Task {

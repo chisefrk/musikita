@@ -562,7 +562,7 @@ private fun applyNoctoneClayDefaults(settings: MultiplatformSettings) {
     if (settings.readStringOrNull("discordButton2Text") == "Visit Metrolist") {
         settings.putString("discordButton2Text", "Visit Noctone")
     }
-    if (settings.readStringOrNull("discordButton2Url") == "https://github.com/MetrolistGroup/Metrolist") {
+    if (settings.readStringOrNull("discordButton2Url") == "https://github.com/chisefrk/musikita") {
         settings.putString("discordButton2Url", "https://github.com/chisefrk/musikita")
     }
 }

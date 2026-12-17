@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+PackageIdentifier: Chisefrk.Noctone
+PackageVersion: '@VERSION@'
+PackageLocale: en-US
+Publisher: Chisefrk
+PublisherUrl: https://github.com/chisefrk
+PublisherSupportUrl: https://github.com/chisefrk/musikita/issues
+PackageName: Noctone Desktop
+PackageUrl: https://github.com/chisefrk/musikita
+License: GPL-3.0
+LicenseUrl: https://github.com/chisefrk/musikita/blob/v@VERSION@/LICENSE
+ShortDescription: YouTube Music desktop client
+ReleaseNotesUrl: https://github.com/chisefrk/musikita/releases/tag/v@VERSION@
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

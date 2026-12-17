@@ -34,8 +34,12 @@ internal object MatugenColors {
     var palette by mutableStateOf<MatugenPalette?>(null)
         private set
 
-    /** Loads the palette and reloads it whenever Matugen rewrites the file, until cancelled. */
-    suspend fun watch(file: File = File(XdgUtils.getXdgConfigHome(), "metrolist/matugen.properties")) =
+    /**
+     * Loads the palette and reloads it whenever Matugen rewrites the file, until cancelled.
+     * Reads ~/.config/noctone/matugen.properties, falling back to the pre-rename
+     * ~/.config/metrolist/matugen.properties when only the legacy file exists.
+     */
+    suspend fun watch(file: File = defaultMatugenFile()) =
         withContext(Dispatchers.IO) {
             val directory = file.parentFile.apply { mkdirs() }
             try {
@@ -67,6 +71,12 @@ internal object MatugenColors {
             .onSuccess { palette = it }
             .onFailure { Logger.w("Matugen", "Ignoring ${file.path}: ${it.message}") }
     }
+}
+
+private fun defaultMatugenFile(): File {
+    val noctone = File(XdgUtils.getXdgConfigHome(), "noctone/matugen.properties")
+    val legacy = File(XdgUtils.getXdgConfigHome(), "metrolist/matugen.properties")
+    return if (!noctone.isFile && legacy.isFile) legacy else noctone
 }
 
 internal fun parseMatugenPalette(text: String): MatugenPalette {

@@ -24,7 +24,7 @@ import com.metrolist.shared.generated.resources.tray_next_track
 import com.metrolist.shared.generated.resources.tray_pause
 import com.metrolist.shared.generated.resources.tray_play
 import com.metrolist.shared.generated.resources.tray_previous_track
-import com.metrolist.shared.generated.resources.tray_quit_metrolist
+import com.metrolist.shared.generated.resources.tray_quit_noctone
 import com.metrolist.shared.generated.resources.tray_settings
 import com.metrolist.shared.generated.resources.tray_show_miniplayer
 import com.metrolist.shared.generated.resources.tray_show_window
@@ -186,7 +186,7 @@ object ComposeTrayManager {
         val strShowMiniplayer = stringResource(Res.string.tray_show_miniplayer)
         val strHideMiniplayer = stringResource(Res.string.tray_hide_miniplayer)
         val strSettings = stringResource(Res.string.tray_settings)
-        val strQuitMetrolist = stringResource(Res.string.tray_quit_metrolist)
+        val strQuitNoctone = stringResource(Res.string.tray_quit_noctone)
         val strTrayByTemplate = stringResource(Res.string.tray_by)
 
         val tooltip =
@@ -198,7 +198,7 @@ object ComposeTrayManager {
                 } else {
                     stringResource(Res.string.tray_tooltip_paused, title, artistStr)
                 }
-            } ?: "Metrolist"
+            } ?: "Noctone"
 
         val currentArtistLabel =
             currentTrack?.let { track ->
@@ -282,7 +282,7 @@ object ComposeTrayManager {
                             },
                         )
                         Separator()
-                        Item(text = strQuitMetrolist, onClick = { onQuit?.invoke() })
+                        Item(text = strQuitNoctone, onClick = { onQuit?.invoke() })
                     },
                 )
             }
@@ -344,7 +344,7 @@ object ComposeTrayManager {
                         }
                     }
                     Divider()
-                    Item(label = strQuitMetrolist) { onQuit?.invoke() }
+                    Item(label = strQuitNoctone) { onQuit?.invoke() }
                 },
             )
         }

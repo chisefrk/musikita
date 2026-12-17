@@ -72,7 +72,7 @@ actual class DeviceDiscoveryController actual constructor(
         Logger.i(LOG_TAG, "mDNS register metrolist-$deviceId-$serviceInstanceId port=$port.")
         val register: (JmDNS) -> Unit = { jmDns ->
             jmDns.registerService(
-                ServiceInfo.create(serviceType(), "metrolist-$deviceId-${instanceName(jmDns.inetAddress)}", port, 0, 0, properties),
+                ServiceInfo.create(serviceType(), "noctone-$deviceId-${instanceName(jmDns.inetAddress)}", port, 0, 0, properties),
             )
         }
         registration = register
@@ -118,7 +118,7 @@ actual class DeviceDiscoveryController actual constructor(
         session =
             MdnsDiscoverySession(
                 addresses = ::desktopDeviceConnectDiscoveryAddresses,
-                create = { JmDNS.create(it, "Metrolist-${instanceName(it)}") },
+                create = { JmDNS.create(it, "Noctone-${instanceName(it)}") },
                 configure = { jmDns ->
                     instances += jmDns
                     registration?.invoke(jmDns)

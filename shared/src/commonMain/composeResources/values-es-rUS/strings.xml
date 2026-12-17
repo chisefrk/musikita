@@ -257,10 +257,10 @@
     <string name="open_github_profile">Abrir perfil de GitHub</string>
     <string name="sponsor_developer">Patrocinar al desarrollador</string>
     <string name="credits_license_name">Licencia</string>
-    <string name="credits_license_desc">Metrolist se distribuye bajo la licencia GPL-3.0</string>
+    <string name="credits_license_desc">Noctone se basa en Metrolist y tiene licencia GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">El modo desarrollador ya está activado</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Escuchar en Noctone</string>
+    <string name="discord_listen_to_noctone">Escuchar en Noctone</string>
     <string name="discord_login_description">Conecta tu cuenta de Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Estado</string>
@@ -1364,7 +1364,7 @@
     <string name="menu_keyboard_shortcuts">Atajos de teclado</string>
     <string name="menu_application_logs">Registros de la aplicación</string>
     <string name="menu_report_issue">Informar de un problema…</string>
-    <string name="menu_about_metrolist">Acerca de Noctone</string>
+    <string name="menu_about_noctone">Acerca de Noctone</string>
     <string name="menu_song">Canción</string>
     <string name="menu_stop">Detener</string>
     <string name="menu_go_to_current_song">Ir a la canción actual</string>
@@ -1606,7 +1606,7 @@
     <string name="tray_show_window">Mostrar ventana</string>
     <string name="tray_show_miniplayer">Mostrar minirreproductor</string>
     <string name="tray_settings">Configuración</string>
-    <string name="tray_quit_metrolist">Salir de Noctone</string>
+    <string name="tray_quit_noctone">Salir de Noctone</string>
     <string name="sign_in_discord">Iniciar sesión en Discord</string>
     <string name="discord_sign_in_unavailable">Inicio de sesión de Discord no disponible</string>
     <string name="sign_in_youtube_music">Iniciar sesión en YouTube Music</string>
@@ -1852,7 +1852,7 @@
     <string name="available_devices">Dispositivos disponibles</string>
     <string name="no_device_connected">Ningún dispositivo conectado</string>
     <string name="no_device_found">No se encontró ningún dispositivo</string>
-    <string name="no_compatible_devices">No se encontró ningún dispositivo compatible con Google Cast, FCast, DLNA o Metrolist.</string>
+    <string name="no_compatible_devices">No se encontró ningún dispositivo compatible con Google Cast, FCast, DLNA o Noctone.</string>
     <string name="show_player_cast_button">Mostrar botón de transmisión</string>
     <string name="show_player_video_button">Selector de audio y video</string>
     <string name="onboarding_language_lyrics_description">Elige el idioma de la aplicación y cómo se muestran las letras.</string>
@@ -2337,7 +2337,7 @@
     <string name="ai_provider_group_services">Servicios de traducción</string>
     <string name="artist_monthly_audience">Oyentes mensuales</string>
     <string name="lyrics_romanization_larger_text_description">Cuando se muestren la letra original y la romanización, elige cuál de las dos se verá más grande.</string>
-    <string name="equalizer_usage_warning">El equipo de Metrolist no asume ninguna responsabilidad por el uso que hagas de MetroEQ.</string>
+    <string name="equalizer_usage_warning">El equipo de Noctone no asume ninguna responsabilidad por el uso que hagas de MetroEQ.</string>
     <string name="device_connect_direct_failed">No se pudo establecer la conexión ni completar el emparejamiento. Revisa la dirección, el puerto de escucha, el acceso a la VPN y la aprobación del emparejamiento. Luego vuelve a intentarlo.</string>
     <string name="choose_cover_image">Elige una imagen</string>
     <string name="desktop_tray_toggle_on_click_desc_mac">Al hacer clic con el botón derecho del mouse en el ícono de la bandeja, se abrirá o se cerrará la ventana de Noctone</string>
@@ -2565,13 +2565,13 @@
     <string name="search_episodes">Buscar episodios</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Cambiar a video</string>
-    <string name="matugen_colors_description">Usar la paleta de colores del fondo de pantalla que Matugen guarda en ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Usar la paleta de colores del fondo de pantalla que Matugen guarda en ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Colores de Matugen</string>
     <string name="choose_from_library">Elegir desde la biblioteca</string>
     <string name="remove_custom_image">Quitar portada personalizada</string>
-    <string name="classic_recommendations_desc">Crea Selecciones rápidas según tu historial y reproduce tu fila «A continuación» de YouTube en orden, como en Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Reproduce tu lista personal «A continuación» de YouTube en orden, como en Metrolist 13</string>
+    <string name="classic_recommendations_desc">Crea Selecciones rápidas según tu historial y reproduce tu fila «A continuación» de YouTube en orden, como en la versión clásica 13</string>
+    <string name="classic_recommendations_desc_desktop">Reproduce tu lista personal «A continuación» de YouTube en orden, como en la versión clásica 13</string>
     <string name="pause_music_when_media_is_muted">Pausar cuando el volumen multimedia esté silenciado</string>
     <string name="seek_seconds_addup">Salto progresivo</string>
     <string name="credits_collaborators_section">Colaboradores</string>
@@ -2626,7 +2626,7 @@
     <string name="clearing_search_history">Borrando historial de búsqueda…</string>
     <string name="clearing_search_history_progress">Borrando el historial de búsqueda… Búsquedas enviadas a YouTube Music para su eliminación: %1$d</string>
     <string name="support_prompt_title">¿Te gusta la aplicación?</string>
-    <string name="support_prompt_message">Apoya a quienes desarrollan Metrolist. Toca el nombre de una persona para abrir su página de donaciones.</string>
+    <string name="support_prompt_message">Apoya a quienes desarrollan Noctone. Toca el nombre de una persona para abrir su página de donaciones.</string>
     <string name="support_prompt_never_show">No volver a mostrar</string>
     <string name="discord_activity_sharing_hint">Si otros no pueden ver tu música, marca Compartir mi actividad en la configuración de Discord de esta cuenta.</string>
     <string name="discord_browsing">Navegando</string>

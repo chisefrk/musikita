@@ -238,10 +238,10 @@
     <string name="open_github_profile">Buka profil GitHub</string>
     <string name="sponsor_developer">Taja pembangun</string>
     <string name="credits_license_name">Lesen</string>
-    <string name="credits_license_desc">Metrolist dilesenkan di bawah GPL-3.0</string>
+    <string name="credits_license_desc">Noctone berasaskan Metrolist dan dilesenkan di bawah GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Mod pembangun sudah aktif</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Dengar Noctone</string>
+    <string name="discord_listen_to_noctone">Dengar Noctone</string>
     <string name="discord_login_description">Sambungkan akaun Discord anda</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="discord_state">Keadaan</string>
@@ -904,7 +904,7 @@
     <string name="available_devices">Peranti tersedia</string>
     <string name="no_device_connected">Tiada peranti disambungkan</string>
     <string name="no_device_found">Tiada peranti ditemui</string>
-    <string name="no_compatible_devices">Tiada peranti yang serasi dengan Google Cast, FCast, DLNA atau Metrolist ditemui.</string>
+    <string name="no_compatible_devices">Tiada peranti yang serasi dengan Google Cast, FCast, DLNA atau Noctone ditemui.</string>
     <string name="show_player_cast_button">Tunjukkan butang penghantaran</string>
     <string name="show_player_video_button">Tunjukkan pemilih audio/video</string>
     <string name="onboarding_language_lyrics_description">Pilih bahasa aplikasi dan cara lirik dipaparkan.</string>
@@ -1775,12 +1775,12 @@
     <string name="could_not_open_file_picker">Tidak dapat membuka pemilih fail: %1$s</string>
     <string name="spotify_import_picker_title">Pilih senarai main Spotify</string>
     <string name="ai_provider_group_services">Perkhidmatan terjemahan</string>
-    <string name="tray_quit_metrolist">Keluar daripada Noctone</string>
+    <string name="tray_quit_noctone">Keluar daripada Noctone</string>
     <string name="device_connect_pair_same_account_message">%1$s menggunakan akaun yang sama. Luluskan peranti ini?</string>
     <string name="artist_monthly_audience">Pendengar bulanan</string>
     <string name="playback_error_unknown">Ralat main balik tidak diketahui.</string>
     <string name="lyrics_romanization_larger_text_description">Pilih sama ada perumian atau lirik dipaparkan lebih besar apabila kedua-duanya dipaparkan.</string>
-    <string name="equalizer_usage_warning">Pasukan Metrolist tidak bertanggungjawab atas penggunaan MetroEQ oleh anda.</string>
+    <string name="equalizer_usage_warning">Pasukan Noctone tidak bertanggungjawab atas penggunaan MetroEQ oleh anda.</string>
     <string name="no_track_playing">Tiada yang dimainkan</string>
     <string name="no_shortcuts_matching">Tiada pintasan yang sepadan dengan %1$s</string>
     <string name="device_connect_direct_failed">Tidak dapat menyambung atau melengkapkan penggandingan. Semak alamat, port yang menerima sambungan, akses VPN dan kelulusan penggandingan, kemudian cuba lagi.</string>
@@ -1799,7 +1799,7 @@
     <string name="mute">Bisukan</string>
     <string name="ai_test_connection">Uji sambungan</string>
     <string name="clearing_signin_session">Membersihkan sesi log masuk yang belum selesai…</string>
-    <string name="menu_about_metrolist">Perihal Noctone</string>
+    <string name="menu_about_noctone">Perihal Noctone</string>
     <string name="about_play_favorite_song">Adakah anda mahu memainkan lagu kegemaran mereka?</string>
     <string name="playback_error_unable_to_play_link">Tidak dapat memainkan pautan yang diminta.</string>
     <string name="download_filter_not_in_playlist">Tiada dalam senarai main</string>
@@ -2425,7 +2425,7 @@
     </plurals>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Tukar kepada video</string>
-    <string name="matugen_colors_description">Gunakan palet kertas dinding yang disimpan oleh Matugen dalam ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Gunakan palet kertas dinding yang disimpan oleh Matugen dalam ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Warna Matugen</string>
     <string name="recently_played">Baru Dimainkan</string>
@@ -2438,8 +2438,8 @@
     <string name="playlist_cover_youtube">Segerakkan dengan YouTube Music</string>
     <string name="external_activity_unavailable">Tiada aplikasi yang boleh membuka tindakan ini atau akses ditolak.</string>
     <string name="classic_recommendations">Pengesyoran klasik</string>
-    <string name="classic_recommendations_desc">Bina Pilihan segera berdasarkan sejarah pendengaran anda sendiri dan mainkan lagu dalam senarai Seterusnya YouTube peribadi anda mengikut turutan, seperti Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Mainkan lagu dalam senarai Seterusnya YouTube peribadi anda mengikut turutan, seperti Metrolist 13</string>
+    <string name="classic_recommendations_desc">Bina Pilihan segera berdasarkan sejarah pendengaran anda sendiri dan mainkan lagu dalam senarai Seterusnya YouTube peribadi anda mengikut turutan, seperti versi klasik 13</string>
+    <string name="classic_recommendations_desc_desktop">Mainkan lagu dalam senarai Seterusnya YouTube peribadi anda mengikut turutan, seperti versi klasik 13</string>
     <string name="clearing_search_history">Membersihkan sejarah carian…</string>
     <string name="text_color">Warna teks</string>
     <string name="customize_colors">Sesuaikan warna</string>
@@ -2508,7 +2508,7 @@
     <string name="stopping_at_end_of_playlist">Akan berhenti pada akhir senarai main</string>
     <string name="clearing_search_history_progress">Mengosongkan sejarah carian… %1$d permintaan pemadaman dihantar ke YouTube Music</string>
     <string name="support_prompt_title">Suka aplikasi ini?</string>
-    <string name="support_prompt_message">Bantu pembangunan Metrolist dengan menyokong pembangunnya. Ketik nama seseorang untuk membuka halaman sokongannya.</string>
+    <string name="support_prompt_message">Bantu pembangunan Noctone dengan menyokong pembangunnya. Ketik nama seseorang untuk membuka halaman sokongannya.</string>
     <string name="support_prompt_never_show">Jangan tunjukkan lagi</string>
     <string name="discord_activity_sharing_hint">Jika orang lain tidak dapat melihat muzik anda, semak tetapan Kongsi aktiviti saya dalam tetapan Discord akaun ini.</string>
     <string name="discord_browsing">Melayari</string>

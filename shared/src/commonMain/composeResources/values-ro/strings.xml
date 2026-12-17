@@ -259,10 +259,10 @@
     <string name="open_github_profile">Deschide profilul de GitHub</string>
     <string name="sponsor_developer">Sponsorizează dezvoltatorul</string>
     <string name="credits_license_name">Licență</string>
-    <string name="credits_license_desc">Metrolist este licențiat sub GPL-3.0</string>
+    <string name="credits_license_desc">Noctone este bazat pe Metrolist și licențiat sub GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Modul dezvoltator este deja activat</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Ascultă pe Noctone</string>
+    <string name="discord_listen_to_noctone">Ascultă pe Noctone</string>
     <string name="discord_login_description">Conectează-ți contul de Discord</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="discord_state">Stare</string>
@@ -1362,7 +1362,7 @@
     <string name="menu_keyboard_shortcuts">Comenzi rapide la tastatură</string>
     <string name="menu_application_logs">Jurnalele aplicației</string>
     <string name="menu_report_issue">Raportează o problemă…</string>
-    <string name="menu_about_metrolist">Despre Noctone</string>
+    <string name="menu_about_noctone">Despre Noctone</string>
     <string name="menu_song">Melodie</string>
     <string name="menu_stop">Oprire</string>
     <string name="menu_go_to_current_song">Mergi la melodia curentă</string>
@@ -1604,7 +1604,7 @@
     <string name="tray_show_window">Arată fereastra</string>
     <string name="tray_show_miniplayer">Afișează miniplayerul</string>
     <string name="tray_settings">Setări</string>
-    <string name="tray_quit_metrolist">Închide Noctone</string>
+    <string name="tray_quit_noctone">Închide Noctone</string>
     <string name="sign_in_discord">Autentifică-te la Discord</string>
     <string name="discord_sign_in_unavailable">Autentificarea la Discord nu este disponibilă</string>
     <string name="sign_in_youtube_music">Autentifică-te la YouTube Music</string>
@@ -1850,7 +1850,7 @@
     <string name="available_devices">Dispozitive disponibile</string>
     <string name="no_device_connected">Niciun dispozitiv conectat</string>
     <string name="no_device_found">Niciun dispozitiv găsit</string>
-    <string name="no_compatible_devices">Nu a fost găsit niciun dispozitiv compatibil cu Google Cast, FCast, DLNA sau Metrolist.</string>
+    <string name="no_compatible_devices">Nu a fost găsit niciun dispozitiv compatibil cu Google Cast, FCast, DLNA sau Noctone.</string>
     <string name="show_player_cast_button">Buton de difuzare</string>
     <string name="show_player_video_button">Selector audio/video</string>
     <string name="onboarding_language_lyrics_description">Alege limba aplicației și cum sunt afișate versurile.</string>
@@ -2237,7 +2237,7 @@
     <string name="playback_event_log_raw_description">Diagnosticele de redare sunt mereu pornite. Copiază sau emisia acestjurnal brut atunci când redarea se defectează.</string>
     <string name="playback_event_log_raw_empty">Nociv eveniment de redare înregistrat încă. Redă o piesă pentru a captura diagnostice.</string>
     <string name="audio_boost">Preamplificare</string>
-    <string name="equalizer_usage_warning">Echipa Metrolist nu își asumă nicio responsabilitate pentru utilizarea ta a MetroEQ.</string>
+    <string name="equalizer_usage_warning">Echipa Noctone nu își asumă nicio responsabilitate pentru utilizarea ta a MetroEQ.</string>
     <string name="playlist_cover_updated">Coperta playlistului a fost actualizată</string>
     <string name="playlist_cover_removed">Coperta personalizată a fost eliminată</string>
     <string name="login">Autentificare</string>
@@ -2619,18 +2619,18 @@
     <string name="widget_track_description">%1$s, %2$s</string>
     <string name="widget_play_item">Redă %1$s</string>
     <string name="classic_recommendations">Recomandări clasice</string>
-    <string name="classic_recommendations_desc">Creează selecții rapide din propriul istoric de ascultare și redă în ordine lista personală YouTube „Urmează”, la fel ca în Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Redă în ordine lista personală YouTube „Urmează”, la fel ca în Metrolist 13</string>
+    <string name="classic_recommendations_desc">Creează selecții rapide din propriul istoric de ascultare și redă în ordine lista personală YouTube „Urmează”, la fel ca în versiunea clasică 13</string>
+    <string name="classic_recommendations_desc_desktop">Redă în ordine lista personală YouTube „Urmează”, la fel ca în versiunea clasică 13</string>
     <string name="clearing_search_history">Se șterge istoricul căutărilor…</string>
     <string name="support_prompt_title">Îți place aplicația?</string>
-    <string name="support_prompt_message">Susține dezvoltarea Metrolist prin sprijinirea dezvoltatorilor din spatele acesteia. Atinge pe cineva pentru a deschide pagina sa de susținere.</string>
+    <string name="support_prompt_message">Susține dezvoltarea Noctone prin sprijinirea dezvoltatorilor din spatele acesteia. Atinge pe cineva pentru a deschide pagina sa de susținere.</string>
     <string name="support_prompt_never_show">Nu mai afișa acest mesaj</string>
     <string name="recently_played">Redate recent</string>
     <string name="already_in_playlist">Deja aici</string>
     <string name="no_new_playlist_suggestions">Nicio sugestie de playlisturi noi</string>
     <string name="cast_volume_step">Treapta de volum în timpul difuzării</string>
     <string name="cast_volume_step_description">Controlează cât de mult modifică volumul difuzorului sau al televizorului butoanele de volum ale telefonului în timpul difuzării</string>
-    <string name="matugen_colors_description">Folosește paleta de culori de fundal pe care Matugen o scrie în ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Folosește paleta de culori de fundal pe care Matugen o scrie în ~/.config/noctone/matugen.properties</string>
     <string name="matugen_colors">Culori Matugen</string>
     <string name="search_online_short">Online</string>
     <string name="lyrics_search_online_query">%1$s %2$s versuri</string>

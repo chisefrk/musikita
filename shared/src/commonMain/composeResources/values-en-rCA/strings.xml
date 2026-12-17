@@ -2,7 +2,7 @@
 <!-- Imported from the official Metrolist Android translations. --><!-- Source revision: 6ee482cbe3a076092436a3cb1b53571ffead3097 --><!-- See docs/translation-attribution.md for credits and licensing. --><resources xmlns:tools="http://schemas.android.com/tools">
     <string name="forgotten_favorites">Forgotten favourites</string>
     <string name="audio_boost">Preamp</string>
-    <string name="equalizer_usage_warning">The Metrolist team assumes no responsibility for your use of MetroEQ.</string>
+    <string name="equalizer_usage_warning">The Noctone team assumes no responsibility for your use of MetroEQ.</string>
     <string name="song_cache_location_custom">Custom folder</string>
     <string name="song_cache_location_custom_desc">Folder selected with the Storage Access Framework</string>
     <string name="lyrics_text_position_center">Centre</string>
@@ -51,7 +51,7 @@
     <string name="available_devices">Available devices</string>
     <string name="no_device_connected">No device connected</string>
     <string name="no_device_found">No device found</string>
-    <string name="no_compatible_devices">No compatible Google Cast, FCast, DLNA, or Metrolist device found.</string>
+    <string name="no_compatible_devices">No compatible Google Cast, FCast, DLNA, or Noctone device found.</string>
     <string name="show_player_cast_button">Cast button</string>
     <string name="show_player_video_button">Audio/video picker</string>
     <string name="onboarding_language_lyrics_description">Choose the app language and how lyrics appear.</string>
@@ -1229,7 +1229,7 @@
     <string name="page_load_failed_with_error">Failed to load page: %1$s</string>
     <string name="discord_error_denied">Authorization denied by Discord.</string>
     <string name="song_already_in_playlist">%1$s is already in this playlist.</string>
-    <string name="tray_quit_metrolist">Quit Noctone</string>
+    <string name="tray_quit_noctone">Quit Noctone</string>
     <string name="appearance_mini_player">Mini-player</string>
     <string name="artwork">Artwork</string>
     <string name="device_connect_pair_same_account_message">%1$s uses the same account. Approve this device?</string>
@@ -1259,7 +1259,7 @@
     <string name="appearance_misc">Misc</string>
     <string name="listen_together_log_server_error">Server error</string>
     <string name="clearing_signin_session">Clearing the unfinished sign-in session…</string>
-    <string name="menu_about_metrolist">About Noctone</string>
+    <string name="menu_about_noctone">About Noctone</string>
     <string name="retry">Retry</string>
     <string name="song_cache_location_internal_desc">Hidden in app storage</string>
     <string name="about_play_favorite_song">Do you want to play their favourite song?</string>
@@ -1356,7 +1356,7 @@
     <string name="import_paste_apple_music_link">Paste Apple Music link</string>
     <string name="select_all">Select all</string>
     <string name="restore_stage_reading_backup">Reading the backup file</string>
-    <string name="discord_listen_to_metrolist">Listen to Noctone</string>
+    <string name="discord_listen_to_noctone">Listen to Noctone</string>
     <string name="delete_all_recent_searches_question">Delete all recent searches?</string>
     <string name="listen_together_custom_server_name">Custom server</string>
     <string name="device_connect_offline">Offline</string>
@@ -2217,7 +2217,7 @@
     <string name="duration">Duration</string>
     <string name="action_login">Log in</string>
     <string name="token_login_sensitive_warning_generic">DO NOT share the token.</string>
-    <string name="credits_license_desc">Metrolist is licensed under GPL-3.0</string>
+    <string name="credits_license_desc">Noctone is based on Metrolist and licensed under GPL-3.0</string>
     <string name="update_pending">Update pending</string>
     <string name="token_login_title">Login token</string>
     <string name="dislike_song">Dislike song</string>
@@ -2327,7 +2327,7 @@
     <string name="search_episodes">Search episodes</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Switch to video</string>
-    <string name="matugen_colors_description">Use the wallpaper palette Matugen writes to ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Use the wallpaper palette Matugen writes to ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen colours</string>
     <plurals name="n_selected">
@@ -2400,13 +2400,13 @@
         <item quantity="other">%1$d tracks · %2$s</item>
     </plurals>
     <string name="classic_recommendations">Classic recommendations</string>
-    <string name="classic_recommendations_desc">Build Quick picks from your listening history and play your personalized YouTube Up next queue in order, as in Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Play your personalized YouTube Up next queue in order, as in Metrolist 13</string>
+    <string name="classic_recommendations_desc">Build Quick picks from your listening history and play your personalized YouTube Up next queue in order, like the classic version 13 style</string>
+    <string name="classic_recommendations_desc_desktop">Play your personalized YouTube Up next queue in order, like the classic version 13 style</string>
     <string name="clearing_search_history">Clearing search history…</string>
     <string name="clearing_search_history_progress">Clearing search history… %1$d submitted to YouTube Music for removal</string>
     <string name="credits_desktop_lead">Lead desktop developer</string>
     <string name="support_prompt_title">Enjoying the app?</string>
-    <string name="support_prompt_message">Help fund Metrolist's development. Tap a developer to open their support page.</string>
+    <string name="support_prompt_message">Help fund Noctone's development. Tap a developer to open their support page.</string>
     <string name="support_prompt_never_show">Never show this again</string>
     <string name="discord_activity_sharing_hint">If others can't see your music, check Share my activity in this account's Discord settings.</string>
     <string name="discord_browsing">Browsing</string>

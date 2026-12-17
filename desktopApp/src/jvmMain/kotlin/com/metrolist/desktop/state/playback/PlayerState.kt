@@ -3048,7 +3048,7 @@ object PlayerState {
                     protocol = castProtocol,
                     hints = song.toContentHints(wantVideo = false),
                     audioQuality = playbackAudioQuality(),
-                    workDirectory = File(XdgUtils.getXdgCacheHome(), "metrolist/cast"),
+                    workDirectory = File(XdgUtils.getXdgCacheHome(), "noctone/cast"),
                     storedResources = {
                         listOf(
                             player.currentPlaybackResource.value,

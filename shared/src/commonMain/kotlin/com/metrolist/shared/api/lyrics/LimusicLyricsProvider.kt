@@ -22,7 +22,7 @@ internal class LimusicLyricsProvider(
             httpClient
                 .prepareGet("https://lyrics.limusic.app/v1/lyrics/$videoId") {
                     expectMissingLyrics()
-                    header("User-Agent", "Metrolist (https://github.com/MetrolistGroup/Metrolist)")
+                    header("User-Agent", "Noctone (https://github.com/chisefrk/musikita)")
                 }.readLyricsText() ?: return null
         return limusicToMlx(body, videoId, title, artist, isVideoContext)
     }

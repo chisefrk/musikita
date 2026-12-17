@@ -40,7 +40,7 @@ import com.metrolist.desktop.utils.ThemeUtils
 import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.close
 import com.metrolist.shared.generated.resources.home
-import com.metrolist.shared.generated.resources.menu_about_metrolist
+import com.metrolist.shared.generated.resources.menu_about_noctone
 import com.metrolist.shared.generated.resources.menu_account
 import com.metrolist.shared.generated.resources.menu_add_to_playlist
 import com.metrolist.shared.generated.resources.menu_add_to_queue
@@ -112,7 +112,7 @@ import com.metrolist.shared.generated.resources.menu_zoom
 import com.metrolist.shared.generated.resources.search
 import com.metrolist.shared.generated.resources.settings
 import com.metrolist.shared.generated.resources.statistics
-import com.metrolist.shared.generated.resources.tray_quit_metrolist
+import com.metrolist.shared.generated.resources.tray_quit_noctone
 import com.metrolist.shared.generated.resources.user
 import com.metrolist.shared.model.RepeatMode
 import com.metrolist.shared.settings.NavigationId
@@ -274,7 +274,7 @@ fun FrameWindowScope.DesktopMenuBar(
                 shortcut = KeyShortcut(Key.W, meta = true),
             )
             Item(
-                text = stringResource(Res.string.tray_quit_metrolist),
+                text = stringResource(Res.string.tray_quit_noctone),
                 onClick = onQuit,
                 shortcut = KeyShortcut(Key.Q, meta = true),
             )
@@ -728,13 +728,13 @@ fun FrameWindowScope.DesktopMenuBar(
                 text = stringResource(Res.string.menu_report_issue),
                 onClick = {
                     try {
-                        Desktop.getDesktop().browse(URI("https://github.com/MetrolistGroup/Metrolist/issues"))
+                        Desktop.getDesktop().browse(URI("https://github.com/chisefrk/musikita/issues"))
                     } catch (_: Exception) {
                     }
                 },
             )
             Item(
-                text = stringResource(Res.string.menu_about_metrolist),
+                text = stringResource(Res.string.menu_about_noctone),
                 icon = menuIcon(infoPainter),
                 onClick = {
                     UiState.showSettings = true

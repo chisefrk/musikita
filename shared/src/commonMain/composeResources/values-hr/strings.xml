@@ -375,7 +375,7 @@
     <string name="available_devices">Dostupni uređaji</string>
     <string name="no_device_connected">Nema povezanih uređaja</string>
     <string name="no_device_found">Nije pronađen nijedan uređaj</string>
-    <string name="no_compatible_devices">Nije pronađen uređaj kompatibilan s uslugama Google Cast, FCast, DLNA ili Metrolist.</string>
+    <string name="no_compatible_devices">Nije pronađen uređaj kompatibilan s uslugama Google Cast, FCast, DLNA ili Noctone.</string>
     <string name="show_player_cast_button">Prikaži gumb za emitiranje</string>
     <string name="show_player_video_button">Prikaži birač zvuka i videa</string>
     <string name="onboarding_language_lyrics_description">Odaberi jezik aplikacije i način prikaza tekstova pjesama.</string>
@@ -1383,7 +1383,7 @@
     <string name="page_load_failed_with_error">Učitavanje stranice nije uspjelo: %1$s</string>
     <string name="discord_error_denied">Discord je odbio autorizaciju.</string>
     <string name="song_already_in_playlist">%1$s je već na ovoj playlisti.</string>
-    <string name="tray_quit_metrolist">Zatvori Noctone</string>
+    <string name="tray_quit_noctone">Zatvori Noctone</string>
     <string name="artwork">Naslovnica</string>
     <string name="device_connect_pair_same_account_message">%1$s koristi isti račun. Odobriti ovaj uređaj?</string>
     <string name="tv_sign_in_warning">Stranicama za prijavu na Google može biti teško upravljati daljinskim upravljačem. Ako tipkama za smjer ne možete doći do nekog polja, povežite tipkovnicu ili miš.</string>
@@ -1391,7 +1391,7 @@
     <string name="artist_monthly_audience">Mjesečna publika</string>
     <string name="playback_error_unknown">Nepoznata pogreška pri reprodukciji.</string>
     <string name="lyrics_romanization_larger_text_description">Odaberite hoće li se tekst pjesme ili prijepis na latinicu prikazati većim slovima kad su oba vidljiva.</string>
-    <string name="equalizer_usage_warning">Tim Metrolista ne preuzima odgovornost za vaše korištenje MetroEQ-a.</string>
+    <string name="equalizer_usage_warning">Tim Noctone ne preuzima odgovornost za vaše korištenje MetroEQ-a.</string>
     <string name="settings_room_blocks_summary">Osobe kojima ste zabranili pridruživanje svojim sobama</string>
     <string name="duplicate_song">Duplikat pjesme</string>
     <string name="no_track_playing">Ništa ne svira</string>
@@ -1412,7 +1412,7 @@
     <string name="ai_test_connection">Provjeri vezu</string>
     <string name="listen_together_log_server_error">Pogreška poslužitelja</string>
     <string name="clearing_signin_session">Brisanje nedovršene sesije prijave…</string>
-    <string name="menu_about_metrolist">O Noctoneu</string>
+    <string name="menu_about_noctone">O Noctoneu</string>
     <string name="about_play_favorite_song">Želite li reproducirati njihovu omiljenu pjesmu?</string>
     <string name="download_not_found">Preuzimanje nije pronađeno</string>
     <string name="playback_error_unable_to_play_link">Reprodukcija tražene poveznice nije moguća.</string>
@@ -1497,7 +1497,7 @@
     <string name="import_paste_apple_music_link">Zalijepi poveznicu s Apple Musica</string>
     <string name="select_all">Odaberi sve</string>
     <string name="restore_stage_reading_backup">Čitanje datoteke sigurnosne kopije</string>
-    <string name="discord_listen_to_metrolist">Slušaj Noctone</string>
+    <string name="discord_listen_to_noctone">Slušaj Noctone</string>
     <string name="delete_all_recent_searches_question">Izbrisati sva nedavna pretraživanja?</string>
     <string name="listen_together_custom_server_name">Prilagođeni poslužitelj</string>
     <string name="device_connect_offline">Izvan mreže</string>
@@ -2249,7 +2249,7 @@
     <string name="duration">Trajanje</string>
     <string name="settings_log_directory_summary">Pregledajte spremljene datoteke dnevnika u upravitelju datoteka</string>
     <string name="token_login_sensitive_warning_generic">NEMOJTE dijeliti token.</string>
-    <string name="credits_license_desc">Metrolist se distribuira pod licencom GPL-3.0</string>
+    <string name="credits_license_desc">Noctone je zasnovan na Metrolistu i licenciran pod GPL-3.0</string>
     <string name="update_pending">Ažuriranje na čekanju</string>
     <string name="token_login_title">Token za prijavu</string>
     <string name="metroeq_preset_rock">Rock</string>
@@ -2346,7 +2346,7 @@
     <string name="search_episodes">Pretraži epizode</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Prijeđi na videozapis</string>
-    <string name="matugen_colors_description">Koristi paletu pozadinske slike koju Matugen zapisuje u ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Koristi paletu pozadinske slike koju Matugen zapisuje u ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Boje iz Matugena</string>
     <string name="integrations">Integracije</string>
@@ -2420,13 +2420,13 @@
     <string name="stopping_at_end_of_playlist">Zaustavljanje na kraju playliste</string>
     <string name="external_activity_unavailable">Nijedna dostupna aplikacija ne može izvršiti ovu radnju ili je pristup odbijen.</string>
     <string name="classic_recommendations">Klasične preporuke</string>
-    <string name="classic_recommendations_desc">Sastavi brze odabire prema povijesti slušanja i reproduciraj osobne preporuke s YouTubea redom, kao u Metrolistu 13</string>
-    <string name="classic_recommendations_desc_desktop">Reproduciraj osobne preporuke s YouTubea redom, kao u Metrolistu 13</string>
+    <string name="classic_recommendations_desc">Sastavi brze odabire prema povijesti slušanja i reproduciraj osobne preporuke s YouTubea redom, kao u klasičnoj verziji 13</string>
+    <string name="classic_recommendations_desc_desktop">Reproduciraj osobne preporuke s YouTubea redom, kao u klasičnoj verziji 13</string>
     <string name="clearing_search_history">Brisanje povijesti pretraživanja…</string>
     <string name="clearing_search_history_progress">Brisanje povijesti pretraživanja… Broj upita poslanih YouTube Musicu za uklanjanje: %1$d</string>
     <string name="credits_desktop_lead">Glavni razvojni programer za stolna računala</string>
     <string name="support_prompt_title">Sviđa vam se aplikacija?</string>
-    <string name="support_prompt_message">Podržite razvoj Metrolista donacijom njegovim programerima. Dodirnite ime da otvorite stranicu za podršku toj osobi.</string>
+    <string name="support_prompt_message">Podržite razvoj Noctone donacijom njegovim programerima. Dodirnite ime da otvorite stranicu za podršku toj osobi.</string>
     <string name="support_prompt_never_show">Ne prikazuj više</string>
     <string name="discord_activity_sharing_hint">Ako drugi ne vide što slušate, provjerite opciju „Dijeli moju aktivnost” u postavkama ovog Discord računa.</string>
     <string name="discord_browsing">Pregledavanje</string>

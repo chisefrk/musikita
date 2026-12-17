@@ -255,10 +255,10 @@
     <string name="open_github_profile">GitHub profilini aç</string>
     <string name="sponsor_developer">Geliştiriciye destek ol</string>
     <string name="credits_license_name">Lisans</string>
-    <string name="credits_license_desc">Metrolist, GPL-3.0 ile lisanslanmıştır</string>
+    <string name="credits_license_desc">Noctone, Metrolist temel alınarak geliştirilmiştir ve GPL-3.0 lisansı altındadır</string>
     <string name="devmode_already_active">Geliştirici modu zaten etkin</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Noctone'i dinle</string>
+    <string name="discord_listen_to_noctone">Noctone'i dinle</string>
     <string name="discord_login_description">Discord hesabınızı bağlayın</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="discord_state">Durum</string>
@@ -1334,7 +1334,7 @@
     <string name="menu_keyboard_shortcuts">Klavye kısayolları</string>
     <string name="menu_application_logs">Uygulama günlükleri</string>
     <string name="menu_report_issue">Sorun bildir…</string>
-    <string name="menu_about_metrolist">Noctone hakkında</string>
+    <string name="menu_about_noctone">Noctone hakkında</string>
     <string name="menu_song">Şarkı</string>
     <string name="menu_stop">Durdur</string>
     <string name="menu_go_to_current_song">Çalan şarkıya git</string>
@@ -1574,7 +1574,7 @@
     <string name="tray_show_window">Pencereyi göster</string>
     <string name="tray_show_miniplayer">Mini oynatıcıyı göster</string>
     <string name="tray_settings">Ayarlar</string>
-    <string name="tray_quit_metrolist">Noctone’ten çık</string>
+    <string name="tray_quit_noctone">Noctone’ten çık</string>
     <string name="sign_in_discord">Discord'da oturum aç</string>
     <string name="discord_sign_in_unavailable">Discord girişi kullanılamıyor</string>
     <string name="sign_in_youtube_music">YouTube Music'te oturum aç</string>
@@ -1775,7 +1775,7 @@
     <string name="available_devices">Kullanılabilir cihazlar</string>
     <string name="no_device_connected">Bağlı cihaz yok</string>
     <string name="no_device_found">Cihaz bulunamadı</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA veya Metrolist ile uyumlu cihaz bulunamadı.</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA veya Noctone ile uyumlu cihaz bulunamadı.</string>
     <string name="show_player_cast_button">Yayın düğmesi</string>
     <string name="show_player_video_button">Ses/video seçici</string>
     <string name="onboarding_language_lyrics_description">Uygulamanın dilini ve şarkı sözlerinin nasıl görüneceğini seçin.</string>
@@ -2285,7 +2285,7 @@
     <string name="playback_event_log_raw_description">Her zaman açık oynatma tanılamaları. Oynatma bozulduğunda bu ham günlüğü kopyalayın veya dışa aktarın.</string>
     <string name="playback_event_log_raw_empty">Henüz kaydedilmiş oynatma olayı yok. Tanılama verilerini yakalamak için bir parça çalın.</string>
     <string name="audio_boost">Ön amfi</string>
-    <string name="equalizer_usage_warning">Metrolist ekibi MetroEQ kullanımınız için sorumluluk kabul etmez.</string>
+    <string name="equalizer_usage_warning">Noctone ekibi MetroEQ kullanımınız için sorumluluk kabul etmez.</string>
     <string name="playlist_cover_updated">Çalma listesi kapağı güncellendi</string>
     <string name="playlist_cover_removed">Özel kapak kaldırıldı</string>
     <string name="login">Oturum aç</string>
@@ -2572,7 +2572,7 @@
     <string name="listen_together_host_action">Oda sahibi</string>
     <string name="cast_stream_port_unavailable">Yayın için yerel bir akış bağlantı noktası açılamadı. Bu ağın kullanılabilir olduğunu kontrol edin.</string>
     <string name="cast_stream_unreachable">Hoparlör ses akışını talep etmedi. Güvenlik duvarınızın hoparlörden gelen akış bağlantılarına izin verdiğini ve her iki cihazın da aynı ağda olduğunu kontrol edin.</string>
-    <string name="classic_recommendations_desc">Kendi dinleme geçmişinden Hızlı Seçimler oluşturun ve Metrolist 13'teki gibi kişisel YouTube sıradaki oynatma listenizi sırayla oynatın</string>
+    <string name="classic_recommendations_desc">Kendi dinleme geçmişinden Hızlı Seçimler oluşturun ve klasik 13. sürümdeki gibi kişisel YouTube sıradaki oynatma listenizi sırayla oynatın</string>
     <string name="add_to_library">Kütüphaneye ekle</string>
     <string name="recently_played">En son oynatılan</string>
     <string name="lyrics_search_online_query">%1$s - %2$s sözleri</string>
@@ -2608,14 +2608,14 @@
     <string name="android_auto_templates_desc">Android Auto'da ana ekran bölümlerini ve tam ekran oynatma arayüzünü gösterin. Standart medya tarayıcısını kullanmak için bu özelliği kapatın. Değişikliklerin uygulanması için telefonunuzu yeniden bağlayın.</string>
     <string name="search_episodes">Bölümlerde ara</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
-    <string name="matugen_colors_description">Matugen'in ~/.config/metrolist/matugen.properties dosyasına yazdığı duvar kâğıdı renk paletini kullan</string>
+    <string name="matugen_colors_description">Matugen'in ~/.config/noctone/matugen.properties dosyasına yazdığı duvar kâğıdı renk paletini kullan</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen renkleri</string>
     <string name="classic_recommendations">Klasik öneriler</string>
-    <string name="classic_recommendations_desc_desktop">YouTube'un size önerdiği sıradaki parçaları Metrolist 13'teki gibi sırayla çalın</string>
+    <string name="classic_recommendations_desc_desktop">YouTube'un size önerdiği sıradaki parçaları klasik 13. sürümdeki gibi sırayla çalın</string>
     <string name="clearing_search_history">Arama geçmişi temizleniyor…</string>
     <string name="support_prompt_title">Uygulamayı kullanırken keyif alıyor musunuz?</string>
-    <string name="support_prompt_message">Geliştiricilere destek olarak Metrolist'in gelişimine katkıda bulunun. Destek sayfasını açmak için bir geliştiriciye dokunun.</string>
+    <string name="support_prompt_message">Geliştiricilere destek olarak Noctone'un gelişimine katkıda bulunun. Destek sayfasını açmak için bir geliştiriciye dokunun.</string>
     <string name="support_prompt_never_show">Bunu bir daha gösterme</string>
     <string name="devtools_playback_log_title">Uygulama olay günlüğü</string>
     <string name="devtools_playback_log_count">%1$d olay kaydedildi</string>

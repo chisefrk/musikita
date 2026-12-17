@@ -166,7 +166,9 @@ object ListenTogetherState {
     private fun presentationText(key: ListenTogetherText): String = presentationTextMap[key].orEmpty()
 
     private fun migrateLegacySettings() {
-        val legacyFile = File(XdgUtils.getXdgConfigHome(), "metrolist/listen_together.properties")
+        // Pre-rename properties file; LegacyDesktopDataMigration has already moved
+        // the config root to noctone/ by the time this runs.
+        val legacyFile = File(XdgUtils.getXdgConfigHome(), "noctone/listen_together.properties")
         val migratedFile = File(legacyFile.parentFile, "${legacyFile.name}.migrated")
         if (!legacyFile.isFile || migratedFile.exists()) return
         val properties = Properties().apply { legacyFile.inputStream().use { load(it) } }

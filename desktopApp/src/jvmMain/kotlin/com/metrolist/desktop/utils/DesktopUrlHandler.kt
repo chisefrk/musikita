@@ -92,8 +92,15 @@ object DesktopUrlHandler {
                 .trim()
         if (trimmed.isEmpty()) return null
 
-        if (trimmed.startsWith("metrolist://", ignoreCase = true)) {
-            val afterScheme = trimmed.substring("metrolist://".length)
+        // noctone is the current scheme; metrolist stays readable for legacy links.
+        val appScheme =
+            when {
+                trimmed.startsWith("noctone://", ignoreCase = true) -> "noctone://"
+                trimmed.startsWith("metrolist://", ignoreCase = true) -> "metrolist://"
+                else -> null
+            }
+        if (appScheme != null) {
+            val afterScheme = trimmed.substring(appScheme.length)
             if (afterScheme.startsWith("open?url=", ignoreCase = true)) {
                 val encoded = afterScheme.substring("open?url=".length)
                 val decoded = runCatching { URLDecoder.decode(encoded, StandardCharsets.UTF_8) }.getOrDefault(encoded)

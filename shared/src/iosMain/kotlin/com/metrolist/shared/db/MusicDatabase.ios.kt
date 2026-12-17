@@ -17,13 +17,25 @@ import platform.Foundation.NSUserDomainMask
 @OptIn(ExperimentalForeignApi::class)
 internal fun iosDatabaseFilePath(): String {
     val paths = NSSearchPathForDirectoriesInDomains(NSApplicationSupportDirectory, NSUserDomainMask, true)
-    val metrolistDir = "${requireNotNull(paths.firstOrNull() as? String)}/metrolist"
+    val base = requireNotNull(paths.firstOrNull() as? String)
+    val noctoneDir = "$base/noctone"
     val fileManager = NSFileManager.defaultManager
     check(
-        fileManager.fileExistsAtPath(metrolistDir) ||
-            fileManager.createDirectoryAtPath(metrolistDir, withIntermediateDirectories = true, attributes = null, error = null),
+        fileManager.fileExistsAtPath(noctoneDir) ||
+            fileManager.createDirectoryAtPath(noctoneDir, withIntermediateDirectories = true, attributes = null, error = null),
     )
-    return "$metrolistDir/metrolist.db"
+    // One-time move of the pre-rename database so existing installs keep their library.
+    val legacyDb = "$base/metrolist/metrolist.db"
+    val currentDb = "$noctoneDir/noctone.db"
+    if (!fileManager.fileExistsAtPath(currentDb) && fileManager.fileExistsAtPath(legacyDb)) {
+        listOf("", "-wal", "-shm").forEach { suffix ->
+            val source = legacyDb + suffix
+            if (fileManager.fileExistsAtPath(source)) {
+                fileManager.moveItemAtPath(source, currentDb + suffix, error = null)
+            }
+        }
+    }
+    return currentDb
 }
 
 @OptIn(ExperimentalForeignApi::class)

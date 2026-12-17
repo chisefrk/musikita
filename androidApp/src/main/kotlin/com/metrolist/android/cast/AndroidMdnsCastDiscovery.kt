@@ -30,7 +30,7 @@ class AndroidMdnsCastDiscovery(
         ) {
             context
                 .getSystemService(WifiManager::class.java)
-                .createMulticastLock("metrolist-cast-discovery")
+                .createMulticastLock("noctone-cast-discovery")
                 .apply { setReferenceCounted(false) }
         } else {
             null

@@ -251,10 +251,10 @@
     <string name="open_github_profile">GitHub-profiel openen</string>
     <string name="sponsor_developer">Sponsor ontwikkelaar</string>
     <string name="credits_license_name">Licentie</string>
-    <string name="credits_license_desc">Metrolist valt onder de GPL-3.0-licentie.</string>
+    <string name="credits_license_desc">Noctone is gebaseerd op Metrolist en gelicentieerd onder GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Ontwikkelaarsmodus is al actief</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Luister naar Noctone</string>
+    <string name="discord_listen_to_noctone">Luister naar Noctone</string>
     <string name="discord_login_description">Koppel je Discord-account</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="discord_state">Status</string>
@@ -1080,7 +1080,7 @@
     <string name="available_devices">Beschikbare apparaten</string>
     <string name="no_device_connected">Geen apparaat verbonden</string>
     <string name="no_device_found">Geen apparaat gevonden</string>
-    <string name="no_compatible_devices">Geen apparaat gevonden dat compatibel is met Google Cast, FCast, DLNA of Metrolist.</string>
+    <string name="no_compatible_devices">Geen apparaat gevonden dat compatibel is met Google Cast, FCast, DLNA of Noctone.</string>
     <string name="show_player_cast_button">Castknop tonen</string>
     <string name="show_player_video_button">Audio-/videokiezer tonen</string>
     <string name="onboarding_language_lyrics_description">Kies de taal van de app en hoe songteksten worden getoond.</string>
@@ -1772,13 +1772,13 @@
     <string name="restore_backup_confirm">Back-up terugzetten?</string>
     <string name="could_not_open_file_picker">Kan de bestandskiezer niet openen: %1$s</string>
     <string name="ai_provider_group_services">Vertaaldiensten</string>
-    <string name="tray_quit_metrolist">Noctone afsluiten</string>
+    <string name="tray_quit_noctone">Noctone afsluiten</string>
     <string name="device_connect_pair_same_account_message">%1$s gebruikt hetzelfde account. Dit apparaat goedkeuren?</string>
     <string name="listen_together_end_session">Sessie beëindigen</string>
     <string name="artist_monthly_audience">Maandelijks publiek</string>
     <string name="playback_error_unknown">Onbekende afspeelfout.</string>
     <string name="lyrics_romanization_larger_text_description">Kies welke tekst groter wordt weergegeven als zowel de songtekst als de romanisatie zichtbaar is.</string>
-    <string name="equalizer_usage_warning">Het Metrolist-team aanvaardt geen verantwoordelijkheid voor je gebruik van MetroEQ.</string>
+    <string name="equalizer_usage_warning">Het Noctone-team aanvaardt geen verantwoordelijkheid voor je gebruik van MetroEQ.</string>
     <string name="no_track_playing">Er wordt niets afgespeeld</string>
     <string name="no_shortcuts_matching">Geen sneltoetsen gevonden voor %1$s</string>
     <string name="device_connect_direct_failed">Kan geen verbinding maken of de koppeling niet voltooien. Controleer het adres, de luisterpoort, de VPN-toegang en de goedkeuring van de koppeling en probeer het opnieuw.</string>
@@ -1790,7 +1790,7 @@
     <string name="ai_test_connection">Verbinding testen</string>
     <string name="listen_together_log_server_error">Serverfout</string>
     <string name="clearing_signin_session">Onvoltooide aanmeldsessie wissen…</string>
-    <string name="menu_about_metrolist">Over Noctone</string>
+    <string name="menu_about_noctone">Over Noctone</string>
     <string name="about_play_favorite_song">Wil je het favoriete nummer van deze persoon afspelen?</string>
     <string name="playback_error_unable_to_play_link">Kan de gevraagde link niet afspelen.</string>
     <string name="playback_speed">Afspeelsnelheid</string>
@@ -2313,7 +2313,7 @@
     <string name="search_episodes">Afleveringen zoeken</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Overschakelen naar video</string>
-    <string name="matugen_colors_description">Gebruik het achtergrondpalet dat Matugen naar ~/.config/metrolist/matugen.properties schrijft</string>
+    <string name="matugen_colors_description">Gebruik het achtergrondpalet dat Matugen naar ~/.config/noctone/matugen.properties schrijft</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen-kleuren</string>
     <string name="enable_song_cache_desc">Nummers tijdens het afspelen automatisch in de cache opslaan</string>
@@ -2376,8 +2376,8 @@
     <string name="external_activity_unavailable">Er is geen app die deze actie kan uitvoeren, of de toegang is geweigerd.</string>
     <string name="lyrics_curated_by">(ingediend door %1$s)</string>
     <string name="classic_recommendations">Klassieke aanbevelingen</string>
-    <string name="classic_recommendations_desc">Stel 'Snelle keuzes' samen op basis van je eigen luistergeschiedenis en speel je persoonlijke YouTube-wachtrij op volgorde af, zoals in Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Speel je persoonlijke YouTube-wachtrij op volgorde af, zoals in Metrolist 13</string>
+    <string name="classic_recommendations_desc">Stel 'Snelle keuzes' samen op basis van je eigen luistergeschiedenis en speel je persoonlijke YouTube-wachtrij op volgorde af, zoals in de klassieke versie 13</string>
+    <string name="classic_recommendations_desc_desktop">Speel je persoonlijke YouTube-wachtrij op volgorde af, zoals in de klassieke versie 13</string>
     <string name="player_canvas_desc">Speel Spotify- en YouTube-Canvas-video's af achter de uitgevouwen speler, indien beschikbaar. Dit verbruikt meer opslagruimte en mobiele data.</string>
     <string name="disable_animated_artwork_on_mobile_data">Schakel geanimeerde afbeeldingen uit op mobiele data</string>
     <string name="disable_animated_artwork_on_mobile_data_desc">Toon bij gebruik van mobiele data statische afbeeldingen, ook als de animaties in de cache staan</string>
@@ -2401,7 +2401,7 @@
     <string name="bottom_sheet_pane_title">Onderste paneel</string>
     <string name="credits_multiplatform_developer">Multiplatform-ontwikkelaar</string>
     <string name="support_prompt_title">Bevalt de app?</string>
-    <string name="support_prompt_message">Steun Metrolist door de ontwikkelaars erachter te steunen. Tik op iemand om diens donatiepagina te openen.</string>
+    <string name="support_prompt_message">Steun Noctone door de ontwikkelaars erachter te steunen. Tik op iemand om diens donatiepagina te openen.</string>
     <string name="support_prompt_never_show">Toon dit nooit meer</string>
     <string name="credits_collaborators_section">Medeontwikkelaars</string>
     <string name="credits_leads_section">Projectleiders</string>

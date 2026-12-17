@@ -226,7 +226,7 @@
     <string name="available_devices">Dostupni uređaji</string>
     <string name="no_device_connected">Nijedan uređaj nije povezan</string>
     <string name="no_device_found">Nije pronađen nijedan uređaj</string>
-    <string name="no_compatible_devices">Nije pronađen uređaj kompatibilan s Google Cast, FCast, DLNA ili Metrolist.</string>
+    <string name="no_compatible_devices">Nije pronađen uređaj kompatibilan s Google Cast, FCast, DLNA ili Noctone.</string>
     <string name="show_player_cast_button">Prikaži dugme za emitovanje</string>
     <string name="show_player_video_button">Prikaži birač zvuka i videa</string>
     <string name="onboarding_language_lyrics_description">Odaberi jezik aplikacije i način prikaza tekstova pjesama.</string>
@@ -1297,7 +1297,7 @@
     <string name="page_load_failed_with_error">Učitavanje stranice nije uspjelo: %1$s</string>
     <string name="discord_error_denied">Discord je odbio autorizaciju.</string>
     <string name="song_already_in_playlist">%1$s je već na ovoj playlisti.</string>
-    <string name="tray_quit_metrolist">Zatvori Noctone</string>
+    <string name="tray_quit_noctone">Zatvori Noctone</string>
     <string name="appearance_mini_player">Mali plejer</string>
     <string name="artwork">Naslovnica</string>
     <string name="device_connect_pair_same_account_message">%1$s koristi isti račun. Odobriti ovaj uređaj?</string>
@@ -1306,7 +1306,7 @@
     <string name="artist_monthly_audience">Mjesečna publika</string>
     <string name="playback_error_unknown">Nepoznata greška pri reprodukciji.</string>
     <string name="lyrics_romanization_larger_text_description">Odaberite hoće li se tekst pjesme ili prijepis na latinicu prikazati većim slovima kad su oba vidljiva.</string>
-    <string name="equalizer_usage_warning">Tim Metrolista ne preuzima odgovornost za vaše korištenje MetroEQ-a.</string>
+    <string name="equalizer_usage_warning">Tim Noctone ne preuzima odgovornost za vaše korištenje MetroEQ-a.</string>
     <string name="settings_room_blocks_summary">Osobe kojima ste zabranili pridruživanje svojim sobama</string>
     <string name="duplicate_song">Duplikat pjesme</string>
     <string name="no_track_playing">Ništa ne svira</string>
@@ -1328,7 +1328,7 @@
     <string name="ai_test_connection">Provjeri vezu</string>
     <string name="listen_together_log_server_error">Greška servera</string>
     <string name="clearing_signin_session">Brisanje nedovršene sesije prijave…</string>
-    <string name="menu_about_metrolist">O Noctoneu</string>
+    <string name="menu_about_noctone">O Noctoneu</string>
     <string name="song_cache_location_internal_desc">Skriveno u skladištu aplikacije</string>
     <string name="about_play_favorite_song">Želite li reproducirati njihovu omiljenu pjesmu?</string>
     <string name="download_not_found">Preuzimanje nije pronađeno</string>
@@ -1420,7 +1420,7 @@
     <string name="import_paste_apple_music_link">Zalijepi link s Apple Musica</string>
     <string name="select_all">Odaberi sve</string>
     <string name="restore_stage_reading_backup">Čitanje datoteke rezervne kopije</string>
-    <string name="discord_listen_to_metrolist">Slušaj Noctone</string>
+    <string name="discord_listen_to_noctone">Slušaj Noctone</string>
     <string name="delete_all_recent_searches_question">Izbrisati sva nedavna pretraživanja?</string>
     <string name="listen_together_custom_server_name">Prilagođeni server</string>
     <string name="device_connect_offline">Van mreže</string>
@@ -2241,7 +2241,7 @@
     <string name="duration">Trajanje</string>
     <string name="settings_log_directory_summary">Pregledajte sačuvane datoteke dnevnika u upravitelju datoteka</string>
     <string name="token_login_sensitive_warning_generic">NEMOJTE dijeliti token.</string>
-    <string name="credits_license_desc">Metrolist se distribuira pod licencom GPL-3.0</string>
+    <string name="credits_license_desc">Noctone je zasnovan na Metrolistu i licenciran pod GPL-3.0</string>
     <string name="update_pending">Ažuriranje na čekanju</string>
     <string name="token_login_title">Token za prijavu</string>
     <string name="metroeq_preset_rock">Rock</string>
@@ -2341,7 +2341,7 @@
     <string name="search_episodes">Pretraži epizode</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Pređi na videozapis</string>
-    <string name="matugen_colors_description">Koristi paletu pozadinske slike koju Matugen zapisuje u ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Koristi paletu pozadinske slike koju Matugen zapisuje u ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Boje iz Matugena</string>
     <string name="text_color">Boja teksta</string>
@@ -2415,13 +2415,13 @@
         <item quantity="other">%1$d pjesama · %2$s</item>
     </plurals>
     <string name="classic_recommendations">Klasične preporuke</string>
-    <string name="classic_recommendations_desc">Sastavi brze izbore prema historiji slušanja i reproduciraj lične preporuke s YouTubea redom, kao u Metrolistu 13</string>
-    <string name="classic_recommendations_desc_desktop">Reproduciraj lične preporuke s YouTubea redom, kao u Metrolistu 13</string>
+    <string name="classic_recommendations_desc">Sastavi brze izbore prema historiji slušanja i reproduciraj lične preporuke s YouTubea redom, kao u klasičnoj verziji 13</string>
+    <string name="classic_recommendations_desc_desktop">Reproduciraj lične preporuke s YouTubea redom, kao u klasičnoj verziji 13</string>
     <string name="clearing_search_history">Brisanje historije pretraživanja…</string>
     <string name="clearing_search_history_progress">Brisanje historije pretraživanja… Broj upita poslanih YouTube Musicu za uklanjanje: %1$d</string>
     <string name="credits_desktop_lead">Glavni programer za desktop</string>
     <string name="support_prompt_title">Sviđa vam se aplikacija?</string>
-    <string name="support_prompt_message">Podržite razvoj Metrolista donacijom njegovim programerima. Dodirnite ime da otvorite stranicu za podršku toj osobi.</string>
+    <string name="support_prompt_message">Podržite razvoj Noctone donacijom njegovim programerima. Dodirnite ime da otvorite stranicu za podršku toj osobi.</string>
     <string name="support_prompt_never_show">Ne prikazuj više</string>
     <string name="discord_activity_sharing_hint">Ako drugi ne vide šta slušate, provjerite opciju „Dijeli moju aktivnost” u podešavanjima ovog Discord računa.</string>
     <string name="discord_browsing">Pregledavanje</string>

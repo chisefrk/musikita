@@ -207,7 +207,7 @@ tasks
             it.name == "createReleaseDistributable" ||
             it.name.startsWith("packageRelease")
     }.configureEach {
-        if (providers.gradleProperty("metrolist.verifyPackaging").map(String::toBooleanStrict).getOrElse(true)) {
+        if (providers.gradleProperty("noctone.verifyPackaging").map(String::toBooleanStrict).getOrElse(true)) {
             dependsOn(":shared:verifyDesktopJarIntegrity")
         }
     }
@@ -432,7 +432,7 @@ val verifyReleaseDistributableJars =
 tasks
     .matching { it.name in setOf("assembleWindowsRelease", "packageReleaseDmg", "packageReleaseAppImage") }
     .configureEach {
-        if (providers.gradleProperty("metrolist.verifyPackaging").map(String::toBooleanStrict).getOrElse(true)) {
+        if (providers.gradleProperty("noctone.verifyPackaging").map(String::toBooleanStrict).getOrElse(true)) {
             dependsOn(verifyReleaseDistributableJars)
         }
     }

@@ -2277,7 +2277,7 @@ internal class AutomotiveMediaLibrary(
         return MediaItem
             .Builder()
             .setMediaId(mediaId)
-            .setUri("metrolist://${song.id}")
+            .setUri("noctone://${song.id}")
             .setTag(song)
             .setCustomCacheKey(song.id)
             .setMediaMetadata(

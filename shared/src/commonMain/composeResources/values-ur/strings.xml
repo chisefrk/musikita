@@ -48,7 +48,7 @@
     <string name="available_devices">دستیاب آلات</string>
     <string name="no_device_connected">کوئی آلہ منسلک نہیں</string>
     <string name="no_device_found">کوئی آلہ نہیں ملا</string>
-    <string name="no_compatible_devices">Google Cast، FCast، DLNA یا Metrolist کے ساتھ مطابقت رکھنے والا کوئی آلہ نہیں ملا۔</string>
+    <string name="no_compatible_devices">Google Cast، FCast، DLNA یا Noctone کے ساتھ مطابقت رکھنے والا کوئی آلہ نہیں ملا۔</string>
     <string name="show_player_cast_button">کاسٹ بٹن دکھائیں</string>
     <string name="show_player_video_button">آڈیو اور ویڈیو کے انتخاب کا بٹن دکھائیں</string>
     <string name="onboarding_language_lyrics_description">ایپ کی زبان اور بول دکھانے کا طریقہ منتخب کریں۔</string>
@@ -1234,7 +1234,7 @@
     <string name="page_load_failed_with_error">صفحہ لوڈ نہیں ہو سکا: %1$s</string>
     <string name="discord_error_denied">Discord نے اجازت نہیں دی۔</string>
     <string name="song_already_in_playlist">%1$s پہلے ہی اس پلے لسٹ میں موجود ہے۔</string>
-    <string name="tray_quit_metrolist">Noctone بند کریں</string>
+    <string name="tray_quit_noctone">Noctone بند کریں</string>
     <string name="appearance_mini_player">منی پلیئر</string>
     <string name="artwork">تصویر</string>
     <string name="device_connect_pair_same_account_message">%1$s پر یہی اکاؤنٹ استعمال ہو رہا ہے۔ اس ڈیوائس کو منظوری دیں؟</string>
@@ -1243,7 +1243,7 @@
     <string name="artist_monthly_audience">ماہانہ سامعین</string>
     <string name="playback_error_unknown">پلے بیک میں نامعلوم خرابی۔</string>
     <string name="lyrics_romanization_larger_text_description">دونوں دکھائی دیں تو منتخب کریں کہ بول بڑے نظر آئیں یا رومن نویسی۔</string>
-    <string name="equalizer_usage_warning">آپ کے MetroEQ استعمال کرنے کی کوئی ذمہ داری Metrolist کی ٹیم پر نہیں ہے۔</string>
+    <string name="equalizer_usage_warning">آپ کے MetroEQ استعمال کرنے کی کوئی ذمہ داری Noctone کی ٹیم پر نہیں ہے۔</string>
     <string name="copied">کلپ بورڈ پر کاپی ہو گیا</string>
     <string name="duplicate_song">پہلے سے موجود گانا</string>
     <string name="no_track_playing">کچھ نہیں چل رہا</string>
@@ -1265,7 +1265,7 @@
     <string name="appearance_misc">متفرق</string>
     <string name="listen_together_log_server_error">سرور کی خرابی</string>
     <string name="clearing_signin_session">نامکمل سائن ان سیشن صاف ہو رہا ہے…</string>
-    <string name="menu_about_metrolist">Noctone کا تعارف</string>
+    <string name="menu_about_noctone">Noctone کا تعارف</string>
     <string name="retry">دوبارہ کوشش کریں</string>
     <string name="song_cache_location_internal_desc">ایپ کی اسٹوریج میں پوشیدہ</string>
     <string name="about_play_favorite_song">کیا آپ ان کا پسندیدہ گانا چلانا چاہتے ہیں؟</string>
@@ -1363,7 +1363,7 @@
     <string name="import_paste_apple_music_link">Apple Music کا لنک چسپاں کریں</string>
     <string name="select_all">سب منتخب کریں</string>
     <string name="restore_stage_reading_backup">بیک اپ فائل پڑھی جا رہی ہے</string>
-    <string name="discord_listen_to_metrolist">Noctone سنیں</string>
+    <string name="discord_listen_to_noctone">Noctone سنیں</string>
     <string name="delete_all_recent_searches_question">تمام حالیہ تلاشیں حذف کریں؟</string>
     <string name="listen_together_custom_server_name">حسب ضرورت سرور</string>
     <string name="device_connect_offline">آف لائن</string>
@@ -2224,7 +2224,7 @@
     <string name="duration">دورانیہ</string>
     <string name="action_login">لاگ ان کریں</string>
     <string name="token_login_sensitive_warning_generic">ٹوکن ہرگز کسی سے شیئر نہ کریں۔</string>
-    <string name="credits_license_desc">Metrolist کا لائسنس GPL-3.0 ہے</string>
+    <string name="credits_license_desc">Noctone، Metrolist پر مبنی ہے اور GPL-3.0 لائسنس کے تحت جاری کیا گیا ہے</string>
     <string name="update_pending">اپ ڈیٹ زیر التوا ہے</string>
     <string name="token_login_title">لاگ ان ٹوکن</string>
     <string name="metroeq_preset_rock">راک</string>
@@ -2332,7 +2332,7 @@
     <string name="search_episodes">اقساط تلاش کریں</string>
     <string name="duration_three_units">%1$s، %2$s، %3$s</string>
     <string name="switch_to_video">ویڈیو پر جائیں</string>
-    <string name="matugen_colors_description">وال پیپر کے وہ رنگ استعمال کریں جو Matugen اس فائل میں محفوظ کرتا ہے: ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">وال پیپر کے وہ رنگ استعمال کریں جو Matugen اس فائل میں محفوظ کرتا ہے: ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s، %2$s</string>
     <string name="matugen_colors">Matugen کے رنگ</string>
     <plurals name="n_selected">
@@ -2405,13 +2405,13 @@
         <item quantity="other">%1$d ٹریک · %2$s</item>
     </plurals>
     <string name="classic_recommendations">روایتی تجاویز</string>
-    <string name="classic_recommendations_desc">Metrolist 13 کی طرح اپنی سننے کی سرگزشت سے فوری انتخاب بنائیں اور YouTube پر اپنے لیے تجویز کردہ اگلے گانے ترتیب سے چلائیں</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13 کی طرح YouTube پر اپنے لیے تجویز کردہ اگلے گانے ترتیب سے چلائیں</string>
+    <string name="classic_recommendations_desc">کلاسک ورژن 13 کی طرح اپنی سننے کی سرگزشت سے فوری انتخاب بنائیں اور YouTube پر اپنے لیے تجویز کردہ اگلے گانے ترتیب سے چلائیں</string>
+    <string name="classic_recommendations_desc_desktop">کلاسک ورژن 13 کی طرح YouTube پر اپنے لیے تجویز کردہ اگلے گانے ترتیب سے چلائیں</string>
     <string name="clearing_search_history">تلاش کی سرگزشت صاف ہو رہی ہے…</string>
     <string name="clearing_search_history_progress">تلاش کی سرگزشت صاف ہو رہی ہے… %1$d تلاشیں ہٹانے کے لیے YouTube Music کو بھیجی گئیں</string>
     <string name="credits_desktop_lead">ڈیسک ٹاپ کے مرکزی ڈیولپر</string>
     <string name="support_prompt_title">ایپ پسند آئی؟</string>
-    <string name="support_prompt_message">Metrolist کے ڈیولپرز کی مدد کر کے ایپ کی ترقی میں حصہ ڈالیں۔ کسی بھی ڈیولپر کی مدد کا صفحہ کھولنے کے لیے ان کے نام پر ٹیپ کریں۔</string>
+    <string name="support_prompt_message">Noctone کے ڈیولپرز کی مدد کر کے ایپ کی ترقی میں حصہ ڈالیں۔ کسی بھی ڈیولپر کی مدد کا صفحہ کھولنے کے لیے ان کے نام پر ٹیپ کریں۔</string>
     <string name="support_prompt_never_show">یہ دوبارہ کبھی نہ دکھائیں</string>
     <string name="discord_activity_sharing_hint">اگر دوسروں کو آپ کی موسیقی نظر نہیں آ رہی تو اس اکاؤنٹ کی Discord ترتیبات میں “میری سرگرمی شیئر کریں” کا اختیار چیک کریں۔</string>
     <string name="discord_browsing">براؤز کر رہے ہیں</string>

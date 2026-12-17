@@ -8,7 +8,7 @@ package com.metrolist.desktop.utils
 import com.metrolist.desktop.state.auth.AuthState
 import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.home
-import com.metrolist.shared.generated.resources.menu_about_metrolist
+import com.metrolist.shared.generated.resources.menu_about_noctone
 import com.metrolist.shared.generated.resources.menu_add_to_playlist
 import com.metrolist.shared.generated.resources.menu_add_to_queue
 import com.metrolist.shared.generated.resources.menu_application_logs
@@ -268,7 +268,7 @@ object MacMenuBarTemplateHelper {
             Res.string.menu_keyboard_shortcuts to "command",
             Res.string.menu_application_logs to "doc.text",
             Res.string.menu_report_issue to "ladybug",
-            Res.string.menu_about_metrolist to "info.circle",
+            Res.string.menu_about_noctone to "info.circle",
         )
 
     fun applyNativeIconsAndTemplates() {

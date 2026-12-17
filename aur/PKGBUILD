@@ -1,32 +1,32 @@
-# Maintainer: Metrolist contributors
-pkgname=metrolist-git
+# Maintainer: Chisefrk
+pkgname=noctone-git
 pkgver=14.0.0
 pkgrel=1
 pkgdesc='YouTube Music desktop client'
 arch=('x86_64')
-url='https://github.com/MetrolistGroup/Metrolist'
+url='https://github.com/chisefrk/musikita'
 license=('GPL-3.0-only')
 depends=('alsa-lib' 'dbus' 'fontconfig' 'gtk3' 'hicolor-icon-theme' 'libglvnd' 'libsecret' 'libxi' 'libxrender' 'libxtst' 'webkit2gtk-4.1')
 makedepends=('git' 'jdk21-openjdk>=21.0.13.1' 'jdk25-temurin>=25.0.5.1')
-provides=('metrolist')
-conflicts=('metrolist')
+provides=('noctone')
+conflicts=('noctone')
 options=('!strip' '!debug')
 _project_dir="$startdir/.."
 if [[ -f "$_project_dir/settings.gradle.kts" && -x "$_project_dir/gradlew" ]]; then
-  source=('metrolist.desktop')
-  sha256sums=('1c1b9dedc07ec7ed0efc27f524c21e35727b934791772296bff8f7a4461cbef0')
+  source=('noctone.desktop')
+  sha256sums=('7d45bc2cf65395d5dd253d980225afbfc9661541707faabf0484e4f783ba9c0e')
 else
-  source=("metrolist::git+https://github.com/MetrolistGroup/Metrolist.git#branch=main"
-          'metrolist.desktop')
+  source=("noctone::git+https://github.com/chisefrk/musikita.git#branch=main"
+          'noctone.desktop')
   sha256sums=('SKIP'
-              '1c1b9dedc07ec7ed0efc27f524c21e35727b934791772296bff8f7a4461cbef0')
+              '7d45bc2cf65395d5dd253d980225afbfc9661541707faabf0484e4f783ba9c0e')
 fi
 
 _source_dir() {
   if [[ -f "$_project_dir/settings.gradle.kts" && -x "$_project_dir/gradlew" ]]; then
     printf '%s\n' "$_project_dir"
   else
-    printf '%s\n' "$srcdir/metrolist"
+    printf '%s\n' "$srcdir/noctone"
   fi
 }
 
@@ -49,11 +49,11 @@ build() {
 
 package() {
   cd "$(_source_dir)"
-  local appdir='desktopApp/build/compose/binaries/main-release/app/Metrolist'
-  install -d "$pkgdir/opt/metrolist" "$pkgdir/usr/bin" "$pkgdir/usr/share/applications" "$pkgdir/usr/share/icons/hicolor/512x512/apps"
-  cp -a "$appdir/." "$pkgdir/opt/metrolist/"
-  ln -s /opt/metrolist/bin/Metrolist "$pkgdir/usr/bin/metrolist"
+  local appdir='desktopApp/build/compose/binaries/main-release/app/Noctone'
+  install -d "$pkgdir/opt/noctone" "$pkgdir/usr/bin" "$pkgdir/usr/share/applications" "$pkgdir/usr/share/icons/hicolor/512x512/apps"
+  cp -a "$appdir/." "$pkgdir/opt/noctone/"
+  ln -s /opt/noctone/bin/Noctone "$pkgdir/usr/bin/noctone"
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
-  install -Dm644 desktopApp/src/desktopMain/resources/logo.png "$pkgdir/usr/share/icons/hicolor/512x512/apps/metrolist.png"
-  install -Dm644 "$srcdir/metrolist.desktop" "$pkgdir/usr/share/applications/Metrolist.desktop"
+  install -Dm644 desktopApp/src/desktopMain/resources/logo.png "$pkgdir/usr/share/icons/hicolor/512x512/apps/noctone.png"
+  install -Dm644 "$srcdir/noctone.desktop" "$pkgdir/usr/share/applications/Noctone.desktop"
 }

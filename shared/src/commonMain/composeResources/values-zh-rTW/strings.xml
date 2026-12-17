@@ -238,10 +238,10 @@
     <string name="open_github_profile">開啟GitHub個人資料</string>
     <string name="sponsor_developer">贊助開發者</string>
     <string name="credits_license_name">授權</string>
-    <string name="credits_license_desc">Metrolist 依據 GPL-3.0 授權</string>
+    <string name="credits_license_desc">Noctone 以 Metrolist 為基礎，依據 GPL-3.0 授權</string>
     <string name="devmode_already_active" translatable="true">開發模式已啟用</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">用 Noctone 收聽</string>
+    <string name="discord_listen_to_noctone">用 Noctone 收聽</string>
     <string name="discord_login_description">連結您的 Discord 帳戶</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">狀態</string>
@@ -385,7 +385,7 @@
     <string name="available_devices">可用裝置</string>
     <string name="no_device_connected">尚未連線任何裝置</string>
     <string name="no_device_found">找不到裝置</string>
-    <string name="no_compatible_devices">找不到相容 Google Cast、FCast、DLNA 或 Metrolist 的裝置。</string>
+    <string name="no_compatible_devices">找不到相容 Google Cast、FCast、DLNA 或 Noctone 的裝置。</string>
     <string name="show_player_cast_button">顯示投放按鈕</string>
     <string name="show_player_video_button">顯示音訊/影片切換器</string>
     <string name="onboarding_language_lyrics_description">選擇應用程式語言和歌詞的顯示方式。</string>
@@ -1457,7 +1457,7 @@
     <string name="android_auto_driving_playlists">行車播放清單</string>
     <string name="page_load_failed_with_error">無法載入頁面：%1$s</string>
     <string name="song_already_in_playlist">%1$s 已在此播放清單中。</string>
-    <string name="tray_quit_metrolist">退出 Noctone</string>
+    <string name="tray_quit_noctone">退出 Noctone</string>
     <string name="artwork">封面</string>
     <string name="device_connect_pair_same_account_message">%1$s 使用同一帳戶。核准此裝置嗎？</string>
     <string name="tv_sign_in_warning">使用遙控器操作 Google 登入頁面可能不太方便。如果方向鍵無法移到某個欄位，請接上鍵盤或滑鼠。</string>
@@ -1465,7 +1465,7 @@
     <string name="artist_monthly_audience">每月聽眾人數</string>
     <string name="playback_error_unknown">未知播放錯誤。</string>
     <string name="lyrics_romanization_larger_text_description">選擇在歌詞和羅馬拼音同時顯示時，哪個顯示得更大。</string>
-    <string name="equalizer_usage_warning">Metrolist 團隊對您使用 MetroEQ 的行為不承擔任何責任。</string>
+    <string name="equalizer_usage_warning">Noctone 團隊對您使用 MetroEQ 的行為不承擔任何責任。</string>
     <string name="duplicate_song">重複歌曲</string>
     <string name="no_track_playing">未播放</string>
     <string name="no_shortcuts_matching">找不到符合「%1$s」的快速鍵</string>
@@ -1488,7 +1488,7 @@
     <string name="ai_test_connection">測試連線</string>
     <string name="listen_together_log_server_error">伺服器錯誤</string>
     <string name="clearing_signin_session">正在清除未完成的登入工作階段…</string>
-    <string name="menu_about_metrolist">關於 Noctone</string>
+    <string name="menu_about_noctone">關於 Noctone</string>
     <string name="about_play_favorite_song">要播放對方最喜歡的歌嗎？</string>
     <string name="download_not_found">未找到下載內容</string>
     <string name="playback_error_unable_to_play_link">無法播放要求的連結。</string>
@@ -2280,7 +2280,7 @@
     </plurals>
     <string name="duration_three_units">%1$s,%2$s,%3$s</string>
     <string name="switch_to_video">切換到影片</string>
-    <string name="matugen_colors_description">使用已寫入 ~/.config/metrolist/matugen.properties 的 Matugen 背景調色板</string>
+    <string name="matugen_colors_description">使用已寫入 ~/.config/noctone/matugen.properties 的 Matugen 背景調色板</string>
     <string name="duration_two_units">%1$s,%2$s</string>
     <string name="matugen_colors">Matugen 色彩</string>
     <string name="text_color">文字顏色</string>
@@ -2442,11 +2442,11 @@
     <string name="discord_activity_watching">正在看</string>
     <string name="enable_landscape_scaling_desc">在橫向模式下縮放介面以適應更大的螢幕</string>
     <string name="classic_recommendations">經典歌曲推薦</string>
-    <string name="classic_recommendations_desc">根據您的聆聽記錄建立「歌曲快選」，然後像 Metrolist 13 一樣依序播放 YouTube 為您推薦的下一首歌曲</string>
-    <string name="classic_recommendations_desc_desktop">像 Metrolist 13 一樣依序播放 YouTube 為您推薦的下一首歌曲</string>
+    <string name="classic_recommendations_desc">根據您的聆聽記錄建立「歌曲快選」，然後像經典版 13 一樣依序播放 YouTube 為您推薦的下一首歌曲</string>
+    <string name="classic_recommendations_desc_desktop">像經典版 13 一樣依序播放 YouTube 為您推薦的下一首歌曲</string>
     <string name="clearing_search_history">正在清除搜尋記錄…</string>
     <string name="support_prompt_title">喜歡這個 App 嗎？</string>
-    <string name="support_prompt_message">贊助開發人員，支持 Metrolist 的開發。輕觸任一位開發人員即可開啟其贊助頁面。</string>
+    <string name="support_prompt_message">贊助開發人員，支持 Noctone 的開發。輕觸任一位開發人員即可開啟其贊助頁面。</string>
     <string name="support_prompt_never_show">不要再顯示</string>
     <string name="devtools_playback_log_title">應用程式事件紀錄</string>
     <string name="devtools_playback_log_count">%1$d 項事件已擷取</string>

@@ -10,7 +10,7 @@ internal fun desktopRestartCommand(): List<String> {
     return desktopRestartCommand(
         appImage = System.getenv("APPIMAGE"),
         jpackagePath = System.getProperty("jpackage.app-path"),
-        linuxLauncher = System.getenv("METROLIST_DESKTOP_LAUNCHER"),
+        linuxLauncher = System.getenv("NOCTONE_DESKTOP_LAUNCHER"),
         command = info.command().orElse(null),
         processArguments = info.arguments().orElse(null)?.toList(),
         jvmArguments = ManagementFactory.getRuntimeMXBean().inputArguments,

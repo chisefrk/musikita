@@ -23,16 +23,45 @@ import platform.Foundation.NSUserDomainMask
 import platform.Foundation.timeIntervalSince1970
 
 private const val AUTOMATIC_BACKUP_SETTINGS_CHANGED = "com.metrolist.automaticBackupSettingsChanged"
-private const val BACKUP_FILENAME_PREFIX = "metrolist-backup"
+private const val BACKUP_FILENAME_PREFIX = "noctone-backup"
 private const val MAX_RETAINED_BACKUPS = 10
 private var activeAutomaticBackup: Job? = null
 
-private fun automaticBackupDirectory(): String? =
-    (NSFileManager.defaultManager.URLsForDirectory(NSDocumentDirectory, NSUserDomainMask).firstOrNull() as? NSURL)
-        ?.path
-        ?.plus("/Metrolist/Automatic Backups")
+private fun documentsDirectory(): String? =
+    (NSFileManager.defaultManager.URLsForDirectory(NSDocumentDirectory, NSUserDomainMask).firstOrNull() as? NSURL)?.path
+
+private fun automaticBackupDirectory(): String? = documentsDirectory()?.plus("/Noctone/Automatic Backups")
+
+/** Pre-rename backup folder; read for migration so old backups are never orphaned. */
+private fun legacyAutomaticBackupDirectory(): String? = documentsDirectory()?.plus("/Metrolist/Automatic Backups")
+
+/**
+ * Moves backups from the legacy Metrolist folder into the Noctone folder.
+ * Best-effort: a failed move leaves the file in place and never blocks a backup.
+ */
+private fun migrateLegacyAutomaticBackups() {
+    val fileManager = NSFileManager.defaultManager
+    val legacyDirectory = legacyAutomaticBackupDirectory() ?: return
+    val directory = automaticBackupDirectory() ?: return
+    val entries =
+        fileManager.contentsOfDirectoryAtPath(legacyDirectory, error = null).orEmpty().filterIsInstance<String>()
+    if (entries.isEmpty()) return
+    fileManager.createDirectoryAtPath(directory, withIntermediateDirectories = true, attributes = null, error = null)
+    entries
+        .filter { it.endsWith(".zip") }
+        .forEach { filename ->
+            val destination = "$directory/$filename"
+            if (!fileManager.fileExistsAtPath(destination)) {
+                fileManager.moveItemAtPath("$legacyDirectory/$filename", destination, error = null)
+            }
+        }
+    if (fileManager.contentsOfDirectoryAtPath(legacyDirectory, error = null).orEmpty().isEmpty()) {
+        fileManager.removeItemAtPath(legacyDirectory, error = null)
+    }
+}
 
 fun iosAutomaticBackupNeedsCleanup(): Boolean {
+    migrateLegacyAutomaticBackups()
     val directory = automaticBackupDirectory() ?: return false
     val entries =
         NSFileManager.defaultManager
@@ -65,6 +94,7 @@ fun createIosAutomaticBackup(completion: (Boolean) -> Unit) {
                     return@launch
                 }
                 val fileManager = NSFileManager.defaultManager
+                migrateLegacyAutomaticBackups()
                 val backupDirectory = automaticBackupDirectory()
                 val destination = backupDirectory?.plus("/${defaultBackupFilename(BACKUP_FILENAME_PREFIX)}.zip")
                 val succeeded =

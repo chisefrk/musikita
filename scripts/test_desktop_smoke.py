@@ -203,7 +203,7 @@ while True:
     def test_macos_launches_app_and_zip_with_executable_modes(self):
         with tempfile.TemporaryDirectory() as directory:
             work = Path(directory)
-            app = work / 'Metrolist.app'
+            app = work / 'Noctone.app'
             launcher = app / 'Contents/MacOS/Metrolist'
             launcher.parent.mkdir(parents=True)
             launcher.write_bytes(b'launcher')
@@ -213,9 +213,9 @@ while True:
                     self.assertEqual(command, [str(launcher)])
                 package = work / 'native.zip'
                 with zipfile.ZipFile(package, 'w') as archive:
-                    archive.write(launcher, 'Metrolist.app/Contents/MacOS/Metrolist')
+                    archive.write(launcher, 'Noctone.app/Contents/MacOS/Metrolist')
                 with smoke.packaged_command(package, work, 'darwin', None) as command:
-                    extracted = work / 'app/Metrolist.app/Contents/MacOS/Metrolist'
+                    extracted = work / 'app/Noctone.app/Contents/MacOS/Metrolist'
                     self.assertEqual(command, [str(extracted)])
                     self.assertEqual(extracted.read_bytes(), b'launcher')
                     self.assertEqual(extracted.stat().st_mode & 0o777, 0o755)
@@ -228,7 +228,7 @@ while True:
                 with patch.object(smoke.subprocess, "run") as run:
                     try:
                         with smoke.packaged_command(work / "final.dmg", work, "darwin", None) as command:
-                            self.assertEqual([str(work / "dmg/Metrolist.app/Contents/MacOS/Metrolist")], command)
+                            self.assertEqual([str(work / "dmg/Noctone.app/Contents/MacOS/Metrolist")], command)
                             if failure:
                                 raise RuntimeError("launch failed")
                     except RuntimeError:

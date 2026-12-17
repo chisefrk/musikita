@@ -55,7 +55,7 @@ class DeviceDiscoveryIpv6InteropTest {
             peer.registerService(
                 ServiceInfo.create(
                     type,
-                    "metrolist-ipv6-only-${UUID.randomUUID()}",
+                    "noctone-ipv6-only-${UUID.randomUUID()}",
                     40_001,
                     0,
                     0,

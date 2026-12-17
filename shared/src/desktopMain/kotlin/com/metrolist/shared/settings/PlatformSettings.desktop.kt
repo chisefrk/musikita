@@ -47,7 +47,7 @@ import javax.crypto.spec.GCMParameterSpec
 import javax.crypto.spec.SecretKeySpec
 import com.russhwolf.settings.Settings as MultiplatformSettings
 
-private const val APP_DIR_NAME = "metrolist"
+private const val APP_DIR_NAME = "noctone"
 private const val SETTINGS_FILE_NAME = "settings.properties"
 private const val SECRETS_FILE_NAME = "secrets.properties"
 private const val WINDOWS_SECRET_ENTROPY = "MetrolistDesktopSecretsV1"
@@ -576,8 +576,8 @@ private fun migrateLegacyPreferences(
     val legacyNodes =
         listOf(
             root,
-            root.node("/com/metrolist/composeApp/state"),
-            root.node("/com/metrolist/desktop/state"),
+            root.node("/com/noctone/composeApp/state"),
+            root.node("/com/noctone/desktop/state"),
         )
     val legacySecretAliases =
         mapOf(
@@ -713,7 +713,7 @@ internal class UnavailableSecretStore(
                 runCatching { MacOsKeychainSecretStore(legacyFile) }
                     .getOrElse {
                         throw IllegalStateException(
-                            "Metrolist could not persist credentials while macOS Keychain is unavailable",
+                            "Noctone could not persist credentials while macOS Keychain is unavailable",
                             it,
                         )
                     }
@@ -723,7 +723,7 @@ internal class UnavailableSecretStore(
         }
         ensureFileExists(legacyFile)
         restrictToOwner(legacyFile, false)
-        atomicStore(legacyFile, properties, "Metrolist desktop secrets")
+        atomicStore(legacyFile, properties, "Noctone desktop secrets")
         restrictToOwner(legacyFile, false)
     }
 
@@ -798,7 +798,7 @@ internal class LinuxSecretServiceStore(
             recording.change()
             if (changes == pending) return
             try {
-                atomicStore(legacyFile, changes, "Metrolist pending desktop secrets")
+                atomicStore(legacyFile, changes, "Noctone pending desktop secrets")
             } catch (error: Exception) {
                 credentialWarning("Credential save to pending file failed type=${error.javaClass.simpleName}")
                 throw error
@@ -821,7 +821,7 @@ internal class LinuxSecretServiceStore(
                 val tool =
                     secretToolPath ?: findSecretTool() ?: run {
                         credentialWarning(
-                            "Metrolist cannot read the Linux keyring: install secret-tool; recovery will retry automatically",
+                            "Noctone cannot read the Linux keyring: install secret-tool; recovery will retry automatically",
                         )
                         return false
                     }
@@ -834,7 +834,7 @@ internal class LinuxSecretServiceStore(
                             if (pending.isNotEmpty()) {
                                 operation = "save"
                                 val journal = (pending.clone() as Properties).apply { putAll(recovered) }
-                                atomicStore(legacyFile, journal, "Metrolist pending desktop secrets")
+                                atomicStore(legacyFile, journal, "Noctone pending desktop secrets")
                                 pending = journal
                             }
                             properties.clear()
@@ -850,10 +850,10 @@ internal class LinuxSecretServiceStore(
                                     .apply {
                                         putAll(recovered)
                                         if (isEmpty()) setProperty(CLEAR_KEY, "true")
-                                    }.store(output, "Metrolist desktop secrets")
+                                    }.store(output, "Noctone desktop secrets")
                                 output.toString(StandardCharsets.UTF_8)
                             }
-                        val result = runCommand(listOf(tool, "store", "--label=Metrolist Desktop Secrets") + attributes, payload)
+                        val result = runCommand(listOf(tool, "store", "--label=Noctone Desktop Secrets") + attributes, payload)
                         if (result.exit != 0) credentialWarning("Credential keyring save failed exit=${result.exit}")
                         check(result.exit == 0) { "Secret Service write failed (${result.exit})" }
                         operation = "verify"
@@ -1100,7 +1100,7 @@ internal class MacOsKeychainSecretStore(
     override fun flush() {
         val payload =
             ByteArrayOutputStream().use { output ->
-                properties.store(output, "Metrolist desktop secrets")
+                properties.store(output, "Noctone desktop secrets")
                 output.toString(StandardCharsets.UTF_8)
             }
         atomicWrite(file, encrypt(payload.toByteArray(StandardCharsets.UTF_8)))
@@ -1231,7 +1231,7 @@ internal class WindowsEncryptedSecretStore(
     override fun flush() {
         val payload =
             ByteArrayOutputStream().use { output ->
-                properties.store(output, "Metrolist desktop secrets")
+                properties.store(output, "Noctone desktop secrets")
                 output.toByteArray()
             }
         atomicWrite(file, encrypt(payload))
@@ -1478,7 +1478,7 @@ private fun atomicWrite(
             try {
                 replace(staged, file.toPath())
             } catch (e: AccessDeniedException) {
-                System.err.println("Metrolist desktop settings replacement deferred: ${e.message}")
+                System.err.println("Noctone desktop settings replacement deferred: ${e.message}")
             }
         } else {
             Files.deleteIfExists(pendingFile(file).toPath())

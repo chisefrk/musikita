@@ -129,12 +129,18 @@ internal fun HeaderPlaybackButtons(
                             .height(buttonHeight)
                             .tvFocusHighlight(shapes.shape)
                     val buttonShapes = ButtonDefaults.shapes(shape = shapes.shape, pressedShape = shapes.pressedShape)
+                    val isPlayButton = index == if (playFirst) 0 else 1
                     val content: @Composable RowScope.() -> Unit = {
-                        Icon(icons[index], null, Modifier.size(20.dp))
+                        Icon(
+                            icons[index],
+                            null,
+                            Modifier.size(20.dp),
+                            // Lime stays an accent: the play glyph carries it, not the whole surface.
+                            tint = if (isPlayButton && enabled) NoctoneClay.Accent else Color.Unspecified,
+                        )
                         Spacer(Modifier.width(8.dp))
                         Text(label, maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis)
                     }
-                    val isPlayButton = index == if (playFirst) 0 else 1
                     if (tonalShuffle && !isPlayButton) {
                         FilledTonalButton(
                             onClick = callbacks[index],
@@ -158,14 +164,14 @@ internal fun HeaderPlaybackButtons(
                             modifier =
                                 buttonModifier.noctoneClay(
                                     shapes.shape,
-                                    if (isPlayButton && enabled) NoctoneClayVariant.LIME else NoctoneClayVariant.SOFT,
+                                    if (isPlayButton && enabled) NoctoneClayVariant.MOONLIGHT else NoctoneClayVariant.SOFT,
                                     elevation = 4.dp,
                                 ),
                             shapes = buttonShapes,
                             colors =
                                 ButtonDefaults.buttonColors(
                                     containerColor = Color.Transparent,
-                                    contentColor = if (isPlayButton) NoctoneClay.OnLime else MaterialTheme.colorScheme.onSurface,
+                                    contentColor = if (isPlayButton) NoctoneClay.Midnight else MaterialTheme.colorScheme.onSurface,
                                     disabledContainerColor = Color.Transparent,
                                 ),
                             contentPadding = PaddingValues(horizontal = 12.dp),

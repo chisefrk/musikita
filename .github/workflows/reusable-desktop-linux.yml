@@ -107,7 +107,7 @@ jobs:
           LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
           LYPRIO_BASE_URL: ${{ secrets.LYPRIO_BASE_URL }}
           LYPRIO_HMAC_KEY: ${{ secrets.LYPRIO_HMAC_KEY }}
-        run: ./scripts/build_appimage.sh -Pmetrolist.verifyPackaging=${{ inputs.run-verification }}
+        run: ./scripts/build_appimage.sh -Pnoctone.verifyPackaging=${{ inputs.run-verification }}
 
       - name: Upload desktop Sentry source context
         if: inputs.upload-sentry
@@ -125,7 +125,7 @@ jobs:
           while IFS='=' read -r key value; do
             if [[ "$key" == "appVersion" ]]; then version="$value"; break; fi
           done < gradle.properties
-          source="dist/Metrolist.AppImage"
+          source="dist/Noctone.AppImage"
           test -x "$source" || { echo "Linux AppImage was not produced or is not executable" >&2; exit 1; }
           description="$(file -b "$source")"
           case "${{ matrix.arch }}" in
@@ -133,7 +133,7 @@ jobs:
             arm64) grep -Eiq 'aarch64|ARM64' <<< "$description" || { echo "Expected aarch64 AppImage, got: $description" >&2; exit 1; } ;;
             *) echo "Unsupported Linux artifact architecture: ${{ matrix.arch }}" >&2; exit 1 ;;
           esac
-          output="dist/metrolist-desktop-linux-${{ matrix.arch }}-${version}.AppImage"
+          output="dist/noctone-desktop-linux-${{ matrix.arch }}-${version}.AppImage"
           mv "$source" "$output"
           echo "path=$output" >> "$GITHUB_OUTPUT"
 

@@ -219,7 +219,7 @@
     <string name="available_devices">கிடைக்கும் சாதனங்கள்</string>
     <string name="no_device_connected">சாதனம் எதுவும் இணைக்கப்படவில்லை</string>
     <string name="no_device_found">சாதனம் எதுவும் கண்டறியப்படவில்லை</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA அல்லது Metrolist உடன் இணக்கமான சாதனம் எதுவும் கண்டறியப்படவில்லை.</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA அல்லது Noctone உடன் இணக்கமான சாதனம் எதுவும் கண்டறியப்படவில்லை.</string>
     <string name="show_player_cast_button">திரையிடும் பொத்தான்</string>
     <string name="show_player_video_button">ஒலி/வீடியோ தேர்வி</string>
     <string name="onboarding_language_lyrics_description">செயலியின் மொழியையும் பாடல் வரிகளைக் காட்டும் முறையையும் தேர்ந்தெடுக்கவும்.</string>
@@ -1296,7 +1296,7 @@
     <string name="page_load_failed_with_error">பக்கத்தை ஏற்ற முடியவில்லை: %1$s</string>
     <string name="discord_error_denied">Discord அங்கீகாரத்தை மறுத்தது.</string>
     <string name="song_already_in_playlist">இந்தப் பாடல் பட்டியலில் %1$s ஏற்கெனவே உள்ளது.</string>
-    <string name="tray_quit_metrolist">Noctone இலிருந்து வெளியேறு</string>
+    <string name="tray_quit_noctone">Noctone இலிருந்து வெளியேறு</string>
     <string name="appearance_mini_player">சிறு இசைப்பான்</string>
     <string name="artwork">அட்டைப்படம்</string>
     <string name="device_connect_pair_same_account_message">%1$s அதே கணக்கைப் பயன்படுத்துகிறது. இந்தச் சாதனத்தை அனுமதிக்கவா?</string>
@@ -1305,7 +1305,7 @@
     <string name="artist_monthly_audience">மாதாந்திர நேயர்கள்</string>
     <string name="playback_error_unknown">தெரியாத இயக்கப் பிழை.</string>
     <string name="lyrics_romanization_larger_text_description">இரண்டையும் காட்டும்போது பாடல் வரிகளா இலத்தீன் எழுத்துமாற்றமா எது பெரிதாகத் தெரிய வேண்டும் எனத் தேர்ந்தெடுக்கவும்.</string>
-    <string name="equalizer_usage_warning">நீங்கள் MetroEQ பயன்படுத்துவதற்கு Metrolist குழு எந்தப் பொறுப்பும் ஏற்காது.</string>
+    <string name="equalizer_usage_warning">நீங்கள் MetroEQ பயன்படுத்துவதற்கு Noctone குழு எந்தப் பொறுப்பும் ஏற்காது.</string>
     <string name="settings_room_blocks_summary">உங்கள் அறைகளில் சேர நீங்கள் தடுத்தவர்கள்</string>
     <string name="duplicate_song">நகல் பாடல்</string>
     <string name="no_track_playing">இயங்கவில்லை</string>
@@ -1327,7 +1327,7 @@
     <string name="ai_test_connection">இணைப்பைச் சோதி</string>
     <string name="listen_together_log_server_error">சேவையகப் பிழை</string>
     <string name="clearing_signin_session">முடியாத உள்நுழைவு அமர்வு அழிக்கப்படுகிறது…</string>
-    <string name="menu_about_metrolist">Noctone பற்றி</string>
+    <string name="menu_about_noctone">Noctone பற்றி</string>
     <string name="song_cache_location_internal_desc">செயலியின் சேமிப்பிடத்தில் மறைந்திருக்கும்</string>
     <string name="about_play_favorite_song">அவர்களுக்குப் பிடித்த பாடலை இயக்க விரும்புகிறீர்களா?</string>
     <string name="download_not_found">பதிவிறக்கம் கிடைக்கவில்லை</string>
@@ -1421,7 +1421,7 @@
     <string name="import_paste_apple_music_link">Apple Music இணைப்பை ஒட்டு</string>
     <string name="select_all">அனைத்தையும் தேர்ந்தெடு</string>
     <string name="restore_stage_reading_backup">காப்புப்பிரதிக் கோப்பைப் படித்தல்</string>
-    <string name="discord_listen_to_metrolist">Noctone இல் கேளுங்கள்</string>
+    <string name="discord_listen_to_noctone">Noctone இல் கேளுங்கள்</string>
     <string name="delete_all_recent_searches_question">சமீபத்திய தேடல்கள் அனைத்தையும் நீக்கவா?</string>
     <string name="listen_together_custom_server_name">தனிப்பயன் சேவையகம்</string>
     <string name="device_connect_offline">இணையமில்லை</string>
@@ -2248,7 +2248,7 @@
     <string name="duration">கால அளவு</string>
     <string name="settings_log_directory_summary">சேமித்த பதிவுக் கோப்புகளைக் கோப்பு மேலாளரில் உலாவு</string>
     <string name="token_login_sensitive_warning_generic">டோக்கனை யாருடனும் பகிர வேண்டாம்.</string>
-    <string name="credits_license_desc">Metrolist GPL-3.0 உரிமத்தின் கீழ் வழங்கப்படுகிறது</string>
+    <string name="credits_license_desc">Noctone, Metrolist ஐ அடிப்படையாகக் கொண்டது மற்றும் GPL-3.0 உரிமத்தின் கீழ் வெளியிடப்பட்டுள்ளது</string>
     <string name="update_pending">புதுப்பிப்பு நிலுவையில் உள்ளது</string>
     <string name="token_login_title">உள்நுழைவு டோக்கன்</string>
     <string name="metroeq_preset_rock">ராக்</string>
@@ -2348,7 +2348,7 @@
     <string name="search_episodes">அத்தியாயங்களைத் தேடு</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">வீடியோவுக்கு மாறு</string>
-    <string name="matugen_colors_description">~/.config/metrolist/matugen.properties இல் Matugen சேமிக்கும் பின்னணிப் பட வண்ணங்களைப் பயன்படுத்து</string>
+    <string name="matugen_colors_description">~/.config/noctone/matugen.properties இல் Matugen சேமிக்கும் பின்னணிப் பட வண்ணங்களைப் பயன்படுத்து</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen வண்ணங்கள்</string>
     <string name="charts">தரவரிசைகள்</string>
@@ -2403,13 +2403,13 @@
         <item quantity="other">%1$d பாடல்கள் · %2$s</item>
     </plurals>
     <string name="classic_recommendations">பழைய பரிந்துரை முறை</string>
-    <string name="classic_recommendations_desc">Metrolist 13 போல, நீங்கள் கேட்ட வரலாற்றிலிருந்து விரைவான தேர்வுகளை உருவாக்கி, YouTube உங்களுக்காகத் தேர்ந்தெடுத்த அடுத்த பாடல்களை வரிசையாக இயக்கு</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13 போல, YouTube உங்களுக்காகத் தேர்ந்தெடுத்த அடுத்த பாடல்களை வரிசையாக இயக்கு</string>
+    <string name="classic_recommendations_desc">கிளாசிக் பதிப்பு 13 போல, நீங்கள் கேட்ட வரலாற்றிலிருந்து விரைவான தேர்வுகளை உருவாக்கி, YouTube உங்களுக்காகத் தேர்ந்தெடுத்த அடுத்த பாடல்களை வரிசையாக இயக்கு</string>
+    <string name="classic_recommendations_desc_desktop">கிளாசிக் பதிப்பு 13 போல, YouTube உங்களுக்காகத் தேர்ந்தெடுத்த அடுத்த பாடல்களை வரிசையாக இயக்கு</string>
     <string name="clearing_search_history">தேடல் வரலாறு அழிக்கப்படுகிறது…</string>
     <string name="clearing_search_history_progress">தேடல் வரலாறு அழிக்கப்படுகிறது… அகற்றுவதற்காக YouTube Music க்கு அனுப்பிய தேடல்கள்: %1$d</string>
     <string name="credits_desktop_lead">முதன்மை கணினிச் செயலி நிரலாளர்</string>
     <string name="support_prompt_title">செயலி பிடித்திருக்கிறதா?</string>
-    <string name="support_prompt_message">Metrolist நிரலாளர்களுக்கு உதவி செய்து செயலியின் வளர்ச்சிக்கு ஆதரவளியுங்கள். ஒருவரின் உதவிப் பக்கத்தைத் திறக்க அவரது பெயரைத் தட்டவும்.</string>
+    <string name="support_prompt_message">Noctone நிரலாளர்களுக்கு உதவி செய்து செயலியின் வளர்ச்சிக்கு ஆதரவளியுங்கள். ஒருவரின் உதவிப் பக்கத்தைத் திறக்க அவரது பெயரைத் தட்டவும்.</string>
     <string name="support_prompt_never_show">இதை மீண்டும் காட்டாதே</string>
     <string name="discord_activity_sharing_hint">உங்கள் இசை மற்றவர்களுக்குத் தெரியவில்லை என்றால் இந்தக் கணக்கின் Discord அமைப்புகளில் “எனது செயல்பாட்டைப் பகிர்” என்பதைச் சரிபார்க்கவும்.</string>
     <string name="discord_browsing">உலாவுகிறார்</string>

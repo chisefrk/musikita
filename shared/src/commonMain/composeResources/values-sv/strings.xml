@@ -247,10 +247,10 @@
     <string name="open_github_profile">Öppna GitHub-profil</string>
     <string name="sponsor_developer">Stöd utvecklaren</string>
     <string name="credits_license_name">Licens</string>
-    <string name="credits_license_desc">Metrolist är licensierad under GPL-3.0-licensen.</string>
+    <string name="credits_license_desc">Noctone är baserat på Metrolist och licensierat under GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Utvecklarläget är redan aktiverat</string>
     <string name="discord_enable_rich_presence">Aktivera Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Lyssna på Noctone</string>
+    <string name="discord_listen_to_noctone">Lyssna på Noctone</string>
     <string name="discord_login_description">Anslut ditt Discord-konto</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="discord_state">Status</string>
@@ -1288,7 +1288,7 @@
     <string name="menu_miniplayer">Minispelare</string>
     <string name="menu_keyboard_shortcuts">Kortkommandon</string>
     <string name="menu_report_issue">Rapportera ett fel…</string>
-    <string name="menu_about_metrolist">Om Noctone</string>
+    <string name="menu_about_noctone">Om Noctone</string>
     <string name="menu_song">Låt</string>
     <string name="menu_stop">Stoppa</string>
     <string name="menu_shuffle_on">På</string>
@@ -1419,7 +1419,7 @@
     <string name="available_devices">Tillgängliga enheter</string>
     <string name="no_device_connected">Ingen enhet ansluten</string>
     <string name="no_device_found">Ingen enhet hittades</string>
-    <string name="no_compatible_devices">Ingen enhet som är kompatibel med Google Cast, FCast, DLNA eller Metrolist hittades.</string>
+    <string name="no_compatible_devices">Ingen enhet som är kompatibel med Google Cast, FCast, DLNA eller Noctone hittades.</string>
     <string name="show_player_cast_button">Visa cast-knapp</string>
     <string name="show_player_video_button">Visa ljud-/videoväljare</string>
     <string name="onboarding_language_lyrics_description">Välj appens språk och hur låttexter visas.</string>
@@ -2031,12 +2031,12 @@
     <string name="settings_sound">Ljud</string>
     <string name="restore_backup_confirm">Återställ säkerhetskopia?</string>
     <string name="ai_provider_group_services">Översättningstjänster</string>
-    <string name="tray_quit_metrolist">Avsluta Noctone</string>
+    <string name="tray_quit_noctone">Avsluta Noctone</string>
     <string name="device_connect_pair_same_account_message">%1$s använder samma konto. Vill du godkänna enheten?</string>
     <string name="artist_monthly_audience">Lyssnare per månad</string>
     <string name="playback_error_unknown">Okänt uppspelningsfel.</string>
     <string name="lyrics_romanization_larger_text_description">Välj om låttexten eller romaniseringen ska visas större när båda visas.</string>
-    <string name="equalizer_usage_warning">Metrolist-teamet tar inget ansvar för din användning av MetroEQ.</string>
+    <string name="equalizer_usage_warning">Noctone-teamet tar inget ansvar för din användning av MetroEQ.</string>
     <string name="no_track_playing">Inget spelas</string>
     <string name="device_connect_direct_failed">Det gick inte att ansluta eller slutföra parkopplingen. Kontrollera adressen, lyssningsporten, VPN-åtkomsten och godkännandet av parkopplingen och försök igen.</string>
     <string name="shortcuts_navigation_interface">Navigering och gränssnitt</string>
@@ -2497,7 +2497,7 @@
     <string name="search_episodes">Sök avsnitt</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Byt till video</string>
-    <string name="matugen_colors_description">Använd den bakgrundsbildspalett som Matugen skriver till ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Använd den bakgrundsbildspalett som Matugen skriver till ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen-färger</string>
     <string name="recently_played">Nyligen spelade</string>
@@ -2540,12 +2540,12 @@
     <string name="stopping_at_end_of_playlist">Stoppar när spellistan är slut</string>
     <string name="external_activity_unavailable">Ingen tillgänglig app kan utföra åtgärden eller så nekades åtkomst.</string>
     <string name="classic_recommendations">Klassiska rekommendationer</string>
-    <string name="classic_recommendations_desc">Skapa Snabba val utifrån din egen lyssningshistorik och spela upp din personliga YouTube-kö i ordning, som i Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Spela upp din personliga YouTube-kö i ordning, som i Metrolist 13</string>
+    <string name="classic_recommendations_desc">Skapa Snabba val utifrån din egen lyssningshistorik och spela upp din personliga YouTube-kö i ordning, som i den klassiska versionen 13</string>
+    <string name="classic_recommendations_desc_desktop">Spela upp din personliga YouTube-kö i ordning, som i den klassiska versionen 13</string>
     <string name="clearing_search_history">Rensar sökhistoriken…</string>
     <string name="clearing_search_history_progress">Rensar sökhistoriken… %1$d poster har skickats till YouTube Music för borttagning</string>
     <string name="support_prompt_title">Gillar du appen?</string>
-    <string name="support_prompt_message">Hjälp till att finansiera utvecklingen av Metrolist. Tryck på en utvecklare för att öppna sidan där du kan ge ditt stöd.</string>
+    <string name="support_prompt_message">Hjälp till att finansiera utvecklingen av Noctone. Tryck på en utvecklare för att öppna sidan där du kan ge ditt stöd.</string>
     <string name="support_prompt_never_show">Visa aldrig det här igen</string>
     <string name="discord_activity_sharing_hint">Om andra inte ser din musik kan du kontrollera inställningen Dela min aktivitet i Discord-inställningarna för det här kontot.</string>
     <string name="discord_browsing">Bläddrar</string>

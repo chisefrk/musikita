@@ -235,7 +235,7 @@
     <string name="available_devices">מכשירים זמינים</string>
     <string name="no_device_connected">אין מכשיר מחובר</string>
     <string name="no_device_found">לא נמצא מכשיר</string>
-    <string name="no_compatible_devices">לא נמצא מכשיר תואם ל־Google Cast, ל־FCast, ל־DLNA או ל־Metrolist.</string>
+    <string name="no_compatible_devices">לא נמצא מכשיר תואם ל־Google Cast, ל־FCast, ל־DLNA או ל־Noctone.</string>
     <string name="show_player_cast_button">הצגת כפתור העברה</string>
     <string name="show_player_video_button">הצגת בורר שמע ווידאו</string>
     <string name="onboarding_language_lyrics_description">בחירת שפת האפליקציה ואופן הצגת מילות השירים.</string>
@@ -1294,7 +1294,7 @@
     <string name="page_load_failed_with_error">טעינת הדף נכשלה: %1$s</string>
     <string name="discord_error_denied">Discord דחה את בקשת ההרשאה.</string>
     <string name="song_already_in_playlist">%1$s כבר נמצא בפלייליסט הזה.</string>
-    <string name="tray_quit_metrolist">יציאה מ־Noctone</string>
+    <string name="tray_quit_noctone">יציאה מ־Noctone</string>
     <string name="appearance_mini_player">נגן ממוזער</string>
     <string name="artwork">עטיפה</string>
     <string name="device_connect_pair_same_account_message">המכשיר %1$s משתמש באותו חשבון. לאשר את המכשיר הזה?</string>
@@ -1303,7 +1303,7 @@
     <string name="artist_monthly_audience">קהל חודשי</string>
     <string name="playback_error_unknown">שגיאת השמעה לא ידועה.</string>
     <string name="lyrics_romanization_larger_text_description">בחר אם להגדיל את מילות השיר או את התעתיק הלטיני כששניהם מוצגים.</string>
-    <string name="equalizer_usage_warning">צוות Metrolist אינו נושא באחריות לשימוש שלך ב־MetroEQ.</string>
+    <string name="equalizer_usage_warning">צוות Noctone אינו נושא באחריות לשימוש שלך ב־MetroEQ.</string>
     <string name="duplicate_song">שיר כפול</string>
     <string name="no_track_playing">אין השמעה</string>
     <string name="no_shortcuts_matching">אין קיצורי מקשים שתואמים ל־%1$s</string>
@@ -1322,7 +1322,7 @@
     <string name="ai_test_connection">בדיקת החיבור</string>
     <string name="listen_together_log_server_error">שגיאת שרת</string>
     <string name="clearing_signin_session">מנקה את נתוני ההתחברות שלא הושלמה…</string>
-    <string name="menu_about_metrolist">מידע על Noctone</string>
+    <string name="menu_about_noctone">מידע על Noctone</string>
     <string name="song_cache_location_internal_desc">מוסתר באחסון האפליקציה</string>
     <string name="about_play_favorite_song">לנגן את השיר המועדף עליהם?</string>
     <string name="download_not_found">ההורדה לא נמצאה</string>
@@ -1406,7 +1406,7 @@
     <string name="import_paste_apple_music_link">הדבק קישור מ־Apple Music</string>
     <string name="select_all">בחר הכול</string>
     <string name="restore_stage_reading_backup">קריאת קובץ הגיבוי</string>
-    <string name="discord_listen_to_metrolist">האזנה ל־Noctone</string>
+    <string name="discord_listen_to_noctone">האזנה ל־Noctone</string>
     <string name="delete_all_recent_searches_question">למחוק את כל החיפושים האחרונים?</string>
     <string name="listen_together_custom_server_name">שרת מותאם אישית</string>
     <string name="device_connect_offline">לא מקוון</string>
@@ -2143,7 +2143,7 @@
     <string name="shortcuts_music_video">קליפ</string>
     <string name="duration">משך</string>
     <string name="token_login_sensitive_warning_generic">אסור לשתף את האסימון.</string>
-    <string name="credits_license_desc">Metrolist מופצת ברישיון GPL-3.0</string>
+    <string name="credits_license_desc">Noctone מבוסס על Metrolist ומופץ ברישיון GPL-3.0</string>
     <string name="update_pending">עדכון בהמתנה</string>
     <string name="token_login_title">אסימון התחברות</string>
     <string name="metroeq_preset_rock">רוק</string>
@@ -2238,7 +2238,7 @@
     <string name="search_episodes">חיפוש פרקים</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">מעבר לווידאו</string>
-    <string name="matugen_colors_description">שימוש בלוח הצבעים של הטפט ש־Matugen כותב לקובץ ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">שימוש בלוח הצבעים של הטפט ש־Matugen כותב לקובץ ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">צבעי Matugen</string>
     <string name="skip_silence_instant">דילוג מיידי על שקט</string>
@@ -2417,13 +2417,13 @@
         <item quantity="other">%1$d רצועות · %2$s</item>
     </plurals>
     <string name="classic_recommendations">המלצות קלאסיות</string>
-    <string name="classic_recommendations_desc">יצירת בחירות מהירות לפי היסטוריית ההאזנה שלך והשמעת השירים הבאים בתור האישי שלך ב־YouTube לפי הסדר, כמו ב־Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">השמעת השירים הבאים בתור האישי שלך ב־YouTube לפי הסדר, כמו ב־Metrolist 13</string>
+    <string name="classic_recommendations_desc">יצירת בחירות מהירות לפי היסטוריית ההאזנה שלך והשמעת השירים הבאים בתור האישי שלך ב־YouTube לפי הסדר, כמו בגרסה הקלאסית 13</string>
+    <string name="classic_recommendations_desc_desktop">השמעת השירים הבאים בתור האישי שלך ב־YouTube לפי הסדר, כמו בגרסה הקלאסית 13</string>
     <string name="clearing_search_history">מנקה את היסטוריית החיפוש…</string>
     <string name="clearing_search_history_progress">מנקה את היסטוריית החיפוש… %1$d חיפושים נשלחו להסרה ב־YouTube Music</string>
     <string name="credits_desktop_lead">מפתח ראשי לגרסת המחשב</string>
     <string name="support_prompt_title">נהנה מהאפליקציה?</string>
-    <string name="support_prompt_message">אפשר לתמוך בפיתוח של Metrolist באמצעות תמיכה במפתחים שלה. הקש על שם כדי לפתוח את דף התמיכה של אותו אדם.</string>
+    <string name="support_prompt_message">אפשר לתמוך בפיתוח של Noctone באמצעות תמיכה במפתחים שלה. הקש על שם כדי לפתוח את דף התמיכה של אותו אדם.</string>
     <string name="support_prompt_never_show">אל תציג זאת שוב</string>
     <string name="discord_activity_sharing_hint">אם אחרים לא רואים את המוזיקה שלך, בדוק את האפשרות “שיתוף הפעילות שלי” בהגדרות Discord של החשבון הזה.</string>
     <string name="discord_browsing">בעיון</string>

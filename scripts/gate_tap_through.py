@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tap through Musikita onboarding on an emulator and screenshot each stage.
+"""Tap through Noctone onboarding on an emulator and screenshot each stage.
 
 Reads uiautomator dumps, taps clickable nodes by visible text/content-desc,
 and saves a screenshot after every tap. Best-effort: any failure is logged
@@ -126,6 +126,49 @@ def back():
 def swipe_up():
     sh("adb", "shell", "input", "swipe", "540", "1800", "540", "700", "300")
     time.sleep(2)
+
+
+def find_mini_player(root):
+    """Tap center of the mini-player bar: the widest clickable node in the
+    bottom band that carries track text. Returns None when absent."""
+    best = None
+    for el in root.iter("node"):
+        a = el.attrib
+        if a.get("clickable") != "true":
+            continue
+        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", a.get("bounds") or "")
+        if not m:
+            continue
+        x1, y1, x2, y2 = map(int, m.groups())
+        # Mini-player sits above the bottom navigation, roughly y 1850-2250
+        # on the 1080x2400 gate emulator, and spans most of the width.
+        if x2 - x1 > 700 and 1800 < y1 < 2300 and y2 - y1 < 260:
+            if best is None or (x2 - x1) > best[1]:
+                best = (((x1 + x2) // 2, (y1 + y2) // 2), x2 - x1)
+    return best[0] if best else None
+
+
+def player_is_open(root):
+    """Full player surface: transport controls plus a seek bar are visible."""
+    if root is None:
+        return False
+    lab = labels_of(root)
+    has_transport = any(w in lab for w in ("berikutnya", "next", "sebelumnya", "previous"))
+    has_seek = any(
+        "seekbar" in (el.attrib.get("class") or "").lower()
+        or "progress" in (el.attrib.get("content-desc") or "").lower()
+        for el in root.iter("node")
+    )
+    return has_transport and has_seek
+
+
+def media_session_dump():
+    """Honest playback evidence when the shade shows no media controls."""
+    out = sh("adb", "shell", "dumpsys", "media_session")
+    with open("shots/media-session-dump.txt", "w") as f:
+        f.write(out.stdout or "")
+    print("media session dump: shots/media-session-dump.txt")
+    return out.stdout or ""
 
 
 def labels_of(root):
@@ -397,25 +440,51 @@ def main():
             if c:
                 tap(c, label)
                 time.sleep(12)
-            shot(f"{step:02d}-player-attempt.png")
+            shot(f"{step:02d}-after-play-tap.png")
             step += 1
             played = True
-            root = dump()
-            lab = labels_of(root)
-            if "jeda" in lab or "pause" in lab or "putar" in lab or "berikutnya" in lab:
-                # Expand the mini-player into the full player surface.
-                tap((420, 2040), "mini-player-bar")
+            # Expand the mini-player into the full player. Tap the bar found
+            # in the UI dump (not fixed coordinates) and verify the player
+            # surface actually opened before labelling the screenshot.
+            opened = False
+            for _ in range(3):
+                root = dump()
+                if player_is_open(root):
+                    opened = True
+                    break
+                bar = find_mini_player(root) if root is not None else None
+                if bar is None:
+                    break
+                tap(bar, "mini-player-bar")
                 time.sleep(5)
-                shot(f"{step:02d}-player-expanded.png")
+            if player_is_open(dump()):
+                opened = True
+            if opened:
+                shot(f"{step:02d}-player-full.png")
                 step += 1
                 back()
                 time.sleep(3)
                 shot(f"{step:02d}-mini-player.png")
                 step += 1
+            else:
+                shot(f"{step:02d}-player-not-opened.png")
+                step += 1
+            # Media notification: screenshot the shade, but label it by what
+            # it actually shows. When playback errored the media controls
+            # never appear; the media_session dump is the honest evidence.
             sh("adb", "shell", "input", "swipe", "540", "0", "540", "1200", "300")
             time.sleep(2)
-            shot(f"{step:02d}-notification-controls.png")
+            shade = dump()
+            shade_lab = labels_of(shade)
+            has_media_controls = any(
+                w in shade_lab for w in ("jeda", "pause", "berikutnya", "next track")
+            )
+            if has_media_controls:
+                shot(f"{step:02d}-notification-media-controls.png")
+            else:
+                shot(f"{step:02d}-notification-shade-no-media-controls.png")
             step += 1
+            media_session_dump()
             back()
     write_smoke_report(
         "Tapped the first home card and waited 10s; screenshots "

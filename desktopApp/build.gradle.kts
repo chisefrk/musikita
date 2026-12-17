@@ -57,7 +57,7 @@ val currentOperatingSystem =
         .current()
 val targetArchitecture =
     providers
-        .gradleProperty("metrolist.desktop.arch")
+        .gradleProperty("noctone.desktop.arch")
         .orElse(System.getProperty("os.arch"))
         .get()
         .lowercase()
@@ -648,13 +648,13 @@ tasks.withType<Test>().configureEach {
 val sentryDebugMetaProperties = layout.buildDirectory.file("generated/sentry/sentry-debug-meta.properties")
 val sentrySourceRevision =
     providers
-        .gradleProperty("metrolist.sourceRevision")
+        .gradleProperty("noctone.sourceRevision")
         .orElse(providers.environmentVariable("GITHUB_SHA"))
         .map(String::trim)
         .filter { it.matches(Regex("[0-9a-fA-F]{40}")) }
         .orElse("local")
         .get()
-val sentryBundleId = UUID.nameUUIDFromBytes("com.metrolist.desktop:$platform:$appVersion:$sentrySourceRevision".encodeToByteArray())
+val sentryBundleId = UUID.nameUUIDFromBytes("com.noctone.desktop:$platform:$appVersion:$sentrySourceRevision".encodeToByteArray())
 val generateSentryDebugMetaProperties =
     tasks.register<WriteProperties>("generateSentryDebugMetaProperties") {
         destinationFile.set(sentryDebugMetaProperties)
@@ -685,7 +685,7 @@ tasks.named<ProcessResources>("jvmProcessResources") {
 }
 
 compose.resources {
-    packageOfResClass = "com.metrolist.desktop.generated.resources"
+    packageOfResClass = "com.noctone.desktop.generated.resources"
 }
 
 val desktopModuleJvmArgs =
@@ -793,10 +793,10 @@ compose.desktop {
             }
         }
 
-        mainClass = "com.metrolist.desktop.MainKt"
+        mainClass = "com.noctone.desktop.MainKt"
         javaHome =
             (
-                providers.gradleProperty("metrolist.desktop.javaHome").orNull?.let { home ->
+                providers.gradleProperty("noctone.desktop.javaHome").orNull?.let { home ->
                     val release = Properties().apply { file("$home/release").inputStream().use(::load) }
                     val architecture = release.getProperty("OS_ARCH").trim('"')
                     val expectedArchitectures = if (isArm64) setOf("aarch64", "arm64") else setOf("x86_64", "amd64")
@@ -833,7 +833,7 @@ compose.desktop {
                 "mac" -> targetFormats(TargetFormat.Dmg)
                 else -> targetFormats(TargetFormat.Deb, TargetFormat.Rpm, TargetFormat.AppImage)
             }
-            packageName = "Metrolist"
+            packageName = "Noctone"
             val versionMatch =
                 Regex("""^(\d+)\.(\d+)\.(\d+)(?:-[A-Za-z0-9][A-Za-z0-9._-]*)?(?:\+[0-9A-Za-z.-]+)?$""")
                     .matchEntire(appVersion)
@@ -858,9 +858,9 @@ compose.desktop {
                 } else {
                     versionComponents.joinToString(".")
                 }
-            description = "Metrolist"
-            copyright = "© 2026 Metrolist"
-            vendor = "MetrolistGroup"
+            description = "Noctone"
+            copyright = "© 2026 Noctone"
+            vendor = "Noctone"
 
             appResourcesRootDir.set(nativeResourcesDir)
 
@@ -886,14 +886,14 @@ compose.desktop {
                 jvmArgs += listOf("-Djava.locale.providers=CLDR,SPI", "-Dwebkit.disable.dmabuf.renderer=1")
             }
             macOS {
-                bundleID = "com.metrolist.desktop"
+                bundleID = "com.noctone.desktop"
                 // Bytedeco's FFmpeg dylibs are built for macOS 15; older systems fail to load them at playback.
                 minimumSystemVersion = "15.0"
                 infoPlist {
                     extraKeysRawXml =
                         """
                         <key>NSLocalNetworkUsageDescription</key>
-                        <string>Metrolist uses the local network to find and control casting devices.</string>
+                        <string>Noctone uses the local network to find and control casting devices.</string>
                         <key>NSBonjourServices</key>
                         <array>
                             <string>_fcast._tcp</string>
@@ -903,7 +903,7 @@ compose.desktop {
                         <array>
                             <dict>
                                 <key>CFBundleURLName</key>
-                                <string>Metrolist URL</string>
+                                <string>Noctone URL</string>
                                 <key>CFBundleURLSchemes</key>
                                 <array>
                                     <string>metrolist</string>
@@ -915,7 +915,7 @@ compose.desktop {
                 }
                 iconFile.set(project.file("src/desktopMain/resources/logo.icns"))
                 dmgPackageVersion = packageVersion
-                dockName = "Metrolist"
+                dockName = "Noctone"
             }
         }
     }
@@ -923,8 +923,8 @@ compose.desktop {
 
 val cdsCache =
     when (platform) {
-        "win" -> "\$LOCALAPPDATA/Metrolist/cache"
-        "mac" -> "\$HOME/Library/Caches/com.metrolist.desktop"
+        "win" -> "\$LOCALAPPDATA/Noctone/cache"
+        "mac" -> "\$HOME/Library/Caches/com.noctone.desktop"
         else -> "\$METROLIST_CDS_CACHE"
     }
 // Compose assigns launcherJvmArgs while registering its tasks after project evaluation.
@@ -942,7 +942,7 @@ afterEvaluate {
         }
         if (name.startsWith("createReleaseDistributable") || name.startsWith("packageRelease")) {
             launcherJvmArgs.addAll(
-                "-Dmetrolist.cds.cache=$cdsCache",
+                "-Dnoctone.cds.cache=$cdsCache",
                 "-Xshare:auto",
                 "-XX:+VerifySharedSpaces",
                 "-XX:+AutoCreateSharedArchive",

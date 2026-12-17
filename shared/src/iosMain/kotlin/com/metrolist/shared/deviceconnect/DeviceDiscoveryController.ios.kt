@@ -107,7 +107,7 @@ actual class DeviceDiscoveryController actual constructor(
                     }
                 }
             registration =
-                NSNetService("local.", DeviceConnectManager.SERVICE_TYPE, "Metrolist-$deviceId", port).apply {
+                NSNetService("local.", DeviceConnectManager.SERVICE_TYPE, "Noctone-$deviceId", port).apply {
                     delegate = registrationDelegate
                     scheduleInRunLoop(NSRunLoop.mainRunLoop, NSRunLoopCommonModes)
                     setTXTRecordData(NSNetService.dataFromTXTRecordDictionary(records))

@@ -251,10 +251,10 @@
     <string name="open_github_profile">GitHub प्रोफ़ाइल खोलें</string>
     <string name="sponsor_developer">डेवलपर को प्रायोजित करें</string>
     <string name="credits_license_name">लाइसेंस</string>
-    <string name="credits_license_desc">Metrolist पर GPL-3.0 लाइसेंस लागू है</string>
+    <string name="credits_license_desc">Noctone, Metrolist पर आधारित है और GPL-3.0 लाइसेंस के अंतर्गत आता है।</string>
     <string name="devmode_already_active" translatable="true">डेवलपर मोड पहले से चालू है</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Noctone सुनें</string>
+    <string name="discord_listen_to_noctone">Noctone सुनें</string>
     <string name="discord_login_description">अपना Discord अकाउंट कनेक्ट करें</string>
     <string name="discord_rich_presence">Rich presence</string>
     <string name="discord_state">स्थिति</string>
@@ -896,7 +896,7 @@
     <string name="available_devices">उपलब्ध डिवाइस</string>
     <string name="no_device_connected">कोई डिवाइस जुड़ा नहीं है</string>
     <string name="no_device_found">कोई डिवाइस नहीं मिला</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA या Metrolist के साथ संगत कोई डिवाइस नहीं मिला।</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA या Noctone के साथ संगत कोई डिवाइस नहीं मिला।</string>
     <string name="show_player_cast_button">कास्ट बटन दिखाएँ</string>
     <string name="show_player_video_button">ऑडियो/वीडियो चयनकर्ता दिखाएँ</string>
     <string name="onboarding_language_lyrics_description">ऐप की भाषा और बोल दिखाने का तरीका चुनें।</string>
@@ -1755,11 +1755,11 @@
     <string name="could_not_open_file_picker">फ़ाइल चुनने की विंडो नहीं खुल सकी: %1$s</string>
     <string name="ok">ठीक है</string>
     <string name="page_load_failed_with_error">पेज लोड नहीं हुआ: %1$s</string>
-    <string name="tray_quit_metrolist">Noctone बंद करें</string>
+    <string name="tray_quit_noctone">Noctone बंद करें</string>
     <string name="artist_monthly_audience">मासिक श्रोता</string>
     <string name="playback_error_unknown">प्लेबैक में अज्ञात गड़बड़ी हुई।</string>
     <string name="lyrics_romanization_larger_text_description">जब लिरिक्स और रोमन लिप्यंतरण दोनों दिखें, तो चुनें कि कौन सा बड़ा दिखे।</string>
-    <string name="equalizer_usage_warning">MetroEQ के आपके इस्तेमाल की कोई ज़िम्मेदारी Metrolist टीम नहीं लेती।</string>
+    <string name="equalizer_usage_warning">MetroEQ के आपके इस्तेमाल की कोई ज़िम्मेदारी Noctone टीम नहीं लेती।</string>
     <string name="no_track_playing">कुछ नहीं बज रहा है</string>
     <string name="no_shortcuts_matching">%1$s से मेल खाने वाला कोई शॉर्टकट नहीं है</string>
     <string name="device_connect_direct_failed">कनेक्शन या पेयरिंग पूरी नहीं हो सकी। पता, लिसनिंग पोर्ट, VPN ऐक्सेस और पेयरिंग की मंज़ूरी जाँचें, फिर कोशिश करें।</string>
@@ -1774,7 +1774,7 @@
     <string name="ai_test_connection">कनेक्शन जाँचें</string>
     <string name="listen_together_log_server_error">सर्वर में गड़बड़ी</string>
     <string name="clearing_signin_session">अधूरा साइन इन सेशन हटाया जा रहा है…</string>
-    <string name="menu_about_metrolist">Noctone के बारे में</string>
+    <string name="menu_about_noctone">Noctone के बारे में</string>
     <string name="about_play_favorite_song">क्या आप इनका पसंदीदा गाना बजाना चाहते हैं?</string>
     <string name="playback_error_unable_to_play_link">अनुरोध किया गया लिंक नहीं चल सका।</string>
     <string name="download_filter_not_in_playlist">प्लेलिस्ट में नहीं है</string>
@@ -2407,7 +2407,7 @@
     <string name="search_episodes">एपिसोड खोजें</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">वीडियो पर जाएँ</string>
-    <string name="matugen_colors_description">Matugen के बनाए वॉलपेपर के रंग ~/.config/metrolist/matugen.properties से लें</string>
+    <string name="matugen_colors_description">Matugen के बनाए वॉलपेपर के रंग ~/.config/noctone/matugen.properties से लें</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen के रंग</string>
     <string name="recently_played">हाल ही में सुने गए</string>
@@ -2464,12 +2464,12 @@
     <string name="stopping_at_end_of_playlist">प्लेलिस्ट के अंत में रुकेगा</string>
     <string name="external_activity_unavailable">इस कार्रवाई के लिए कोई ऐप उपलब्ध नहीं है या ऐक्सेस की अनुमति नहीं मिली।</string>
     <string name="classic_recommendations">पुराने तरीके से सुझाव</string>
-    <string name="classic_recommendations_desc">Metrolist 13 की तरह, अपने सुनने के इतिहास से चुनिंदा गानों की सूची बनाएँ और YouTube पर आपके लिए चुने गए अगले गाने क्रम से बजाएँ</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13 की तरह YouTube पर आपके लिए चुने गए अगले गाने क्रम से बजाएँ</string>
+    <string name="classic_recommendations_desc">क्लासिक संस्करण 13 की तरह, अपने सुनने के इतिहास से चुनिंदा गानों की सूची बनाएँ और YouTube पर आपके लिए चुने गए अगले गाने क्रम से बजाएँ</string>
+    <string name="classic_recommendations_desc_desktop">क्लासिक संस्करण 13 की तरह YouTube पर आपके लिए चुने गए अगले गाने क्रम से बजाएँ</string>
     <string name="clearing_search_history">खोज का इतिहास मिट रहा है…</string>
     <string name="clearing_search_history_progress">खोज का इतिहास मिट रहा है… %1$d खोजें हटाने के लिए YouTube Music को भेजी गईं</string>
     <string name="support_prompt_title">ऐप पसंद आ रहा है?</string>
-    <string name="support_prompt_message">Metrolist के विकास में योगदान देने के लिए इसके डेवलपर की मदद करें। किसी का सहायता पेज खोलने के लिए उसके नाम पर टैप करें।</string>
+    <string name="support_prompt_message">Noctone के विकास में योगदान देने के लिए इसके डेवलपर की मदद करें। किसी का सहायता पेज खोलने के लिए उसके नाम पर टैप करें।</string>
     <string name="support_prompt_never_show">इसे फिर कभी न दिखाएँ</string>
     <string name="discord_activity_sharing_hint">अगर दूसरों को आपका संगीत नहीं दिख रहा है, तो इस अकाउंट की Discord सेटिंग में “मेरी गतिविधि शेयर करें” की जाँच करें।</string>
     <string name="discord_browsing">ब्राउज़िंग</string>

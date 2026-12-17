@@ -9,9 +9,9 @@ import com.metrolist.desktop.main as desktopMain
 
 fun main(args: Array<String>) {
     System.getProperties().putIfAbsent("skiko.gpu.resourceCacheLimit", "64m")
-    val media = System.getProperty("metrolist.experiment.media")
+    val media = System.getProperty("noctone.experiment.media")
     if (media != null) {
-        val trigger = File(requireNotNull(System.getProperty("metrolist.experiment.trigger")))
+        val trigger = File(requireNotNull(System.getProperty("noctone.experiment.trigger")))
         thread(name = "native-image-playback-probe", isDaemon = true) {
             try {
                 while (!trigger.isFile) Thread.sleep(50)

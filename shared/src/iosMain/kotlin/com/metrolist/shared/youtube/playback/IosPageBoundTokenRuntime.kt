@@ -85,8 +85,8 @@ internal object IosPageBoundTokenRuntime : PageBoundPoTokenJavaScriptRuntime {
             globalThis.bgVmFunctions = null;
             globalThis.poTokenMinter = null;
             delete globalThis.__metrolistWebPoSignalOutput;
-            delete globalThis.__metrolistPoSnapshot;
-            delete globalThis.__metrolistPoMinter;
+            delete globalThis.__noctonePoSnapshot;
+            delete globalThis.__noctonePoMinter;
             delete globalThis.__metrolistPoToken;
             "reset";
             """.trimIndent(),

@@ -116,7 +116,7 @@ internal class MdnsDiscoverySession<A, T : Closeable>(
                             resourceLocks.remove(resource)
                         }
                     }
-                Thread(group, task, "Metrolist-mDNS-close").apply { isDaemon = true }.start()
+                Thread(group, task, "Noctone-mDNS-close").apply { isDaemon = true }.start()
                 resource to task
             }
         var failure: Throwable? = null

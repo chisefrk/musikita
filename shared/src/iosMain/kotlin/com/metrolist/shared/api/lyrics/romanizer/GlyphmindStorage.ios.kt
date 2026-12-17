@@ -18,7 +18,12 @@ private fun appSupport(): String =
 
 @OptIn(ExperimentalForeignApi::class)
 internal actual fun glyphmindStorageDirectory(): String {
-    val path = "${appSupport()}/metrolist/glyphmind"
+    val path = "${appSupport()}/noctone/glyphmind"
+    // One-time move of the pre-rename storage so downloaded dictionaries survive.
+    val legacyPath = "${appSupport()}/metrolist/glyphmind"
+    if (!NSFileManager.defaultManager.fileExistsAtPath(path) && NSFileManager.defaultManager.fileExistsAtPath(legacyPath)) {
+        NSFileManager.defaultManager.moveItemAtPath(legacyPath, path, error = null)
+    }
     check(NSFileManager.defaultManager.createDirectoryAtPath(path, withIntermediateDirectories = true, attributes = null, error = null))
     check(NSURL.fileURLWithPath(path).setResourceValue(true, NSURLIsExcludedFromBackupKey, error = null))
     return path

@@ -251,10 +251,10 @@
     <string name="open_github_profile">GitHub-Profil öffnen</string>
     <string name="sponsor_developer">Entwickler unterstützen</string>
     <string name="credits_license_name">Lizenz</string>
-    <string name="credits_license_desc">Metrolist ist unter GPL-3.0 lizenziert</string>
+    <string name="credits_license_desc">Noctone basiert auf Metrolist und ist unter GPL-3.0 lizenziert</string>
     <string name="devmode_already_active" translatable="true">Entwicklermodus ist bereits aktiv</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Hören mit Noctone</string>
+    <string name="discord_listen_to_noctone">Hören mit Noctone</string>
     <string name="discord_login_description">Verbinde deinen Discord-Account</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Status</string>
@@ -1327,7 +1327,7 @@
     <string name="menu_keyboard_shortcuts">Tastenkürzel</string>
     <string name="menu_application_logs">App-Protokolle</string>
     <string name="menu_report_issue">Ein Problem melden…</string>
-    <string name="menu_about_metrolist">Über Noctone</string>
+    <string name="menu_about_noctone">Über Noctone</string>
     <string name="menu_song">Song</string>
     <string name="menu_stop">Stopp</string>
     <string name="menu_go_to_current_song">Zum aktuellen Song</string>
@@ -1565,7 +1565,7 @@
     <string name="tray_show_window">Fenster anzeigen</string>
     <string name="tray_show_miniplayer">Mini-Player anzeigen</string>
     <string name="tray_settings">Einstellungen</string>
-    <string name="tray_quit_metrolist">Noctone beenden</string>
+    <string name="tray_quit_noctone">Noctone beenden</string>
     <string name="sign_in_discord">Bei Discord anmelden</string>
     <string name="discord_sign_in_unavailable">Discord-Anmeldung nicht verfügbar</string>
     <string name="sign_in_youtube_music">Bei YouTube Music anmelden</string>
@@ -1796,7 +1796,7 @@
     <string name="available_devices">Verfügbare Geräte</string>
     <string name="no_device_connected">Kein Gerät verbunden</string>
     <string name="no_device_found">Kein Gerät gefunden</string>
-    <string name="no_compatible_devices">Kein mit Google Cast, FCast, DLNA oder Metrolist kompatibles Gerät gefunden.</string>
+    <string name="no_compatible_devices">Kein mit Google Cast, FCast, DLNA oder Noctone kompatibles Gerät gefunden.</string>
     <string name="show_player_cast_button">Cast-Schaltfläche</string>
     <string name="show_player_video_button">Audio-/Videoauswahl</string>
     <string name="onboarding_language_lyrics_description">Wähle die Sprache der App und wie Liedtexte angezeigt werden.</string>
@@ -2200,7 +2200,7 @@
     <string name="playback_event_log_raw_description">Ständige Wiedergabediagnose. Kopiere oder exportiere dieses unformatierte Protokoll, wenn die Wiedergabe nicht mehr funktioniert.</string>
     <string name="playback_event_log_raw_empty">Noch keine Wiedergabeereignisse aufgezeichnet. Spiele einen Song ab, um Diagnosedaten zu erfassen.</string>
     <string name="audio_boost">Vorverstärker</string>
-    <string name="equalizer_usage_warning">Das Metrolist-Team übernimmt keine Verantwortung für deine Nutzung von MetroEQ.</string>
+    <string name="equalizer_usage_warning">Das Noctone-Team übernimmt keine Verantwortung für deine Nutzung von MetroEQ.</string>
     <string name="playlist_cover_updated">Playlist-Cover aktualisiert</string>
     <string name="playlist_cover_removed">Benutzerdefiniertes Cover entfernt</string>
     <string name="login">Anmelden</string>
@@ -2484,7 +2484,7 @@
     <string name="devtools_render_backend_software">Software</string>
     <string name="devtools_render_backend_metal">Metal</string>
     <string name="matugen_colors">Matugen-Farben</string>
-    <string name="matugen_colors_description">Verwende die von Matugen erstellte Hintergrund-Palette in ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Verwende die von Matugen erstellte Hintergrund-Palette in ~/.config/noctone/matugen.properties</string>
     <string name="theme_palette_content">Inhalt</string>
     <string name="appearance_floating_top_bar">Schwebende obere Leiste</string>
     <string name="appearance_floating_top_bar_description">Zeige die obere Leiste als separate, schwebende, abgerundete Schaltflächen anstelle einer am oberen Bildschirmrand angebrachten Leiste an.</string>
@@ -2506,7 +2506,7 @@
     <string name="sync_playlist">Playlist synchronisieren</string>
     <string name="auto_download_saved_collections">Gespeicherte Alben und Playlisten automatisch herunterladen</string>
     <string name="support_prompt_title">Gefällt dir die App?</string>
-    <string name="support_prompt_message">Unterstütze die Entwickler von Metrolist bei der Weiterentwicklung der App. Tippe auf einen Namen, um die jeweilige Unterstützungsseite zu öffnen.</string>
+    <string name="support_prompt_message">Unterstütze die Entwickler von Noctone bei der Weiterentwicklung der App. Tippe auf einen Namen, um die jeweilige Unterstützungsseite zu öffnen.</string>
     <string name="support_prompt_never_show">Nie mehr anzeigen</string>
     <string name="devtools_playback_log_title">Anwendungsereignisprotokoll</string>
     <string name="devtools_playback_log_count">%1$d Ereignisse erfasst</string>
@@ -2835,8 +2835,8 @@
     <string name="resume_on_open_nothing">Nichts tun</string>
     <string name="updates_install_prompt_notification_title">Update zur Installation bereit</string>
     <string name="classic_recommendations">Klassische Empfehlungen</string>
-    <string name="classic_recommendations_desc">Erstelle die Schnellauswahl aus deinem Hörverlauf und spiele wie in Metrolist 13 die Songs unter „Als Nächstes“ auf YouTube in der für dich festgelegten Reihenfolge ab</string>
-    <string name="classic_recommendations_desc_desktop">Spiele wie in Metrolist 13 die Songs unter „Als Nächstes“ auf YouTube in der für dich festgelegten Reihenfolge ab</string>
+    <string name="classic_recommendations_desc">Erstelle die Schnellauswahl aus deinem Hörverlauf und spiele wie in der klassischen Version 13 die Songs unter „Als Nächstes“ auf YouTube in der für dich festgelegten Reihenfolge ab</string>
+    <string name="classic_recommendations_desc_desktop">Spiele wie in der klassischen Version 13 die Songs unter „Als Nächstes“ auf YouTube in der für dich festgelegten Reihenfolge ab</string>
     <string name="clearing_search_history">Lösche Suchverlauf…</string>
     <string name="hidden_home_items">Auf der Startseite ausgeblendet</string>
     <string name="hidden_home_items_empty">Auf der Startseite ist nichts ausgeblendet</string>

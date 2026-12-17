@@ -221,7 +221,7 @@
     <string name="available_devices">อุปกรณ์ที่พร้อมใช้งาน</string>
     <string name="no_device_connected">ไม่มีอุปกรณ์ที่เชื่อมต่อ</string>
     <string name="no_device_found">ไม่พบอุปกรณ์</string>
-    <string name="no_compatible_devices">ไม่พบอุปกรณ์ที่รองรับ Google Cast, FCast, DLNA หรือ Metrolist</string>
+    <string name="no_compatible_devices">ไม่พบอุปกรณ์ที่รองรับ Google Cast, FCast, DLNA หรือ Noctone</string>
     <string name="show_player_cast_button">แสดงปุ่มแคสต์</string>
     <string name="show_player_video_button">แสดงตัวเลือกเสียง/วิดีโอ</string>
     <string name="onboarding_language_lyrics_description">เลือกภาษาของแอปและรูปแบบการแสดงเนื้อเพลง</string>
@@ -1266,7 +1266,7 @@
     <string name="page_load_failed_with_error">โหลดหน้าไม่สำเร็จ: %1$s</string>
     <string name="discord_error_denied">Discord ปฏิเสธคำขอสิทธิ์</string>
     <string name="song_already_in_playlist">มี %1$s ในเพลย์ลิสต์นี้แล้ว</string>
-    <string name="tray_quit_metrolist">ออกจาก Noctone</string>
+    <string name="tray_quit_noctone">ออกจาก Noctone</string>
     <string name="appearance_mini_player">เครื่องเล่นขนาดเล็ก</string>
     <string name="artwork">ภาพปก</string>
     <string name="device_connect_pair_same_account_message">%1$s ใช้บัญชีเดียวกัน อนุมัติอุปกรณ์นี้ไหม</string>
@@ -1275,7 +1275,7 @@
     <string name="artist_monthly_audience">ผู้ฟังรายเดือน</string>
     <string name="playback_error_unknown">เกิดข้อผิดพลาดในการเล่นที่ไม่ทราบสาเหตุ</string>
     <string name="lyrics_romanization_larger_text_description">เลือกว่าจะแสดงเนื้อเพลงหรือคำอ่านอักษรละตินให้ใหญ่กว่าเมื่อแสดงทั้งคู่</string>
-    <string name="equalizer_usage_warning">ทีม Metrolist ไม่รับผิดชอบต่อการใช้งาน MetroEQ ของคุณ</string>
+    <string name="equalizer_usage_warning">ทีม Noctone ไม่รับผิดชอบต่อการใช้งาน MetroEQ ของคุณ</string>
     <string name="duplicate_song">เพลงซ้ำ</string>
     <string name="no_track_playing">ไม่ได้เล่นอยู่</string>
     <string name="no_shortcuts_matching">ไม่มีแป้นพิมพ์ลัดที่ตรงกับ %1$s</string>
@@ -1298,7 +1298,7 @@
     <string name="ai_test_connection">ทดสอบการเชื่อมต่อ</string>
     <string name="listen_together_log_server_error">เซิร์ฟเวอร์เกิดข้อผิดพลาด</string>
     <string name="clearing_signin_session">กำลังล้างเซสชันการเข้าสู่ระบบที่ยังไม่เสร็จ…</string>
-    <string name="menu_about_metrolist">เกี่ยวกับ Noctone</string>
+    <string name="menu_about_noctone">เกี่ยวกับ Noctone</string>
     <string name="song_cache_location_internal_desc">ซ่อนอยู่ในพื้นที่จัดเก็บของแอป</string>
     <string name="about_play_favorite_song">ต้องการเล่นเพลงโปรดของผู้ร่วมพัฒนาคนนี้ไหม</string>
     <string name="download_not_found">ไม่พบรายการดาวน์โหลด</string>
@@ -1377,7 +1377,7 @@
     <string name="import_paste_apple_music_link">วางลิงก์ Apple Music</string>
     <string name="select_all">เลือกทั้งหมด</string>
     <string name="restore_stage_reading_backup">กำลังอ่านไฟล์สำรองข้อมูล</string>
-    <string name="discord_listen_to_metrolist">ฟังใน Noctone</string>
+    <string name="discord_listen_to_noctone">ฟังใน Noctone</string>
     <string name="delete_all_recent_searches_question">ลบการค้นหาล่าสุดทั้งหมดไหม</string>
     <string name="listen_together_custom_server_name">เซิร์ฟเวอร์ที่กำหนดเอง</string>
     <string name="device_connect_offline">ออฟไลน์</string>
@@ -2182,7 +2182,7 @@
     </plurals>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">สลับเป็นวิดีโอ</string>
-    <string name="matugen_colors_description">ใช้ชุดสีวอลเปเปอร์ที่ Matugen บันทึกไว้ใน ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">ใช้ชุดสีวอลเปเปอร์ที่ Matugen บันทึกไว้ใน ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">สีจาก Matugen</string>
     <string name="edit_playlist_cover_note_wait">หลังจากเลือกรูปแล้ว ให้รอสักครู่จนกว่าปกใหม่จะปรากฏในเพลย์ลิสต์</string>
@@ -2389,7 +2389,7 @@
     <string name="continue_action">ดำเนินการต่อ</string>
     <string name="ai_base_url">URL หลัก</string>
     <string name="approve">อนุมัติ</string>
-    <string name="credits_license_desc">Metrolist เผยแพร่ภายใต้สัญญาอนุญาต GPL-3.0</string>
+    <string name="credits_license_desc">Noctone สร้างขึ้นจาก Metrolist และได้รับอนุญาตภายใต้ GPL-3.0</string>
     <string name="cached_playlist">แคชแล้ว</string>
     <string name="listen_together_disconnected">ตัดการเชื่อมต่อแล้ว</string>
     <string name="ai_deepl_formality_more">เป็นทางการมากขึ้น</string>
@@ -2486,8 +2486,8 @@
     <string name="action_not_now">ไว้ภายหลัง</string>
     <string name="auto_load_more_desc">เพิ่มเพลงที่คล้ายกันโดยอัตโนมัติเมื่อคิววิทยุและมิกซ์ใกล้จบ</string>
     <string name="classic_recommendations">คำแนะนำแบบคลาสสิก</string>
-    <string name="classic_recommendations_desc">สร้างรายการแนะนำด่วนสำหรับคุณจากประวัติการฟัง และเล่นเพลงถัดไปที่ YouTube เลือกให้คุณตามลำดับเหมือนใน Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">เล่นเพลงถัดไปที่ YouTube เลือกให้คุณตามลำดับเหมือนใน Metrolist 13</string>
+    <string name="classic_recommendations_desc">สร้างรายการแนะนำด่วนสำหรับคุณจากประวัติการฟัง และเล่นเพลงถัดไปที่ YouTube เลือกให้คุณตามลำดับเหมือนในเวอร์ชันคลาสสิก 13</string>
+    <string name="classic_recommendations_desc_desktop">เล่นเพลงถัดไปที่ YouTube เลือกให้คุณตามลำดับเหมือนในเวอร์ชันคลาสสิก 13</string>
     <string name="music_video_quality" tools:ignore="MissingTranslation">คุณภาพมิวสิกวิดีโอ</string>
     <string name="music_video_quality_desc" tools:ignore="MissingTranslation">ความละเอียดเริ่มต้นของมิวสิกวิดีโอ</string>
     <string name="music_video_quality_auto" tools:ignore="MissingTranslation">อัตโนมัติ</string>
@@ -2495,7 +2495,7 @@
     <string name="clearing_search_history_progress">กำลังล้างประวัติการค้นหา… ส่งคำขอให้ YouTube Music ลบแล้ว %1$d รายการ</string>
     <string name="credits_desktop_lead">หัวหน้าทีมพัฒนาเดสก์ท็อป</string>
     <string name="support_prompt_title">ชอบแอปนี้ไหม</string>
-    <string name="support_prompt_message">ร่วมสนับสนุนการพัฒนา Metrolist ผ่านทีมนักพัฒนา แตะชื่อนักพัฒนาเพื่อเปิดหน้าสนับสนุน</string>
+    <string name="support_prompt_message">ร่วมสนับสนุนการพัฒนา Noctone ผ่านทีมนักพัฒนา แตะชื่อนักพัฒนาเพื่อเปิดหน้าสนับสนุน</string>
     <string name="support_prompt_never_show">ไม่ต้องแสดงอีก</string>
     <string name="discord_activity_sharing_hint">หากคนอื่นไม่เห็นเพลงที่คุณฟัง ให้ตรวจสอบตัวเลือกแชร์กิจกรรมของฉันในการตั้งค่า Discord ของบัญชีนี้</string>
     <string name="discord_browsing">กำลังเรียกดู</string>

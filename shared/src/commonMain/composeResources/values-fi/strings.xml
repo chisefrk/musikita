@@ -251,10 +251,10 @@
     <string name="open_github_profile">Avaa GitHub-profiili</string>
     <string name="sponsor_developer">Sponsoroi kehittäjää</string>
     <string name="credits_license_name">Lisenssi</string>
-    <string name="credits_license_desc">Metrolist on GPL-3.0-lisenssin alainen</string>
+    <string name="credits_license_desc">Noctone perustuu Metrolistiin ja on lisensoitu GPL-3.0:lla</string>
     <string name="devmode_already_active" translatable="true">Kehittäjätila on jo käytössä</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Kuuntele Noctoneillä</string>
+    <string name="discord_listen_to_noctone">Kuuntele Noctoneillä</string>
     <string name="discord_login_description">Yhdistä Discord-tilisi</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Tila</string>
@@ -1380,7 +1380,7 @@
     <string name="menu_keyboard_shortcuts">Pikanäppäimet</string>
     <string name="menu_application_logs">Sovelluslokit</string>
     <string name="menu_report_issue">Ilmoita ongelmasta…</string>
-    <string name="menu_about_metrolist">Tietoja Noctoneistä</string>
+    <string name="menu_about_noctone">Tietoja Noctoneistä</string>
     <string name="menu_song">Kappale</string>
     <string name="menu_stop">Pysäytä</string>
     <string name="menu_go_to_current_song">Siirry nykyiseen kappaleeseen</string>
@@ -1615,7 +1615,7 @@
     <string name="tray_show_window">Näytä ikkuna</string>
     <string name="tray_show_miniplayer">Näytä minisoitin</string>
     <string name="tray_settings">Asetukset</string>
-    <string name="tray_quit_metrolist">Sulje Noctone</string>
+    <string name="tray_quit_noctone">Sulje Noctone</string>
     <string name="sign_in_discord">Kirjaudu sisään Discordiin</string>
     <string name="discord_sign_in_unavailable">Discord-kirjautuminen ei ole saatavilla</string>
     <string name="sign_in_youtube_music">Kirjaudu sisään YouTube Musiciin</string>
@@ -1785,7 +1785,7 @@
     <string name="available_devices">Käytettävissä olevat laitteet</string>
     <string name="no_device_connected">Ei yhdistettyjä laitteita</string>
     <string name="no_device_found">Laitteita ei löytynyt</string>
-    <string name="no_compatible_devices">Yhteensopivia Google Cast-, FCast-, DLNA- tai Metrolist-laitteita ei löytynyt.</string>
+    <string name="no_compatible_devices">Yhteensopivia Google Cast-, FCast-, DLNA- tai Noctone-laitteita ei löytynyt.</string>
     <string name="show_player_cast_button">Striimauspainike</string>
     <string name="show_player_video_button">Äänen ja videon valitsin</string>
     <string name="onboarding_language_lyrics_description">Valitse sovelluksen kieli ja sanoitusten ulkonäkö.</string>
@@ -2369,7 +2369,7 @@
     <string name="slider_standard">Oletus</string>
     <string name="artist_monthly_audience">Kuukausittainen yleisö</string>
     <string name="lyrics_romanization_larger_text_description">Valitse, näytetäänkö alkuperäiset sanoitukset vai latinaistus suurempana, kun molemmat ovat näkyvissä.</string>
-    <string name="equalizer_usage_warning">Metrolistin tiimi ei ole vastuussa MetroEQ:n käytöstäsi.</string>
+    <string name="equalizer_usage_warning">Noctonen tiimi ei ole vastuussa MetroEQ:n käytöstäsi.</string>
     <string name="device_connect_direct_failed">Yhteyden muodostaminen tai pariliitoksen viimeistely epäonnistui. Tarkista osoite, kuunteluportti, VPN-yhteys ja pariliitoksen hyväksyntä. Yritä sitten uudelleen.</string>
     <string name="choose_cover_image">Valitse kuva</string>
     <string name="desktop_tray_toggle_on_click_desc_mac">Avaa tai sulje Noctonein ikkuna napsauttamalla ilmoitusalueen kuvaketta hiiren oikealla painikkeella</string>
@@ -2543,11 +2543,11 @@
     <string name="search_episodes">Hae jaksoja</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Vaihda videoon</string>
-    <string name="matugen_colors_description">Käytä taustakuvan väripalettia, jonka Matugen tallentaa tiedostoon ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Käytä taustakuvan väripalettia, jonka Matugen tallentaa tiedostoon ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen-värit</string>
     <string name="support_prompt_title">Nautitko sovelluksesta?</string>
-    <string name="support_prompt_message">Tue Metrolistin kehitystä tukemalla sen kehittäjiä. Avaa kehittäjän tukisivu napauttamalla hänen nimeään.</string>
+    <string name="support_prompt_message">Tue Noctonen kehitystä tukemalla sen kehittäjiä. Avaa kehittäjän tukisivu napauttamalla hänen nimeään.</string>
     <string name="support_prompt_never_show">Älä näytä uudelleen</string>
     <string name="automatic_backup">Automaattinen varmuuskopiointi</string>
     <string name="automatic_backup_description">Tallenna paikallinen varmuuskopio automaattisesti ja säilytä 10 uusinta kopiota.</string>
@@ -2573,8 +2573,8 @@
     <string name="widget_track_description">%1$s, %2$s</string>
     <string name="widget_play_item">Toista %1$s</string>
     <string name="classic_recommendations">Perinteiset suositukset</string>
-    <string name="classic_recommendations_desc">Kokoa pikalista omasta kuunteluhistoriastasi ja toista YouTuben sinulle ehdottamat seuraavat kappaleet järjestyksessä Metrolist 13:n tapaan</string>
-    <string name="classic_recommendations_desc_desktop">Toista YouTuben sinulle ehdottamat seuraavat kappaleet järjestyksessä Metrolist 13:n tapaan</string>
+    <string name="classic_recommendations_desc">Kokoa pikalista omasta kuunteluhistoriastasi ja toista YouTuben sinulle ehdottamat seuraavat kappaleet järjestyksessä klassisen version 13 tapaan</string>
+    <string name="classic_recommendations_desc_desktop">Toista YouTuben sinulle ehdottamat seuraavat kappaleet järjestyksessä klassisen version 13 tapaan</string>
     <string name="clearing_search_history">Poistetaan hakuhistoriaa…</string>
     <string name="devtools_playback_log_title">Sovelluksen tapahtumaloki</string>
     <string name="recently_played">Äskettäin kuunneltu</string>

@@ -219,7 +219,7 @@
     <string name="available_devices">ലഭ്യമായ ഉപകരണങ്ങൾ</string>
     <string name="no_device_connected">ഉപകരണമൊന്നും കണക്റ്റ് ചെയ്തിട്ടില്ല</string>
     <string name="no_device_found">ഉപകരണമൊന്നും കണ്ടെത്തിയില്ല</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA അല്ലെങ്കിൽ Metrolist എന്നിവയുമായി പൊരുത്തപ്പെടുന്ന ഉപകരണമൊന്നും കണ്ടെത്തിയില്ല.</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA അല്ലെങ്കിൽ Noctone എന്നിവയുമായി പൊരുത്തപ്പെടുന്ന ഉപകരണമൊന്നും കണ്ടെത്തിയില്ല.</string>
     <string name="show_player_cast_button">കാസ്റ്റ് ബട്ടൺ കാണിക്കുക</string>
     <string name="show_player_video_button">ഓഡിയോ/വീഡിയോ തിരഞ്ഞെടുപ്പ് കാണിക്കുക</string>
     <string name="onboarding_language_lyrics_description">ആപ്പിന്റെ ഭാഷയും വരികൾ കാണിക്കേണ്ട രീതിയും തിരഞ്ഞെടുക്കുക.</string>
@@ -1298,7 +1298,7 @@
     <string name="page_load_failed_with_error">പേജ് ലോഡ് ചെയ്യാനായില്ല: %1$s</string>
     <string name="discord_error_denied">Discord അനുമതി നിഷേധിച്ചു.</string>
     <string name="song_already_in_playlist">%1$s ഈ പ്ലേലിസ്റ്റിൽ ഇതിനകം ഉണ്ട്.</string>
-    <string name="tray_quit_metrolist">Noctone അവസാനിപ്പിക്കുക</string>
+    <string name="tray_quit_noctone">Noctone അവസാനിപ്പിക്കുക</string>
     <string name="appearance_mini_player">മിനി പ്ലെയർ</string>
     <string name="artwork">ചിത്രം</string>
     <string name="device_connect_pair_same_account_message">%1$s അതേ അക്കൗണ്ടാണ് ഉപയോഗിക്കുന്നത്. ഈ ഉപകരണം അംഗീകരിക്കണോ?</string>
@@ -1307,7 +1307,7 @@
     <string name="artist_monthly_audience">പ്രതിമാസ ശ്രോതാക്കൾ</string>
     <string name="playback_error_unknown">അജ്ഞാത പ്ലേബാക്ക് പിശക്.</string>
     <string name="lyrics_romanization_larger_text_description">രണ്ടും കാണിക്കുമ്പോൾ പാട്ടുവരികളാണോ റോമനൈസേഷനാണോ വലുതായി കാണിക്കേണ്ടതെന്ന് തിരഞ്ഞെടുക്കുക.</string>
-    <string name="equalizer_usage_warning">നിങ്ങൾ MetroEQ ഉപയോഗിക്കുന്നതിന്റെ ഉത്തരവാദിത്തം Metrolist ടീം ഏറ്റെടുക്കുന്നില്ല.</string>
+    <string name="equalizer_usage_warning">നിങ്ങൾ MetroEQ ഉപയോഗിക്കുന്നതിന്റെ ഉത്തരവാദിത്തം Noctone ടീം ഏറ്റെടുക്കുന്നില്ല.</string>
     <string name="settings_room_blocks_summary">നിങ്ങളുടെ റൂമുകളിൽ ചേരുന്നതിൽ നിന്ന് തടഞ്ഞവർ</string>
     <string name="duplicate_song">പാട്ടിന്റെ പകർപ്പ്</string>
     <string name="no_track_playing">പ്ലേ ചെയ്യുന്നില്ല</string>
@@ -1329,7 +1329,7 @@
     <string name="ai_test_connection">കണക്ഷൻ പരിശോധിക്കുക</string>
     <string name="listen_together_log_server_error">സെർവർ പിശക്</string>
     <string name="clearing_signin_session">പൂർത്തിയാകാത്ത സൈൻ ഇൻ സെഷൻ മായ്ക്കുന്നു…</string>
-    <string name="menu_about_metrolist">Noctone-നെക്കുറിച്ച്</string>
+    <string name="menu_about_noctone">Noctone-നെക്കുറിച്ച്</string>
     <string name="song_cache_location_internal_desc">ആപ്പ് സ്റ്റോറേജിൽ മറഞ്ഞിരിക്കും</string>
     <string name="about_play_favorite_song">അവരുടെ പ്രിയപ്പെട്ട പാട്ട് പ്ലേ ചെയ്യണോ?</string>
     <string name="download_not_found">ഡൗൺലോഡ് കണ്ടെത്തിയില്ല</string>
@@ -1423,7 +1423,7 @@
     <string name="import_paste_apple_music_link">Apple Music ലിങ്ക് ഒട്ടിക്കുക</string>
     <string name="select_all">എല്ലാം തിരഞ്ഞെടുക്കുക</string>
     <string name="restore_stage_reading_backup">ബാക്കപ്പ് ഫയൽ വായിക്കുന്നു</string>
-    <string name="discord_listen_to_metrolist">Noctone കേൾക്കുക</string>
+    <string name="discord_listen_to_noctone">Noctone കേൾക്കുക</string>
     <string name="delete_all_recent_searches_question">സമീപകാല തിരയലുകളെല്ലാം ഇല്ലാതാക്കണോ?</string>
     <string name="listen_together_custom_server_name">ഇഷ്ടാനുസൃത സെർവർ</string>
     <string name="device_connect_offline">ഓഫ്‌ലൈൻ</string>
@@ -2253,7 +2253,7 @@
     <string name="duration">ദൈർഘ്യം</string>
     <string name="settings_log_directory_summary">സേവ് ചെയ്ത ലോഗ് ഫയലുകൾ ഫയൽ മാനേജറിൽ കാണുക</string>
     <string name="token_login_sensitive_warning_generic">ടോക്കൺ ഒരിക്കലും പങ്കിടരുത്.</string>
-    <string name="credits_license_desc">Metrolist-ന്റെ ലൈസൻസ് GPL-3.0 ആണ്</string>
+    <string name="credits_license_desc">Noctone, Metrolist അടിസ്ഥാനമാക്കിയുള്ളതാണ്, GPL-3.0 ലൈസൻസിന് കീഴിൽ ലഭ്യമാണ്</string>
     <string name="update_pending">അപ്‌ഡേറ്റ് ബാക്കിയുണ്ട്</string>
     <string name="token_login_title">ലോഗിൻ ടോക്കൺ</string>
     <string name="metroeq_preset_rock">റോക്ക്</string>
@@ -2354,7 +2354,7 @@
     <string name="search_episodes">എപ്പിസോഡുകൾ തിരയുക</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">വീഡിയോയിലേക്ക് മാറുക</string>
-    <string name="matugen_colors_description">Matugen ~/.config/metrolist/matugen.properties എന്ന ഫയലിൽ എഴുതുന്ന വാൾപേപ്പർ നിറങ്ങൾ ഉപയോഗിക്കുക</string>
+    <string name="matugen_colors_description">Matugen ~/.config/noctone/matugen.properties എന്ന ഫയലിൽ എഴുതുന്ന വാൾപേപ്പർ നിറങ്ങൾ ഉപയോഗിക്കുക</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen നിറങ്ങൾ</string>
     <string name="recently_played">അടുത്തിടെ പ്ലേ ചെയ്തത്</string>
@@ -2403,13 +2403,13 @@
         <item quantity="other">%1$d ട്രാക്കുകൾ · %2$s</item>
     </plurals>
     <string name="classic_recommendations">പഴയ രീതിയിലുള്ള നിർദേശങ്ങൾ</string>
-    <string name="classic_recommendations_desc">നിങ്ങളുടെ കേൾവി ചരിത്രം ഉപയോഗിച്ച് പാട്ടുകൾ തിരഞ്ഞെടുത്ത് Metrolist 13 പോലെ YouTube നിങ്ങൾക്കായി നിർദേശിക്കുന്ന അടുത്ത പാട്ടുകൾ ക്രമത്തിൽ പ്ലേ ചെയ്യുക</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13 പോലെ YouTube നിങ്ങൾക്കായി നിർദേശിക്കുന്ന അടുത്ത പാട്ടുകൾ ക്രമത്തിൽ പ്ലേ ചെയ്യുക</string>
+    <string name="classic_recommendations_desc">നിങ്ങളുടെ കേൾവി ചരിത്രം ഉപയോഗിച്ച് പാട്ടുകൾ തിരഞ്ഞെടുത്ത് ക്ലാസിക് പതിപ്പ് 13 പോലെ YouTube നിങ്ങൾക്കായി നിർദേശിക്കുന്ന അടുത്ത പാട്ടുകൾ ക്രമത്തിൽ പ്ലേ ചെയ്യുക</string>
+    <string name="classic_recommendations_desc_desktop">ക്ലാസിക് പതിപ്പ് 13 പോലെ YouTube നിങ്ങൾക്കായി നിർദേശിക്കുന്ന അടുത്ത പാട്ടുകൾ ക്രമത്തിൽ പ്ലേ ചെയ്യുക</string>
     <string name="clearing_search_history">തിരയൽ ചരിത്രം മായ്ക്കുന്നു…</string>
     <string name="clearing_search_history_progress">തിരയൽ ചരിത്രം മായ്ക്കുന്നു… %1$d എണ്ണം നീക്കാൻ YouTube Music-ലേക്ക് അയച്ചു</string>
     <string name="credits_desktop_lead">പ്രധാന ഡെസ്ക്ടോപ്പ് ഡെവലപ്പർ</string>
     <string name="support_prompt_title">ആപ്പ് ഇഷ്ടമായോ?</string>
-    <string name="support_prompt_message">Metrolist-ന്റെ വികസനത്തിന് സഹായിക്കാൻ അതിന്റെ ഡെവലപ്പർമാരെ പിന്തുണയ്ക്കുക. ഒരാളുടെ സഹായ പേജ് തുറക്കാൻ ആ പേരിൽ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="support_prompt_message">Noctone-ന്റെ വികസനത്തിന് സഹായിക്കാൻ അതിന്റെ ഡെവലപ്പർമാരെ പിന്തുണയ്ക്കുക. ഒരാളുടെ സഹായ പേജ് തുറക്കാൻ ആ പേരിൽ ടാപ്പ് ചെയ്യുക.</string>
     <string name="support_prompt_never_show">ഇനി ഇത് കാണിക്കരുത്</string>
     <string name="discord_activity_sharing_hint">നിങ്ങൾ കേൾക്കുന്ന സംഗീതം മറ്റുള്ളവർക്ക് കാണാനാകുന്നില്ലെങ്കിൽ ഈ അക്കൗണ്ടിന്റെ Discord ക്രമീകരണങ്ങളിൽ എന്റെ പ്രവർത്തനം പങ്കിടാനുള്ള ഓപ്ഷൻ പരിശോധിക്കുക.</string>
     <string name="discord_browsing">ബ്രൗസ് ചെയ്യുന്നു</string>

@@ -267,19 +267,19 @@ def run_session(classpath, java, root):
         "org.freedesktop.secrets", "/org/freedesktop/secrets", "org.freedesktop.Secret.Service", "SetAlias",
         GLib.Variant("(so)", ("default", collection)), None, Gio.DBusCallFlags.NONE, 5000, None,
     )
-    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.metrolist.desktop",
+    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.noctone.desktop",
         "schema", "metrolist-settings", "account", "desktop-secrets", input="#Metrolist desktop secrets")
     probe("duplicate-keyrings")
     probe("recovered", "innerTubeCookie=SAPISID=last-login", "lyricsDeepLApiKey=fake-duplicate-keyrings",
           "lastFmSession=lastfm-while-service-absent", "discordAccessToken=fake-discord")
-    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.metrolist.desktop",
+    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.noctone.desktop",
         "schema", "metrolist-settings", "account", "desktop-secrets", input="innerTubeCookie=SAPISID=stale-duplicate")
     probe("clear-duplicates")
     probe("cleared")
 
-    run("secret-tool", "clear", "service", "com.metrolist.desktop", "schema", "metrolist-settings",
+    run("secret-tool", "clear", "service", "com.noctone.desktop", "schema", "metrolist-settings",
         "account", "desktop-secrets")
-    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.metrolist.desktop",
+    run("secret-tool", "store", "--label=Metrolist Desktop Secrets", "service", "com.noctone.desktop",
         "schema", "metrolist-settings", "account", "desktop-secrets", input="#Metrolist desktop secrets")
     lock()
     probe("default-keyring")
@@ -309,7 +309,7 @@ def run_session(classpath, java, root):
         set_secret(path, secret)
 
     unlock()
-    attributes = {"service": "com.metrolist.desktop", "schema": "metrolist-settings", "account": "desktop-secrets"}
+    attributes = {"service": "com.noctone.desktop", "schema": "metrolist-settings", "account": "desktop-secrets"}
     stale = b"innerTubeCookie=SAPISID=locked-duplicate\nlastFmSession=locked-lastfm"
     login_item, prompt = call(
         "/org/freedesktop/secrets/collection/login", "org.freedesktop.Secret.Collection", "CreateItem",

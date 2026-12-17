@@ -267,10 +267,10 @@
     <string name="open_github_profile">Otwórz profil na GitHubie</string>
     <string name="sponsor_developer">Wesprzyj</string>
     <string name="credits_license_name">Licencja</string>
-    <string name="credits_license_desc">Aplikacja Metrolist jest dostępna na licencji GPL-3.0</string>
+    <string name="credits_license_desc">Noctone oparty jest na Metrolist i udostępniany na licencji GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Tryb programisty jest już aktywny</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Słucha Noctone</string>
+    <string name="discord_listen_to_noctone">Słucha Noctone</string>
     <string name="discord_login_description">Połącz konto Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Stan</string>
@@ -1402,7 +1402,7 @@
     <string name="menu_keyboard_shortcuts">Skróty klawiaturowe</string>
     <string name="menu_application_logs">Dzienniki zdarzeń aplikacji</string>
     <string name="menu_report_issue">Zgłoś problem…</string>
-    <string name="menu_about_metrolist">O Noctone</string>
+    <string name="menu_about_noctone">O Noctone</string>
     <string name="menu_song">Utwór</string>
     <string name="menu_stop">Stop</string>
     <string name="menu_go_to_current_song">Przejdź do bieżącego utworu</string>
@@ -1644,7 +1644,7 @@
     <string name="tray_show_window">Pokaż okno</string>
     <string name="tray_show_miniplayer">Pokaż miniodtwarzacz</string>
     <string name="tray_settings">Ustawienia</string>
-    <string name="tray_quit_metrolist">Wyjdź z Noctone</string>
+    <string name="tray_quit_noctone">Wyjdź z Noctone</string>
     <string name="sign_in_discord">Zaloguj się na konto Discord</string>
     <string name="discord_sign_in_unavailable">Logowanie przez Discorda niedostępne</string>
     <string name="sign_in_youtube_music">Zaloguj się do YouTube Music</string>
@@ -1872,7 +1872,7 @@
     <string name="available_devices">Dostępne urządzenia</string>
     <string name="no_device_connected">Brak połączonych urządzeń</string>
     <string name="no_device_found">Nie znaleziono urządzeń</string>
-    <string name="no_compatible_devices">Nie znaleziono urządzenia zgodnego z Google Cast, FCast, DLNA ani Metrolist.</string>
+    <string name="no_compatible_devices">Nie znaleziono urządzenia zgodnego z Google Cast, FCast, DLNA ani Noctone.</string>
     <string name="show_player_cast_button">Przycisk przesyłania</string>
     <string name="show_player_video_button">Przełącznik dźwięku i wideo</string>
     <string name="onboarding_language_lyrics_description">Wybierz język aplikacji i sposób wyświetlania tekstów piosenek.</string>
@@ -2250,7 +2250,7 @@
     <string name="song_count_with_hidden">%1$s, %2$s</string>
     <string name="settings_storage_summary">%1$s użyte • %2$s wolne</string>
     <string name="live">Na żywo</string>
-    <string name="equalizer_usage_warning">Zespół Metrolist nie ponosi odpowiedzialności za używanie MetroEQ.</string>
+    <string name="equalizer_usage_warning">Zespół Noctone nie ponosi odpowiedzialności za używanie MetroEQ.</string>
     <string name="playlist_cover_updated">Zaktualizowano okładkę playlisty</string>
     <string name="playlist_cover_removed">Usunięto niestandardową okładkę</string>
     <string name="login">Logowanie</string>
@@ -2663,15 +2663,15 @@
     <string name="search_episodes">Wyszukaj odcinki</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Przełącz na wideo</string>
-    <string name="matugen_colors_description">Używa palety kolorów z tapety zapisywanej przez program Matugen w pliku ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Używa palety kolorów z tapety zapisywanej przez program Matugen w pliku ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Kolory Matugen</string>
     <string name="recently_played">Ostatnio odtwarzane</string>
     <string name="search_online_short">Online</string>
     <string name="lyrics_search_online_query">%1$s %2$s tekst</string>
     <string name="classic_recommendations">Klasyczne rekomendacje</string>
-    <string name="classic_recommendations_desc">Tworzy Szybki wybór na podstawie Twojej historii słuchania i odtwarza spersonalizowaną kolejkę Następne z YouTube po kolei, tak jak w Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Odtwarza spersonalizowaną kolejkę Następne z YouTube po kolei, tak jak w Metrolist 13</string>
+    <string name="classic_recommendations_desc">Tworzy Szybki wybór na podstawie Twojej historii słuchania i odtwarza spersonalizowaną kolejkę Następne z YouTube po kolei, tak jak w klasycznej wersji 13</string>
+    <string name="classic_recommendations_desc_desktop">Odtwarza spersonalizowaną kolejkę Następne z YouTube po kolei, tak jak w klasycznej wersji 13</string>
     <string name="devtools_playback_log_title">Dziennik zdarzeń aplikacji</string>
     <string name="devtools_playback_log_count">Zarejestrowane zdarzenia: %1$d</string>
     <string name="devtools_playback_log_cleared">Wyczyszczono dziennik aplikacji</string>
@@ -2823,7 +2823,7 @@
     <string name="tray_hide_miniplayer">Ukryj miniodtwarzacz</string>
     <string name="clearing_search_history">Czyszczenie historii wyszukiwania…</string>
     <string name="support_prompt_title">Podoba Ci się aplikacja?</string>
-    <string name="support_prompt_message">Wesprzyj twórców aplikacji, aby pomóc w rozwoju Metrolist. Dotknij wybranej osoby, aby otworzyć jej stronę wsparcia.</string>
+    <string name="support_prompt_message">Wesprzyj twórców aplikacji, aby pomóc w rozwoju Noctone. Dotknij wybranej osoby, aby otworzyć jej stronę wsparcia.</string>
     <string name="support_prompt_never_show">Nigdy nie pokazuj tego ponownie</string>
     <string name="automatic_backup">Automatyczna kopia zapasowa</string>
     <string name="automatic_backup_description">Automatycznie zapisuj lokalne kopie zapasowe i zachowuj 10 najnowszych kopii.</string>

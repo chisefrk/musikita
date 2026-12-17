@@ -219,7 +219,7 @@
     <string name="available_devices">Tilgjengelege einingar</string>
     <string name="no_device_connected">Inga eining er tilkopla</string>
     <string name="no_device_found">Fann inga eining</string>
-    <string name="no_compatible_devices">Fann inga eining som er kompatibel med Google Cast, FCast, DLNA eller Metrolist.</string>
+    <string name="no_compatible_devices">Fann inga eining som er kompatibel med Google Cast, FCast, DLNA eller Noctone.</string>
     <string name="show_player_cast_button">Vis castingknapp</string>
     <string name="show_player_video_button">Vis lyd-/videoveljar</string>
     <string name="onboarding_language_lyrics_description">Vel språket i appen og korleis songtekstar blir viste.</string>
@@ -1272,7 +1272,7 @@
     <string name="page_load_failed_with_error">Kunne ikkje laste inn sida: %1$s</string>
     <string name="discord_error_denied">Discord avslo autorisasjonen.</string>
     <string name="song_already_in_playlist">%1$s er allereie i denne spelelista.</string>
-    <string name="tray_quit_metrolist">Avslutt Noctone</string>
+    <string name="tray_quit_noctone">Avslutt Noctone</string>
     <string name="appearance_mini_player">Minispelar</string>
     <string name="artwork">Omslag</string>
     <string name="device_connect_pair_same_account_message">%1$s brukar same konto. Godkjenne denne eininga?</string>
@@ -1281,7 +1281,7 @@
     <string name="artist_monthly_audience">Månadlege lyttarar</string>
     <string name="playback_error_unknown">Ukjend avspelingsfeil.</string>
     <string name="lyrics_romanization_larger_text_description">Vel om songteksten eller romaniseringa skal vere størst når du ser begge.</string>
-    <string name="equalizer_usage_warning">Metrolist-teamet tek ikkje ansvar for din bruk av MetroEQ.</string>
+    <string name="equalizer_usage_warning">Noctone-teamet tek ikkje ansvar for din bruk av MetroEQ.</string>
     <string name="settings_room_blocks_summary">Personar du hindrar i å bli med i romma dine</string>
     <string name="duplicate_song">Duplikat av song</string>
     <string name="no_track_playing">Ingenting blir spela</string>
@@ -1303,7 +1303,7 @@
     <string name="ai_test_connection">Test tilkoplinga</string>
     <string name="listen_together_log_server_error">Tenarfeil</string>
     <string name="clearing_signin_session">Ryddar opp i den ufullførte innloggingsøkta …</string>
-    <string name="menu_about_metrolist">Om Noctone</string>
+    <string name="menu_about_noctone">Om Noctone</string>
     <string name="song_cache_location_internal_desc">Gøymd i applageret</string>
     <string name="about_play_favorite_song">Vil du spele favorittsongen deira?</string>
     <string name="download_not_found">Fann ikkje nedlastinga</string>
@@ -1395,7 +1395,7 @@
     <string name="import_paste_apple_music_link">Lim inn Apple Music-lenkje</string>
     <string name="select_all">Vel alle</string>
     <string name="restore_stage_reading_backup">Les tryggleikskopifila</string>
-    <string name="discord_listen_to_metrolist">Lytt til Noctone</string>
+    <string name="discord_listen_to_noctone">Lytt til Noctone</string>
     <string name="delete_all_recent_searches_question">Slette alle nylege søk?</string>
     <string name="listen_together_custom_server_name">Eigendefinert tenar</string>
     <string name="device_connect_offline">Fråkopla</string>
@@ -2204,7 +2204,7 @@
     <string name="duration">Lengd</string>
     <string name="settings_log_directory_summary">Bla gjennom lagra loggfiler i filhandsamaren</string>
     <string name="token_login_sensitive_warning_generic">IKKJE del tilgangssymbolet.</string>
-    <string name="credits_license_desc">Metrolist er lisensiert under GPL-3.0</string>
+    <string name="credits_license_desc">Noctone er basert på Metrolist og lisensiert under GPL-3.0</string>
     <string name="update_pending">Oppdatering ventar</string>
     <string name="token_login_title">Tilgangssymbol for innlogging</string>
     <string name="metroeq_preset_rock">Rock</string>
@@ -2303,7 +2303,7 @@
     <string name="search_episodes">Søk etter episodar</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Byt til video</string>
-    <string name="matugen_colors_description">Bruk bakgrunnspaletten Matugen skriv til ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Bruk bakgrunnspaletten Matugen skriv til ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen-fargar</string>
     <string name="skip_silence_instant">Hopp over stille med ein gong</string>
@@ -2403,13 +2403,13 @@
         <item quantity="other">%1$d spor · %2$s</item>
     </plurals>
     <string name="classic_recommendations">Klassiske tilrådingar</string>
-    <string name="classic_recommendations_desc">Lag snarval basert på din eigen lyttehistorikk og spel av den personlege YouTube-køen din i rekkjefølgje, som i Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Spel av den personlege YouTube-køen din i rekkjefølgje, som i Metrolist 13</string>
+    <string name="classic_recommendations_desc">Lag snarval basert på din eigen lyttehistorikk og spel av den personlege YouTube-køen din i rekkjefølgje, som i den klassiske versjonen 13</string>
+    <string name="classic_recommendations_desc_desktop">Spel av den personlege YouTube-køen din i rekkjefølgje, som i den klassiske versjonen 13</string>
     <string name="clearing_search_history">Tømmer søkjehistorikken …</string>
     <string name="clearing_search_history_progress">Tømmer søkjehistorikken … %1$d sendt til YouTube Music for sletting</string>
     <string name="credits_desktop_lead">Hovudutviklar for skrivebordsappen</string>
     <string name="support_prompt_title">Likar du appen?</string>
-    <string name="support_prompt_message">Støtt utviklinga av Metrolist ved å støtte utviklarane bak appen. Trykk på ein av dei for å opne støttesida deira.</string>
+    <string name="support_prompt_message">Støtt utviklinga av Noctone ved å støtte utviklarane bak appen. Trykk på ein av dei for å opne støttesida deira.</string>
     <string name="support_prompt_never_show">Ikkje vis dette igjen</string>
     <string name="discord_activity_sharing_hint">Dersom andre ikkje ser musikken din, sjekk «Del aktiviteten min» i Discord-innstillingane for denne kontoen.</string>
     <string name="discord_browsing">Blar</string>

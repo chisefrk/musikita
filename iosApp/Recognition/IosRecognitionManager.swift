@@ -47,7 +47,7 @@ final class IosRecognitionManager {
         let previousCategory = session.category
         let previousMode = session.mode
         let previousOptions = session.categoryOptions
-        // Leave the session active: Metrolist's own player may be using it.
+        // Leave the session active: Noctone's own player may be using it.
         defer { try? session.setCategory(previousCategory, mode: previousMode, options: previousOptions) }
         try session.setCategory(.playAndRecord, mode: .measurement, options: [.mixWithOthers, .defaultToSpeaker])
         try session.setActive(true)

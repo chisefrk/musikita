@@ -1,0 +1,50 @@
+cask "noctone" do
+  arch arm: "arm64", intel: "x64"
+  os macos: "macos", linux: "linux"
+  url_end = on_system_conditional macos: "dmg", linux: "AppImage"
+
+  version "@VERSION@"
+  sha256 arm:          "@MACOS_ARM64_SHA256@",
+         intel:        "@MACOS_X64_SHA256@",
+         arm64_linux:  "@LINUX_ARM64_SHA256@",
+         x86_64_linux: "@LINUX_X64_SHA256@"
+
+  on_macos do
+    depends_on macos: :sequoia
+
+    app "Noctone.app"
+
+    caveats <<~EOS
+      Noctone is not signed or notarized. If macOS blocks the first launch, verify the
+      download, then use Open Anyway in System Settings > Privacy & Security:
+        https://support.apple.com/en-us/102445
+    EOS
+  end
+  on_linux do
+    app_image "noctone-desktop-linux-#{arch}-#{version}.AppImage", target: "Noctone.AppImage"
+  end
+
+  url "https://github.com/chisefrk/musikita/releases/download/v#{version}/noctone-desktop-#{os}-#{arch}-#{version}.#{url_end}"
+  name "Noctone"
+  desc "YouTube Music client"
+  homepage "https://github.com/chisefrk/musikita"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  # An absolute XDG_DATA_HOME replaces ~/.local/share for the WebView profile.
+  xdg_data_home = ENV.fetch("XDG_DATA_HOME", nil)
+  linux_webview = xdg_data_home&.start_with?("/") ? "#{xdg_data_home}/noctone" : "~/.local/share/noctone"
+
+  zap trash: [
+    "~/.cache/noctone",
+    "~/.config/noctone",
+    "~/.local/share/noctone",
+    "~/.local/state/noctone",
+    "~/Library/Application Support/Noctone",
+    "~/Library/Saved Application State/com.noctone.desktop.savedState",
+    linux_webview,
+  ]
+end

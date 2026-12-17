@@ -543,7 +543,7 @@ private fun MetrolistIOSContent() {
                     if (isCrashReportingAvailable()) Settings.shared.sentryEnabled = consent
                     Settings.shared.iosOnboardingComplete = true
                     showOnboarding = false
-                    if (login) handleOpenUrl("metrolist://login")
+                    if (login) handleOpenUrl("noctone://login")
                     if (restore) initialSettingsPage = SettingsPageId.BACKUP_RESTORE
                 }
             }

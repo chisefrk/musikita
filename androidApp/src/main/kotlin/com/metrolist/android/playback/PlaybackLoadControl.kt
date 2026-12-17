@@ -72,7 +72,7 @@ private class PlaybackLoadControl(
                 ?.uri
         val isNetworkAudioUri =
             uri?.scheme in listOf("http", "https") ||
-                (uri?.scheme == "metrolist" && uri.host == "sabr")
+                (uri?.scheme == "noctone" && uri.host == "sabr")
         val hasVideoTrack = trackSelections.any { it?.trackGroup?.type == C.TRACK_TYPE_VIDEO }
         usesVideoTracks = hasVideoTrack
         usesAudioBursts =

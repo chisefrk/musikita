@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Write an AltStore/SideStore source for a stable release IPA.
 
-The release publishes it as `metrolist-altstore.json`, so the stable source URL is
-https://github.com/MetrolistGroup/Metrolist/releases/latest/download/metrolist-altstore.json.
+The release publishes it as `noctone-altstore.json`, so the stable source URL is
+https://github.com/chisefrk/musikita/releases/latest/download/noctone-altstore.json.
 """
 
 import argparse
@@ -17,14 +17,14 @@ MIN_OS_VERSION = "15.0"
 def source(repository: str, version: str, ipa: Path, date: str) -> dict:
     raw = f"https://raw.githubusercontent.com/{repository}/v{version}"
     return {
-        "name": "Metrolist",
+        "name": "Noctone",
         "identifier": "com.metrolist.source",
         "website": f"https://github.com/{repository}",
         "apps": [
             {
-                "name": "Metrolist",
+                "name": "Noctone",
                 "bundleIdentifier": BUNDLE_ID,
-                "developerName": "MetrolistGroup",
+                "developerName": "Chisefrk",
                 "localizedDescription": "A Material Design YouTube Music client.",
                 "iconURL": f"{raw}/fastlane/metadata/android/en-US/images/icon.png",
                 "versions": [

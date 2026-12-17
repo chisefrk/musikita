@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Noctone
+Comment=YouTube Music desktop client
+Exec=/usr/bin/noctone %u
+Icon=noctone
+Terminal=false
+StartupWMClass=Noctone
+Categories=AudioVideo;Player;
+MimeType=x-scheme-handler/noctone;x-scheme-handler/metrolist;x-scheme-handler/metrolist-auth;

@@ -250,10 +250,10 @@
     <string name="open_github_profile">GitHub ప్రొఫైల్ తెరవండి</string>
     <string name="sponsor_developer">డెవలపర్‌కు ఆర్థిక సహాయం చేయండి</string>
     <string name="credits_license_name">లైసెన్స్</string>
-    <string name="credits_license_desc">Metrolistకు GPL-3.0 లైసెన్స్ వర్తిస్తుంది</string>
+    <string name="credits_license_desc">Noctone, Metrolist ఆధారంగా రూపొందించబడింది మరియు GPL-3.0 లైసెన్స్ కింద అందుబాటులో ఉంది</string>
     <string name="devmode_already_active" translatable="true">డెవలపర్ మోడ్ ఇప్పటికే పని చేస్తోంది</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Noctoneలో వినండి</string>
+    <string name="discord_listen_to_noctone">Noctoneలో వినండి</string>
     <string name="discord_login_description">మీ Discord ఖాతాను కనెక్ట్ చేయండి</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">స్థితి</string>
@@ -434,7 +434,7 @@
     <string name="available_devices">అందుబాటులో ఉన్న పరికరాలు</string>
     <string name="no_device_connected">ఏ పరికరం కనెక్ట్ కాలేదు</string>
     <string name="no_device_found">ఏ పరికరం కనుగొనబడలేదు</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA లేదా Metrolistకు అనుకూలమైన పరికరం కనుగొనబడలేదు.</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA లేదా Noctoneకు అనుకూలమైన పరికరం కనుగొనబడలేదు.</string>
     <string name="show_player_cast_button">కాస్ట్ బటన్</string>
     <string name="show_player_video_button">ఆడియో/వీడియో ఎంపిక</string>
     <string name="onboarding_language_lyrics_description">యాప్ భాషను, పాటల సాహిత్యం కనిపించే విధానాన్ని ఎంచుకోండి.</string>
@@ -1547,7 +1547,7 @@
     <string name="ai_provider_group_services">అనువాద సేవలు</string>
     <string name="page_load_failed_with_error">పేజీని లోడ్ చేయలేకపోయాం: %1$s</string>
     <string name="song_already_in_playlist">%1$s ఇప్పటికే ఈ ప్లేలిస్ట్‌లో ఉంది.</string>
-    <string name="tray_quit_metrolist">Noctone నుండి నిష్క్రమించండి</string>
+    <string name="tray_quit_noctone">Noctone నుండి నిష్క్రమించండి</string>
     <string name="artwork">ముఖచిత్రం</string>
     <string name="device_connect_pair_same_account_message">%1$s ఇదే ఖాతాను వాడుతోంది. ఈ పరికరాన్ని ఆమోదించాలా?</string>
     <string name="tv_sign_in_warning">రిమోట్‌తో Google సైన్ ఇన్ పేజీలను వాడటం కష్టంగా ఉండవచ్చు. డి-ప్యాడ్‌తో ఏదైనా ఫీల్డ్‌కు వెళ్లలేకపోతే కీబోర్డ్ లేదా మౌస్‌ను కనెక్ట్ చేయండి.</string>
@@ -1555,7 +1555,7 @@
     <string name="artist_monthly_audience">నెలవారీ శ్రోతలు</string>
     <string name="playback_error_unknown">తెలియని ప్లేబ్యాక్ లోపం.</string>
     <string name="lyrics_romanization_larger_text_description">రెండూ కనిపించేటప్పుడు సాహిత్యాన్ని లేదా రోమనీకరణను పెద్దగా చూపాలో ఎంచుకోండి.</string>
-    <string name="equalizer_usage_warning">మీరు MetroEQ వాడే విధానానికి Metrolist బృందం బాధ్యత వహించదు.</string>
+    <string name="equalizer_usage_warning">మీరు MetroEQ వాడే విధానానికి Noctone బృందం బాధ్యత వహించదు.</string>
     <string name="settings_room_blocks_summary">మీ గదుల్లో చేరకుండా మీరు బ్లాక్ చేసినవారు</string>
     <string name="duplicate_song">ఇప్పటికే ఉన్న పాట</string>
     <string name="no_track_playing">ప్లే కావడం లేదు</string>
@@ -1575,7 +1575,7 @@
     <string name="ai_test_connection">కనెక్షన్‌ను పరీక్షించండి</string>
     <string name="listen_together_log_server_error">సర్వర్ లోపం</string>
     <string name="clearing_signin_session">పూర్తి కాని సైన్ ఇన్ సెషన్‌ను క్లియర్ చేస్తోంది…</string>
-    <string name="menu_about_metrolist">Noctone గురించి</string>
+    <string name="menu_about_noctone">Noctone గురించి</string>
     <string name="about_play_favorite_song">వారికి ఇష్టమైన పాటను ప్లే చేయాలనుకుంటున్నారా?</string>
     <string name="download_not_found">డౌన్‌లోడ్ దొరకలేదు</string>
     <string name="playback_error_unable_to_play_link">అభ్యర్థించిన లింక్‌ను ప్లే చేయలేకపోయాం.</string>
@@ -2382,14 +2382,14 @@
     <string name="search_episodes">ఎపిసోడ్‌లను వెతకండి</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">వీడియోకు మారండి</string>
-    <string name="matugen_colors_description">Matugen ~/.config/metrolist/matugen.properties ఫైల్‌లో రాసే వాల్‌పేపర్ రంగులను వాడండి</string>
+    <string name="matugen_colors_description">Matugen ~/.config/noctone/matugen.properties ఫైల్‌లో రాసే వాల్‌పేపర్ రంగులను వాడండి</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen రంగులు</string>
     <string name="classic_recommendations">పాత పద్ధతిలో సిఫార్సులు</string>
-    <string name="classic_recommendations_desc">మీ వినికిడి చరిత్రతో త్వరిత ఎంపికలను రూపొందించి, Metrolist 13లో లాగా YouTube మీ కోసం ఎంచుకున్న తదుపరి పాటలను వరుసగా ప్లే చేయండి</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13లో లాగా YouTube మీ కోసం ఎంచుకున్న తదుపరి పాటలను వరుసగా ప్లే చేయండి</string>
+    <string name="classic_recommendations_desc">మీ వినికిడి చరిత్రతో త్వరిత ఎంపికలను రూపొందించి, క్లాసిక్ వెర్షన్ 13లో లాగా YouTube మీ కోసం ఎంచుకున్న తదుపరి పాటలను వరుసగా ప్లే చేయండి</string>
+    <string name="classic_recommendations_desc_desktop">క్లాసిక్ వెర్షన్ 13లో లాగా YouTube మీ కోసం ఎంచుకున్న తదుపరి పాటలను వరుసగా ప్లే చేయండి</string>
     <string name="support_prompt_title">యాప్ నచ్చిందా?</string>
-    <string name="support_prompt_message">Metrolist డెవలపర్లకు మద్దతు ఇచ్చి యాప్ అభివృద్ధికి సహాయపడండి. ఎవరి సహాయ పేజీని తెరవాలనుకుంటే వారి పేరు నొక్కండి.</string>
+    <string name="support_prompt_message">Noctone డెవలపర్లకు మద్దతు ఇచ్చి యాప్ అభివృద్ధికి సహాయపడండి. ఎవరి సహాయ పేజీని తెరవాలనుకుంటే వారి పేరు నొక్కండి.</string>
     <string name="hide_short_songs_desc">సెట్ చేసిన వ్యవధి కంటే తక్కువ నిడివి ఉన్న ప్రివ్యూలు, Shorts ఆడియో, ఇతర పాటలను దాచండి</string>
     <string name="minimum_song_duration">కనీస పాట వ్యవధి</string>
     <string name="support_prompt_never_show">దీన్ని మళ్లీ చూపించవద్దు</string>

@@ -64,7 +64,7 @@ def main():
     reusable = (repository / ".github/workflows/reusable-ios-build.yml").read_text()
     reusable_purged = "\n".join(line for line in reusable.splitlines() if not line.lstrip().startswith("#"))
     assert 'if: inputs.staging-release-tag != \'\'' in reusable_purged
-    assert 'gh release upload "$STAGING_RELEASE_TAG" dist/Metrolist.ipa' in reusable_purged
+    assert 'gh release upload "$STAGING_RELEASE_TAG" dist/Noctone.ipa' in reusable_purged
     assert "if: inputs.build-ipa || inputs.upload-artifact || inputs.staging-release-tag != ''" in reusable_purged
     assert "Build iOS Simulator" not in reusable_purged
     test_job = reusable_purged.split("  build-ios:\n", 1)[1].split("  package-ios:\n", 1)[0]
@@ -100,7 +100,7 @@ def main():
         assert native_cache.split("key: ")[1].strip() == native_restore.split("key: ")[1].strip()
     tests = test_job.split("      - name: Run iOS backend tests\n", 1)[1].split("      - name:", 1)[0]
     package = package_job.split("      - name: Build iOS IPA\n", 1)[1].split("      - name:", 1)[0]
-    assert "-Pmetrolist.sourceRevision=" in tests
+    assert "-Pnoctone.sourceRevision=" in tests
     assert "sourceRevision" not in package, "Published apps must retain commit provenance"
     gradle_props = (repository / "gradle.properties").read_text()
     assert "org.gradle.jvmargs=-Xmx4g" in gradle_props, "Local Gradle daemons must remain bounded"

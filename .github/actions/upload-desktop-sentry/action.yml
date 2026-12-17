@@ -84,8 +84,8 @@ runs:
         test -n "$SENTRY_AUTH_TOKEN"
         meta="desktopApp/build/generated/sentry/sentry-debug-meta.properties"
         bundle_id="$(awk -F= '$1 == "io.sentry.bundle-ids" { print $2; exit }' "$meta")"
-        source_root="${RUNNER_TEMP}/metrolist-sentry-sources"
-        bundle_dir="${RUNNER_TEMP}/metrolist-sentry-jvm"
+        source_root="${RUNNER_TEMP}/noctone-sentry-sources"
+        bundle_dir="${RUNNER_TEMP}/noctone-sentry-jvm"
         if command -v cygpath >/dev/null 2>&1; then
           source_root="$(cygpath -u "$source_root")"
           bundle_dir="$(cygpath -u "$bundle_dir")"

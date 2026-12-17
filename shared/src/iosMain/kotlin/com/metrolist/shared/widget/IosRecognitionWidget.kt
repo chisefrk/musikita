@@ -94,7 +94,7 @@ object IosRecognitionWidget {
                 state = "match",
                 title = result.title,
                 artist = result.artist,
-                openUrl = "metrolist://search?q=${"${result.title} ${result.artist}".encodeURLParameter()}",
+                openUrl = "noctone://search?q=${"${result.title} ${result.artist}".encodeURLParameter()}",
                 palette = palette(null),
                 updatedAtMs = now(),
             )

@@ -43,7 +43,7 @@ internal fun registerDesktopDiscordCallback(displayName: String): Boolean =
                     linuxDiscordLauncher(
                         appImage = System.getenv("APPIMAGE"),
                         launcher = launcher,
-                        packageLauncher = System.getenv("METROLIST_LAUNCHER"),
+                        packageLauncher = System.getenv("NOCTONE_LAUNCHER"),
                     ) ?: return@runCatching false
                 val desktopFile = File(XdgUtils.getSystemXdgDataHome(), "applications/$DISCORD_DESKTOP_FILE")
                 desktopFile.parentFile.mkdirs()
@@ -77,8 +77,8 @@ internal fun linuxDiscordLauncher(
     ) {
         return null
     }
-    val wrapper = File(executable.parentFile, "Metrolist")
-    return if (preferredLauncher == null && executable.name == "Metrolist.bin" && wrapper.canExecute()) wrapper else executable
+    val wrapper = File(executable.parentFile, "Noctone")
+    return if (preferredLauncher == null && executable.name == "Noctone.bin" && wrapper.canExecute()) wrapper else executable
 }
 
 internal fun linuxDiscordDesktopEntry(

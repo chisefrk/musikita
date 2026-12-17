@@ -224,7 +224,7 @@
     <string name="available_devices">Διαθέσιμες συσκευές</string>
     <string name="no_device_connected">Καμία συνδεδεμένη συσκευή</string>
     <string name="no_device_found">Δεν βρέθηκε συσκευή</string>
-    <string name="no_compatible_devices">Δεν βρέθηκε συσκευή συμβατή με Google Cast, FCast, DLNA ή Metrolist.</string>
+    <string name="no_compatible_devices">Δεν βρέθηκε συσκευή συμβατή με Google Cast, FCast, DLNA ή Noctone.</string>
     <string name="show_player_cast_button">Εμφάνιση κουμπιού μετάδοσης</string>
     <string name="show_player_video_button">Εμφάνιση επιλογέα ήχου και βίντεο</string>
     <string name="onboarding_language_lyrics_description">Επιλέξτε τη γλώσσα της εφαρμογής και πώς εμφανίζονται οι στίχοι.</string>
@@ -1293,7 +1293,7 @@
     <string name="page_load_failed_with_error">Αποτυχία φόρτωσης σελίδας: %1$s</string>
     <string name="discord_error_denied">Το Discord αρνήθηκε την εξουσιοδότηση.</string>
     <string name="song_already_in_playlist">Το %1$s υπάρχει ήδη σε αυτή τη λίστα.</string>
-    <string name="tray_quit_metrolist">Έξοδος από το Noctone</string>
+    <string name="tray_quit_noctone">Έξοδος από το Noctone</string>
     <string name="appearance_mini_player">Μίνι αναπαραγωγέας</string>
     <string name="artwork">Εικόνα</string>
     <string name="device_connect_pair_same_account_message">Η συσκευή %1$s χρησιμοποιεί τον ίδιο λογαριασμό. Να εγκριθεί αυτή η συσκευή;</string>
@@ -1302,7 +1302,7 @@
     <string name="artist_monthly_audience">Μηνιαίο κοινό</string>
     <string name="playback_error_unknown">Άγνωστο σφάλμα αναπαραγωγής.</string>
     <string name="lyrics_romanization_larger_text_description">Επιλέξτε αν θα εμφανίζονται μεγαλύτεροι οι στίχοι ή η λατινική μεταγραφή όταν προβάλλονται μαζί.</string>
-    <string name="equalizer_usage_warning">Η ομάδα του Metrolist δεν αναλαμβάνει καμία ευθύνη για τη χρήση του MetroEQ από εσάς.</string>
+    <string name="equalizer_usage_warning">Η ομάδα του Noctone δεν αναλαμβάνει καμία ευθύνη για τη χρήση του MetroEQ από εσάς.</string>
     <string name="duplicate_song">Διπλότυπο τραγούδι</string>
     <string name="no_track_playing">Δεν παίζει τίποτα</string>
     <string name="no_shortcuts_matching">Δεν βρέθηκαν συντομεύσεις που να ταιριάζουν με %1$s</string>
@@ -1321,7 +1321,7 @@
     <string name="ai_test_connection">Δοκιμή σύνδεσης</string>
     <string name="listen_together_log_server_error">Σφάλμα διακομιστή</string>
     <string name="clearing_signin_session">Εκκαθάριση της ημιτελούς συνεδρίας σύνδεσης…</string>
-    <string name="menu_about_metrolist">Σχετικά με το Noctone</string>
+    <string name="menu_about_noctone">Σχετικά με το Noctone</string>
     <string name="song_cache_location_internal_desc">Κρυφή στον χώρο αποθήκευσης της εφαρμογής</string>
     <string name="about_play_favorite_song">Θέλετε να ακούσετε το αγαπημένο τραγούδι αυτού του ατόμου;</string>
     <string name="download_not_found">Η λήψη δεν βρέθηκε</string>
@@ -1406,7 +1406,7 @@
     <string name="import_paste_apple_music_link">Επικόλληση συνδέσμου Apple Music</string>
     <string name="select_all">Επιλογή όλων</string>
     <string name="restore_stage_reading_backup">Ανάγνωση αρχείου αντιγράφου ασφαλείας</string>
-    <string name="discord_listen_to_metrolist">Ακούστε στο Noctone</string>
+    <string name="discord_listen_to_noctone">Ακούστε στο Noctone</string>
     <string name="delete_all_recent_searches_question">Να διαγραφούν όλες οι πρόσφατες αναζητήσεις;</string>
     <string name="listen_together_custom_server_name">Προσαρμοσμένος διακομιστής</string>
     <string name="device_connect_offline">Εκτός σύνδεσης</string>
@@ -2261,7 +2261,7 @@
     <string name="search_episodes">Αναζήτηση επεισοδίων</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Μετάβαση σε βίντεο</string>
-    <string name="matugen_colors_description">Χρήση της παλέτας ταπετσαρίας που αποθηκεύει το Matugen στο ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Χρήση της παλέτας ταπετσαρίας που αποθηκεύει το Matugen στο ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Χρώματα Matugen</string>
     <string name="close">Κλείσιμο</string>
@@ -2322,7 +2322,7 @@
     <string name="discord_state">Κατάσταση</string>
     <string name="new_episodes">Νέα επεισόδια</string>
     <string name="continue_action">Συνέχεια</string>
-    <string name="credits_license_desc">Το Metrolist διατίθεται με την άδεια GPL-3.0</string>
+    <string name="credits_license_desc">Το Noctone βασίζεται στο Metrolist και διατίθεται με άδεια GPL-3.0</string>
     <string name="lyrics_line_spacing">Διάστιχο στίχων</string>
     <string name="play_pause">Αναπαραγωγή/παύση</string>
     <string name="album_art">Εξώφυλλο άλμπουμ</string>
@@ -2405,13 +2405,13 @@
         <item quantity="other">%1$d κομμάτια · %2$s</item>
     </plurals>
     <string name="classic_recommendations">Κλασικές προτάσεις</string>
-    <string name="classic_recommendations_desc">Δημιουργία γρήγορων επιλογών από το ιστορικό ακρόασής σας και αναπαραγωγή των προσωπικών σας προτάσεων από την ενότητα «Ακολουθούν» του YouTube με τη σειρά, όπως στο Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Αναπαραγωγή των προσωπικών σας προτάσεων από την ενότητα «Ακολουθούν» του YouTube με τη σειρά, όπως στο Metrolist 13</string>
+    <string name="classic_recommendations_desc">Δημιουργία γρήγορων επιλογών από το ιστορικό ακρόασής σας και αναπαραγωγή των προσωπικών σας προτάσεων από την ενότητα «Ακολουθούν» του YouTube με τη σειρά, όπως στην κλασική έκδοση 13</string>
+    <string name="classic_recommendations_desc_desktop">Αναπαραγωγή των προσωπικών σας προτάσεων από την ενότητα «Ακολουθούν» του YouTube με τη σειρά, όπως στην κλασική έκδοση 13</string>
     <string name="clearing_search_history">Εκκαθάριση ιστορικού αναζήτησης…</string>
     <string name="clearing_search_history_progress">Εκκαθάριση ιστορικού αναζήτησης… Υποβλήθηκαν στο YouTube Music για διαγραφή: %1$d</string>
     <string name="credits_desktop_lead">Επικεφαλής ανάπτυξης για υπολογιστές</string>
     <string name="support_prompt_title">Σας αρέσει η εφαρμογή;</string>
-    <string name="support_prompt_message">Στηρίξτε την ανάπτυξη του Metrolist ενισχύοντας τους προγραμματιστές του. Πατήστε ένα όνομα για να ανοίξετε τη σελίδα υποστήριξης του συγκεκριμένου ατόμου.</string>
+    <string name="support_prompt_message">Στηρίξτε την ανάπτυξη του Noctone ενισχύοντας τους προγραμματιστές του. Πατήστε ένα όνομα για να ανοίξετε τη σελίδα υποστήριξης του συγκεκριμένου ατόμου.</string>
     <string name="support_prompt_never_show">Να μην εμφανιστεί ξανά</string>
     <string name="discord_activity_sharing_hint">Αν οι άλλοι δεν βλέπουν τη μουσική σας, ελέγξτε την επιλογή «Κοινοποίηση της δραστηριότητάς μου» στις ρυθμίσεις Discord αυτού του λογαριασμού.</string>
     <string name="discord_browsing">Περιήγηση</string>

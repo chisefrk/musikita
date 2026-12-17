@@ -253,10 +253,10 @@
     <string name="open_github_profile">Otvoriť profil na GitHube</string>
     <string name="sponsor_developer">Podporiť vývojára</string>
     <string name="credits_license_name">Licencia</string>
-    <string name="credits_license_desc">Na Metrolist sa vzťahuje licencia GPL-3.0</string>
+    <string name="credits_license_desc">Noctone vychádza z Metrolistu a je licencovaný pod GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Režim vývojára je už aktívny</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Vypočujte si Noctone</string>
+    <string name="discord_listen_to_noctone">Vypočujte si Noctone</string>
     <string name="discord_login_description">Prepojte svoj účet Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Stav</string>
@@ -679,7 +679,7 @@
     <string name="available_devices">Dostupné zariadenia</string>
     <string name="no_device_connected">Žiadne pripojené zariadenie</string>
     <string name="no_device_found">Nenašlo sa žiadne zariadenie</string>
-    <string name="no_compatible_devices">Nenašlo sa zariadenie kompatibilné s Google Cast, FCast, DLNA alebo Metrolist.</string>
+    <string name="no_compatible_devices">Nenašlo sa zariadenie kompatibilné s Google Cast, FCast, DLNA alebo Noctone.</string>
     <string name="show_player_cast_button">Zobraziť tlačidlo prenášania</string>
     <string name="show_player_video_button">Zobraziť prepínač zvuku a videa</string>
     <string name="onboarding_language_lyrics_description">Vyberte jazyk aplikácie a spôsob zobrazenia textov piesní.</string>
@@ -1711,12 +1711,12 @@
     <string name="ai_provider_group_services">Prekladateľské služby</string>
     <string name="page_load_failed_with_error">Stránku sa nepodarilo načítať: %1$s</string>
     <string name="song_already_in_playlist">%1$s už je v tomto playliste.</string>
-    <string name="tray_quit_metrolist">Ukončiť Noctone</string>
+    <string name="tray_quit_noctone">Ukončiť Noctone</string>
     <string name="artwork">Obal</string>
     <string name="tv_sign_in_warning">Ovládanie prihlasovacích stránok Googlu diaľkovým ovládačom môže byť náročné. Ak sa smerovými tlačidlami nedostanete k niektorému poľu, pripojte klávesnicu alebo myš.</string>
     <string name="playback_error_unknown">Neznáma chyba prehrávania.</string>
     <string name="lyrics_romanization_larger_text_description">Vyberte, či sa pri súčasnom zobrazení zväčší text piesne alebo prepis do latinky.</string>
-    <string name="equalizer_usage_warning">Tím Metrolist nenesie žiadnu zodpovednosť za vaše používanie MetroEQ.</string>
+    <string name="equalizer_usage_warning">Tím Noctone nenesie žiadnu zodpovednosť za vaše používanie MetroEQ.</string>
     <string name="duplicate_song">Duplicitná skladba</string>
     <string name="no_track_playing">Nič sa neprehráva</string>
     <string name="no_shortcuts_matching">Výrazu %1$s nezodpovedajú žiadne skratky</string>
@@ -1731,7 +1731,7 @@
     <string name="ai_test_connection">Otestovať pripojenie</string>
     <string name="listen_together_log_server_error">Chyba servera</string>
     <string name="clearing_signin_session">Odstraňuje sa nedokončená prihlasovacia relácia…</string>
-    <string name="menu_about_metrolist">O aplikácii Noctone</string>
+    <string name="menu_about_noctone">O aplikácii Noctone</string>
     <string name="about_play_favorite_song">Chcete prehrať obľúbenú skladbu tejto osoby?</string>
     <string name="download_not_found">Sťahovanie sa nenašlo</string>
     <string name="playback_error_unable_to_play_link">Požadovaný odkaz sa nedá prehrať.</string>
@@ -2349,7 +2349,7 @@
     <string name="search_episodes">Hľadať epizódy</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Prepnúť na video</string>
-    <string name="matugen_colors_description">Použiť paletu farieb tapety, ktorú Matugen zapisuje do súboru ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Použiť paletu farieb tapety, ktorú Matugen zapisuje do súboru ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Farby z Matugenu</string>
     <string name="skip_silence_instant">Okamžité preskočenie ticha</string>
@@ -2436,12 +2436,12 @@
         <item quantity="other">%1$d skladieb · %2$s</item>
     </plurals>
     <string name="classic_recommendations">Klasické odporúčania</string>
-    <string name="classic_recommendations_desc">Zostaviť rýchle výbery z vašej histórie počúvania a prehrávať ďalšie skladby odporúčané pre vás službou YouTube v pôvodnom poradí ako v aplikácii Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Prehrávať ďalšie skladby odporúčané pre vás službou YouTube v pôvodnom poradí ako v aplikácii Metrolist 13</string>
+    <string name="classic_recommendations_desc">Zostaviť rýchle výbery z vašej histórie počúvania a prehrávať ďalšie skladby odporúčané pre vás službou YouTube v pôvodnom poradí ako v klasickej verzii 13</string>
+    <string name="classic_recommendations_desc_desktop">Prehrávať ďalšie skladby odporúčané pre vás službou YouTube v pôvodnom poradí ako v klasickej verzii 13</string>
     <string name="clearing_search_history">Vymazáva sa história vyhľadávania…</string>
     <string name="clearing_search_history_progress">Vymazáva sa história vyhľadávania… Počet položiek odoslaných do YouTube Music na odstránenie: %1$d</string>
     <string name="support_prompt_title">Páči sa vám aplikácia?</string>
-    <string name="support_prompt_message">Podporte vývoj aplikácie Metrolist príspevkom jej vývojárom. Ťuknutím na meno otvoríte stránku podpory daného vývojára.</string>
+    <string name="support_prompt_message">Podporte vývoj aplikácie Noctone príspevkom jej vývojárom. Ťuknutím na meno otvoríte stránku podpory daného vývojára.</string>
     <string name="support_prompt_never_show">Už nezobrazovať</string>
     <string name="discord_activity_sharing_hint">Ak ostatní nevidia vašu hudbu, skontrolujte možnosť zdieľania aktivity v nastaveniach tohto účtu na Discorde.</string>
     <string name="discord_browsing">Prehliadanie</string>

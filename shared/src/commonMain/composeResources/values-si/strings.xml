@@ -49,7 +49,7 @@
     <string name="available_devices">ලබා ගත හැකි උපාංග</string>
     <string name="no_device_connected">උපාංගයක් සම්බන්ධ කර නැත</string>
     <string name="no_device_found">උපාංගයක් හමු නොවීය</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA හෝ Metrolist සමඟ ගැළපෙන උපාංගයක් හමු නොවීය.</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA හෝ Noctone සමඟ ගැළපෙන උපාංගයක් හමු නොවීය.</string>
     <string name="show_player_cast_button">විකාශන බොත්තම පෙන්වන්න</string>
     <string name="show_player_video_button">ශ්‍රව්‍ය/දෘශ්‍ය තේරීම පෙන්වන්න</string>
     <string name="onboarding_language_lyrics_description">යෙදුමේ භාෂාව සහ ගී පද පෙන්වන ආකාරය තෝරන්න.</string>
@@ -1196,7 +1196,7 @@
     <string name="page_load_failed_with_error">පිටුව පූරණය කිරීම අසාර්ථකයි: %1$s</string>
     <string name="discord_error_denied">Discord අවසර දීම ප්‍රතික්ෂේප කළේය.</string>
     <string name="song_already_in_playlist">%1$s දැනටමත් මෙම ධාවන ලැයිස්තුවේ ඇත.</string>
-    <string name="tray_quit_metrolist">Noctone වෙතින් පිටවන්න</string>
+    <string name="tray_quit_noctone">Noctone වෙතින් පිටවන්න</string>
     <string name="appearance_mini_player">කුඩා වාදකය</string>
     <string name="artwork">රූපය</string>
     <string name="device_connect_pair_same_account_message">%1$s එකම ගිණුම භාවිත කරයි. මෙම උපාංගය අනුමත කරන්නද?</string>
@@ -1205,7 +1205,7 @@
     <string name="artist_monthly_audience">මාසික ශ්‍රාවක පිරිස</string>
     <string name="playback_error_unknown">නොදන්නා වාදන දෝෂයක්.</string>
     <string name="lyrics_romanization_larger_text_description">දෙකම පෙන්වන විට ගී පද හෝ ලතින් අක්ෂර පරිවර්තනය හෝ වඩා විශාලව පෙන්විය යුතු දැයි තෝරන්න.</string>
-    <string name="equalizer_usage_warning">ඔබ MetroEQ භාවිත කිරීම සම්බන්ධයෙන් Metrolist කණ්ඩායම කිසිදු වගකීමක් භාර නොගනී.</string>
+    <string name="equalizer_usage_warning">ඔබ MetroEQ භාවිත කිරීම සම්බන්ධයෙන් Noctone කණ්ඩායම කිසිදු වගකීමක් භාර නොගනී.</string>
     <string name="copied">පසුරු පුවරුවට පිටපත් කළා</string>
     <string name="settings_room_blocks_summary">ඔබේ කාමරවලට එක්වීම ඔබ අවහිර කළ අය</string>
     <string name="duplicate_song">ගීතයේ අනුපිටපත</string>
@@ -1229,7 +1229,7 @@
     <string name="appearance_misc">වෙනත්</string>
     <string name="listen_together_log_server_error">සේවාදායක දෝෂයක්</string>
     <string name="clearing_signin_session">නිම නොකළ පිවිසුම් සැසිය හිස් කරමින්…</string>
-    <string name="menu_about_metrolist">Noctone ගැන</string>
+    <string name="menu_about_noctone">Noctone ගැන</string>
     <string name="retry">යළි උත්සාහ කරන්න</string>
     <string name="song_cache_location_internal_desc">යෙදුමේ ආචයනයේ සඟවා ඇත</string>
     <string name="about_play_favorite_song">ඔවුන්ගේ ප්‍රියතම ගීතය වාදනය කිරීමට ඔබට අවශ්‍යද?</string>
@@ -1332,7 +1332,7 @@
     <string name="import_paste_apple_music_link">Apple Music සබැඳිය අලවන්න</string>
     <string name="select_all">සියල්ල තෝරන්න</string>
     <string name="restore_stage_reading_backup">උපස්ථ ගොනුව කියවීම</string>
-    <string name="discord_listen_to_metrolist">Noctone වෙත සවන් දෙන්න</string>
+    <string name="discord_listen_to_noctone">Noctone වෙත සවන් දෙන්න</string>
     <string name="delete_all_recent_searches_question">සියලු මෑත සෙවුම් මකන්නද?</string>
     <string name="listen_together_custom_server_name">අභිරුචි සේවාදායකය</string>
     <string name="device_connect_offline">නොබැඳි</string>
@@ -2220,7 +2220,7 @@
     <string name="settings_log_directory_summary">ඔබේ ගොනු කළමනාකරු තුළ සුරැකි සටහන් ගොනු පිරික්සන්න</string>
     <string name="action_login">පිවිසෙන්න</string>
     <string name="token_login_sensitive_warning_generic">ටෝකනය කිසිසේත් බෙදා නොගන්න.</string>
-    <string name="credits_license_desc">Metrolist සඳහා GPL-3.0 යටතේ බලපත්‍ර ලබා දී ඇත</string>
+    <string name="credits_license_desc">Noctone, Metrolist මත පදනම් වූවක් වන අතර GPL-3.0 බලපත්‍රය යටතේ නිකුත් කර ඇත</string>
     <string name="update_pending">යාවත්කාලීන කිරීම පොරොත්තුවෙන්</string>
     <string name="token_login_title">පිවිසුම් ටෝකනය</string>
     <string name="metroeq_preset_rock">රොක්</string>
@@ -2330,7 +2330,7 @@
     <string name="search_episodes">කථාංග සොයන්න</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">වීඩියෝ වෙත මාරු වන්න</string>
-    <string name="matugen_colors_description">Matugen විසින් ~/.config/metrolist/matugen.properties වෙත ලියන පසුබිම් රූපයේ වර්ණ මාලාව භාවිත කරන්න</string>
+    <string name="matugen_colors_description">Matugen විසින් ~/.config/noctone/matugen.properties වෙත ලියන පසුබිම් රූපයේ වර්ණ මාලාව භාවිත කරන්න</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Matugen වර්ණ</string>
     <plurals name="n_selected">
@@ -2403,13 +2403,13 @@
         <item quantity="other">ගීත %1$dක් · %2$s</item>
     </plurals>
     <string name="classic_recommendations">පැරණි නිර්දේශ ක්‍රමය</string>
-    <string name="classic_recommendations_desc">Metrolist 13 මෙන් ඔබ සවන් දුන් ඉතිහාසයෙන් ඉක්මන් තේරීම් සාදා YouTube ඔබට ඊළඟට යෝජනා කරන ගීත පිළිවෙළට වාදනය කරන්න</string>
-    <string name="classic_recommendations_desc_desktop">Metrolist 13 මෙන් YouTube ඔබට ඊළඟට යෝජනා කරන ගීත පිළිවෙළට වාදනය කරන්න</string>
+    <string name="classic_recommendations_desc">සම්භාව්‍ය අනුවාදය 13 මෙන් ඔබ සවන් දුන් ඉතිහාසයෙන් ඉක්මන් තේරීම් සාදා YouTube ඔබට ඊළඟට යෝජනා කරන ගීත පිළිවෙළට වාදනය කරන්න</string>
+    <string name="classic_recommendations_desc_desktop">සම්භාව්‍ය අනුවාදය 13 මෙන් YouTube ඔබට ඊළඟට යෝජනා කරන ගීත පිළිවෙළට වාදනය කරන්න</string>
     <string name="clearing_search_history">සෙවුම් ඉතිහාසය හිස් කරමින්…</string>
     <string name="clearing_search_history_progress">සෙවුම් ඉතිහාසය හිස් කරමින්… ඉවත් කිරීමට %1$dක් YouTube Music වෙත යවා ඇත</string>
     <string name="credits_desktop_lead">ප්‍රධාන ඩෙස්ක්ටොප් සංවර්ධක</string>
     <string name="support_prompt_title">යෙදුමට කැමතිද?</string>
-    <string name="support_prompt_message">Metrolist සංවර්ධකයන්ට සහාය දී යෙදුමේ සංවර්ධනයට දායක වන්න. සහාය පිටුව විවෘත කිරීමට අදාළ සංවර්ධකයාගේ නම තට්ටු කරන්න.</string>
+    <string name="support_prompt_message">Noctone සංවර්ධකයන්ට සහාය දී යෙදුමේ සංවර්ධනයට දායක වන්න. සහාය පිටුව විවෘත කිරීමට අදාළ සංවර්ධකයාගේ නම තට්ටු කරන්න.</string>
     <string name="support_prompt_never_show">මෙය නැවත නොපෙන්වන්න</string>
     <string name="discord_activity_sharing_hint">ඔබේ සංගීතය අන් අයට නොපෙනේ නම් මෙම ගිණුමේ Discord සැකසීම් තුළ මගේ ක්‍රියාකාරකම් බෙදාගැනීමේ විකල්පය පරීක්ෂා කරන්න.</string>
     <string name="discord_browsing">පිරික්සමින්</string>

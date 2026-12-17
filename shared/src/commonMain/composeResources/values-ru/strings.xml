@@ -267,10 +267,10 @@
     <string name="open_github_profile">Открыть профиль на GitHub</string>
     <string name="sponsor_developer">Спонсировать разработчика</string>
     <string name="credits_license_name">Лицензия</string>
-    <string name="credits_license_desc">Metrolist распространяется под лицензией GPL-3.0</string>
+    <string name="credits_license_desc">Noctone основан на Metrolist и распространяется по лицензии GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Режим разработчика уже активен</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Слушает в Noctone</string>
+    <string name="discord_listen_to_noctone">Слушает в Noctone</string>
     <string name="discord_login_description">Подключите свой аккаунт Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Состояние</string>
@@ -1401,7 +1401,7 @@
     <string name="menu_keyboard_shortcuts">Сочетания клавиш</string>
     <string name="menu_application_logs">Логи приложения</string>
     <string name="menu_report_issue">Сообщить о проблеме…</string>
-    <string name="menu_about_metrolist">О Noctone</string>
+    <string name="menu_about_noctone">О Noctone</string>
     <string name="menu_song">Песня</string>
     <string name="menu_stop">Стоп</string>
     <string name="menu_go_to_current_song">Перейти к текущей песне</string>
@@ -1643,7 +1643,7 @@
     <string name="tray_show_window">Показать окно</string>
     <string name="tray_show_miniplayer">Показать мини-плеер</string>
     <string name="tray_settings">Настройки</string>
-    <string name="tray_quit_metrolist">Выйти из Noctone</string>
+    <string name="tray_quit_noctone">Выйти из Noctone</string>
     <string name="sign_in_discord">Войти в Discord</string>
     <string name="discord_sign_in_unavailable">Вход в Discord недоступен</string>
     <string name="sign_in_youtube_music">Войти в YouTube Music</string>
@@ -1871,7 +1871,7 @@
     <string name="available_devices">Доступные устройства</string>
     <string name="no_device_connected">Нет подключённых устройств</string>
     <string name="no_device_found">Устройства не найдены</string>
-    <string name="no_compatible_devices">Совместимые устройства Google Cast, FCast, DLNA или Metrolist не найдены.</string>
+    <string name="no_compatible_devices">Совместимые устройства Google Cast, FCast, DLNA или Noctone не найдены.</string>
     <string name="show_player_cast_button">Кнопка трансляции</string>
     <string name="show_player_video_button">Переключатель аудио и видео</string>
     <string name="onboarding_language_lyrics_description">Выберите язык приложения и способ показа текстов песен.</string>
@@ -2450,7 +2450,7 @@
     <string name="playback_event_log_raw_description">Постоянная диагностика воспроизведения. При сбое воспроизведения скопируйте или экспортируйте этот необработанный журнал.</string>
     <string name="playback_event_log_raw_empty">События воспроизведения пока не зарегистрированы. Воспроизведите трек, чтобы собрать диагностические данные.</string>
     <string name="audio_boost">Предусилитель</string>
-    <string name="equalizer_usage_warning">Команда Metrolist не несёт ответственности за использование MetroEQ.</string>
+    <string name="equalizer_usage_warning">Команда Noctone не несёт ответственности за использование MetroEQ.</string>
     <string name="playlist_cover_updated">Обновлена обложка плейлиста</string>
     <string name="playlist_cover_removed">Удалена пользовательская обложка</string>
     <string name="login">Войти</string>
@@ -2658,7 +2658,7 @@
     <string name="desktop_omarchy_unsupported">Noctone не работает на Omarchy. Используйте другой дистрибутив Linux, Windows 10 и выше или macOS.</string>
     <string name="learn_more">Узнать больше</string>
     <string name="duration_three_units">%1$s %2$s %3$s</string>
-    <string name="matugen_colors_description">Использовать палитру обоев, которую Matugen записывает в ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Использовать палитру обоев, которую Matugen записывает в ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s %2$s</string>
     <plurals name="days">
         <item quantity="one">%1$d день</item>
@@ -2675,7 +2675,7 @@
     <string name="updates_nightly_builds">Ночные сборки</string>
     <string name="add_to_library">Добавить в библиотеку</string>
     <string name="support_prompt_title">Нравится приложение?</string>
-    <string name="support_prompt_message">Помогите развитию Metrolist, поддержав его разработчиков. Нажмите на любого из них, чтобы открыть страницу поддержки.</string>
+    <string name="support_prompt_message">Помогите развитию Noctone, поддержав его разработчиков. Нажмите на любого из них, чтобы открыть страницу поддержки.</string>
     <string name="support_prompt_never_show">Больше не показывать</string>
     <string name="updates_force_install">Всё равно установить</string>
     <string name="lastfm_session_expired_title">Сеанс Last.fm истёк</string>
@@ -2707,8 +2707,8 @@
     <string name="lyrics_share_square_image">Квадратное изображение</string>
     <string name="lyrics_share_story_image">Изображение для истории</string>
     <string name="auto_download_saved_collections">Автоскачивание сохранённых альбомов и плейлистов</string>
-    <string name="classic_recommendations_desc">Формировать «Рекомендуем» на основе собственной истории прослушивания и воспроизводить персональную очередь «Далее» от YouTube по порядку, как в Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Воспроизводить персональную очередь «Далее» от YouTube по порядку, как в Metrolist 13</string>
+    <string name="classic_recommendations_desc">Формировать «Рекомендуем» на основе собственной истории прослушивания и воспроизводить персональную очередь «Далее» от YouTube по порядку, как в классической версии 13</string>
+    <string name="classic_recommendations_desc_desktop">Воспроизводить персональную очередь «Далее» от YouTube по порядку, как в классической версии 13</string>
     <string name="clearing_search_history">Очистка истории поиска…</string>
     <string name="widget_expressive_player">Плеер Expressive</string>
     <string name="widget_expressive_description">Обложка в форме капсулы и кнопки с волнистым краем</string>

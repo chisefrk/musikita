@@ -222,7 +222,7 @@ jobs:
           gradle_variant_task="${gradle_variant^}"
           extra_args=()
           if [[ "$VERIFICATION_ONLY" == "true" ]]; then
-            extra_args+=(-Pmetrolist.sourceRevision=)
+            extra_args+=(-Pnoctone.sourceRevision=)
           fi
           if [[ "$BUILD_VARIANT" != "debug" ]]; then
             tasks=(":androidApp:assemble$gradle_variant_task")
@@ -269,7 +269,7 @@ jobs:
           python3 scripts/collect_android_apks.py \
             "androidApp/build/outputs/apk/$APK_SUBDIR" dist "$APP_VERSION" "$BUILD_VARIANT"
           if [[ "$BUILD_VARIANT" == release ]]; then
-            cp "androidApp/build/outputs/mapping/$GRADLE_VARIANT/mapping.txt" dist/Metrolist-mapping.txt
+            cp "androidApp/build/outputs/mapping/$GRADLE_VARIANT/mapping.txt" dist/Noctone-mapping.txt
           fi
 
       - name: Compress and sign the universal APK
@@ -284,7 +284,7 @@ jobs:
           set -euo pipefail
           aligners=("$ANDROID_HOME"/build-tools/*/zipalign)
           tools=$(dirname "${aligners[-1]}")
-          apk=dist/Metrolist.apk
+          apk=dist/Noctone.apk
           "$tools/zipalign" -z 4 "$apk" "$RUNNER_TEMP/aligned.apk"
           mv "$RUNNER_TEMP/aligned.apk" "$apk"
           if [[ -n "$KEYSTORE_PATH" ]]; then

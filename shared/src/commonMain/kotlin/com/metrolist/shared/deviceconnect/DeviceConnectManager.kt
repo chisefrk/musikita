@@ -2801,7 +2801,7 @@ class DeviceConnectManager
 
         companion object {
             internal val FIXED_SERVER_PORTS = 1024..65535
-            const val SERVICE_TYPE = "_metrolist-connect._tcp."
+            const val SERVICE_TYPE = "_noctone-connect._tcp."
             private const val PING_INTERVAL = 5_000L
             private const val AUTO_CONNECT_YIELD = 2_000L
             private const val HEARTBEAT_TIMEOUT = 20_000L

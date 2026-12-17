@@ -49,7 +49,7 @@ private class SerializationProbeType(
 private fun serializationSmoke() {
     val manifest =
         checkNotNull(
-            Thread.currentThread().contextClassLoader.getResourceAsStream("metrolist-serialization-types.tsv"),
+            Thread.currentThread().contextClassLoader.getResourceAsStream("noctone-serialization-types.tsv"),
         )
     val types = manifest.bufferedReader().use { it.readLines() }
     check(types.isNotEmpty())

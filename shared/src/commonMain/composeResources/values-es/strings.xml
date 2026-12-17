@@ -259,10 +259,10 @@
     <string name="open_github_profile">Abrir perfil de GitHub</string>
     <string name="sponsor_developer">Patrocinar al desarrollador</string>
     <string name="credits_license_name">Licencia</string>
-    <string name="credits_license_desc">Metrolist se distribuye bajo la licencia GPL-3.0</string>
+    <string name="credits_license_desc">Noctone se basa en Metrolist y tiene licencia GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Modo desarrollador ya activo</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Escuchar en Noctone</string>
+    <string name="discord_listen_to_noctone">Escuchar en Noctone</string>
     <string name="discord_login_description">Conecta tu cuenta de Discord</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">Estado</string>
@@ -1365,7 +1365,7 @@
     <string name="menu_keyboard_shortcuts">Atajos de teclado</string>
     <string name="menu_application_logs">Registros de la aplicación</string>
     <string name="menu_report_issue">Reportar un problema…</string>
-    <string name="menu_about_metrolist">Acerca de Noctone</string>
+    <string name="menu_about_noctone">Acerca de Noctone</string>
     <string name="menu_song">Canción</string>
     <string name="menu_stop">Detener</string>
     <string name="menu_go_to_current_song">Ir a la canción actual</string>
@@ -1605,7 +1605,7 @@
     <string name="tray_show_window">Mostrar ventana</string>
     <string name="tray_show_miniplayer">Mostrar minireproductor</string>
     <string name="tray_settings">Ajustes</string>
-    <string name="tray_quit_metrolist">Salir de Noctone</string>
+    <string name="tray_quit_noctone">Salir de Noctone</string>
     <string name="sign_in_discord">Iniciar sesión en Discord</string>
     <string name="discord_sign_in_unavailable">Inicio de sesión en Discord no disponible</string>
     <string name="sign_in_youtube_music">Iniciar sesión en YouTube Music</string>
@@ -1842,7 +1842,7 @@
     <string name="available_devices">Dispositivos disponibles</string>
     <string name="no_device_connected">Ningún dispositivo conectado</string>
     <string name="no_device_found">No se encontró ningún dispositivo</string>
-    <string name="no_compatible_devices">No se encontró ningún dispositivo compatible con Google Cast, FCast, DLNA o Metrolist.</string>
+    <string name="no_compatible_devices">No se encontró ningún dispositivo compatible con Google Cast, FCast, DLNA o Noctone.</string>
     <string name="show_player_cast_button">Botón de transmisión</string>
     <string name="show_player_video_button">Selector de audio y vídeo</string>
     <string name="onboarding_language_lyrics_description">Elige el idioma de la aplicación y cómo se muestran las letras.</string>
@@ -2322,7 +2322,7 @@
     <string name="playback_event_log_raw_description">Diagnóstico de reproducción en tiempo real. Copia o exporta este registro sin procesar cuando se interrumpa la reproducción.</string>
     <string name="playback_event_log_raw_empty">Aún no se han registrado eventos de reproducción. Reproduce una pista para capturar datos de diagnóstico.</string>
     <string name="audio_boost">Preamplificador</string>
-    <string name="equalizer_usage_warning">El equipo de Metrolist no asume ninguna responsabilidad por el uso que hagas de MetroEQ.</string>
+    <string name="equalizer_usage_warning">El equipo de Noctone no asume ninguna responsabilidad por el uso que hagas de MetroEQ.</string>
     <string name="playlist_cover_updated">Se ha actualizado la portada de la lista de reproducción</string>
     <string name="playlist_cover_removed">Se ha eliminado la portada personalizada</string>
     <string name="login">Iniciar sesión</string>
@@ -2639,11 +2639,11 @@
     <string name="search_episodes">Buscar episodios</string>
     <string name="duration_three_units">%1$s, %2$s, %3$s</string>
     <string name="switch_to_video">Cambiar a vídeo</string>
-    <string name="matugen_colors_description">Usar la paleta de colores del fondo de pantalla que Matugen guarda en ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Usar la paleta de colores del fondo de pantalla que Matugen guarda en ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s, %2$s</string>
     <string name="matugen_colors">Colores de Matugen</string>
     <string name="support_prompt_title">¿Te gusta la aplicación?</string>
-    <string name="support_prompt_message">Apoya a quienes desarrollan Metrolist. Toca el nombre de una persona para abrir su página de donaciones.</string>
+    <string name="support_prompt_message">Apoya a quienes desarrollan Noctone. Toca el nombre de una persona para abrir su página de donaciones.</string>
     <string name="support_prompt_never_show">No volver a mostrar</string>
     <string name="updates_force_install">Instalar de todos modos</string>
     <string name="account_downloading_nightly_update">Descargando la actualización nocturna</string>
@@ -2653,8 +2653,8 @@
     <string name="lastfm_session_expired_description">Tu sesión de Last.fm ya no es válida. Las reproducciones se guardan y se envían cuando vuelves a iniciar sesión.</string>
     <string name="tray_hide_miniplayer">Ocultar minirreproductor</string>
     <string name="lyrics_search_online_query">%1$s %2$s letra</string>
-    <string name="classic_recommendations_desc">Crea selecciones rápidas a partir de tu propio historial de reproducción y reproduce tu lista personal «A continuación» de YouTube en orden, como en Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">Reproduce tu lista personal «A continuación» de YouTube en orden, como en Metrolist 13</string>
+    <string name="classic_recommendations_desc">Crea selecciones rápidas a partir de tu propio historial de reproducción y reproduce tu lista personal «A continuación» de YouTube en orden, como en la versión clásica 13</string>
+    <string name="classic_recommendations_desc_desktop">Reproduce tu lista personal «A continuación» de YouTube en orden, como en la versión clásica 13</string>
     <string name="appearance_swipe_song_gesture_queue_description">Desliza una canción hacia el borde inicial para quitarla de la cola aunque esté bloqueada</string>
     <string name="slider_standard_buffered">Estándar con buffer</string>
     <string name="song_share_link_description">song.link abre una página con la canción en otros servicios musicales. Los enlaces con marca de tiempo y episodios de podcast siempre usan YouTube Music.</string>

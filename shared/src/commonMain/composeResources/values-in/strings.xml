@@ -1220,7 +1220,7 @@
     <string name="menu_keyboard_shortcuts">Pintasan keyboard</string>
     <string name="menu_application_logs">Log aplikasi</string>
     <string name="menu_report_issue">Laporkan masalah…</string>
-    <string name="menu_about_metrolist">Tentang Noctone</string>
+    <string name="menu_about_noctone">Tentang Noctone</string>
     <string name="menu_song">Lagu</string>
     <string name="menu_back">Kembali</string>
     <string name="menu_new_playlist">Playlist baru</string>
@@ -1270,7 +1270,7 @@
     <string name="tray_show_window">Tampilkan jendela</string>
     <string name="tray_show_miniplayer">Tampilkan pemutar mini</string>
     <string name="tray_settings">Pengaturan</string>
-    <string name="tray_quit_metrolist">Keluar Noctone</string>
+    <string name="tray_quit_noctone">Keluar Noctone</string>
     <string name="sign_in_discord">Masuk ke Discord</string>
     <string name="openrouter_auth_instruction">Tempel kode otorisasi yang ditampilkan OpenRouter di peramban Anda.</string>
     <string name="openrouter_auth_code">Kode otorisasi</string>
@@ -1403,7 +1403,7 @@
     <string name="history_playlist_weekly">Lagu Teratas Mingguan</string>
     <string name="history_playlist_monthly">Lagu Teratas Bulanan</string>
     <string name="queue_youtube_history_when_offline_desc">Aplikasi menyimpan laporan pemutaran di perangkat ini dan mencoba mengirimnya lagi saat koneksi pulih jika aplikasi masih berjalan. Aplikasi tidak mencatat pemutaran saat riwayat dijeda.</string>
-    <string name="discord_listen_to_metrolist">Dengarkan Noctone</string>
+    <string name="discord_listen_to_noctone">Dengarkan Noctone</string>
     <string name="mysterious_fourth_tab">Tab keempat yang misterius</string>
     <string name="lyrics_respect_agent_positioning_desc">Gunakan peran penyanyi untuk menyelaraskan baris lirik, termasuk vokal latar</string>
     <string name="lyrics_behavior">Perilaku lirik</string>
@@ -2512,7 +2512,7 @@
     <string name="blocked_songs_empty">Tidak ada lagu yang diblokir</string>
     <string name="classic_recommendations">Rekomendasi klasik</string>
     <string name="support_prompt_title">Menikmati aplikasinya?</string>
-    <string name="matugen_colors_description">Gunakan palet wallpaper yang ditulis Matugen ke ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">Gunakan palet wallpaper yang ditulis Matugen ke ~/.config/noctone/matugen.properties</string>
     <string name="blocked_songs">Lagu yang diblokir</string>
     <string name="blocked_songs_desc">Pulihkan lagu yang Anda tandai tidak suka atau Anda blokir</string>
     <string name="foreign_import_error_generic">Cadangan tidak bisa diimpor</string>

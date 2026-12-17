@@ -335,7 +335,7 @@
     <string name="available_devices">الأجهزة المتاحة</string>
     <string name="no_device_connected">لا يوجد جهاز متصل</string>
     <string name="no_device_found">لم يتم العثور على جهاز</string>
-    <string name="no_compatible_devices">لم يتم العثور على جهاز متوافق مع Google Cast أو FCast أو DLNA أو Metrolist.</string>
+    <string name="no_compatible_devices">لم يتم العثور على جهاز متوافق مع Google Cast أو FCast أو DLNA أو Noctone.</string>
     <string name="show_player_cast_button">إظهار زر البث</string>
     <string name="show_player_video_button">إظهار محدد الصوت والفيديو</string>
     <string name="onboarding_language_lyrics_description">اختر لغة التطبيق وطريقة عرض كلمات الأغاني.</string>
@@ -1390,7 +1390,7 @@
     <string name="page_load_failed_with_error">فشل تحميل الصفحة: %1$s</string>
     <string name="discord_error_denied">رفض Discord التفويض.</string>
     <string name="song_already_in_playlist">%1$s موجود بالفعل في قائمة التشغيل هذه.</string>
-    <string name="tray_quit_metrolist">إنهاء Noctone</string>
+    <string name="tray_quit_noctone">إنهاء Noctone</string>
     <string name="appearance_mini_player">المشغل المُصغر</string>
     <string name="artwork">الغلاف</string>
     <string name="device_connect_pair_same_account_message">يستخدم %1$s الحساب نفسه. هل توافق على هذا الجهاز؟</string>
@@ -1399,7 +1399,7 @@
     <string name="artist_monthly_audience">الجمهور الشهري</string>
     <string name="playback_error_unknown">خطأ تشغيل غير معروف.</string>
     <string name="lyrics_romanization_larger_text_description">اختر ما يظهر أكبر عند عرض الكلمات والرومنة معًا.</string>
-    <string name="equalizer_usage_warning">لا يتحمل فريق Metrolist أي مسؤولية عن استخدامك لـ MetroEQ.</string>
+    <string name="equalizer_usage_warning">لا يتحمل فريق Noctone أي مسؤولية عن استخدامك لـ MetroEQ.</string>
     <string name="duplicate_song">أغنية مكررة</string>
     <string name="no_track_playing">لا يتم التشغيل</string>
     <string name="no_shortcuts_matching">لا توجد اختصارات تطابق %1$s</string>
@@ -1416,7 +1416,7 @@
     <string name="ai_test_connection">اختبار الاتصال</string>
     <string name="listen_together_log_server_error">خطأ في الخادم</string>
     <string name="clearing_signin_session">جارٍ مسح جلسة تسجيل الدخول غير المكتملة…</string>
-    <string name="menu_about_metrolist">حول Noctone</string>
+    <string name="menu_about_noctone">حول Noctone</string>
     <string name="about_play_favorite_song">هل تريد تشغيل أغنيتهم المفضلة؟</string>
     <string name="download_not_found">التنزيل غير موجود</string>
     <string name="playback_error_unable_to_play_link">تعذّر تشغيل الرابط المطلوب.</string>
@@ -1494,7 +1494,7 @@
     <string name="import_paste_apple_music_link">الصق رابط Apple Music</string>
     <string name="select_all">تحديد الكل</string>
     <string name="restore_stage_reading_backup">قراءة ملف النسخة الاحتياطية</string>
-    <string name="discord_listen_to_metrolist">استمع إلى Noctone</string>
+    <string name="discord_listen_to_noctone">استمع إلى Noctone</string>
     <string name="delete_all_recent_searches_question">حذف كل عمليات البحث الأخيرة؟</string>
     <string name="listen_together_custom_server_name">خادم مخصص</string>
     <string name="device_connect_offline">دون اتصال</string>
@@ -2190,7 +2190,7 @@
     <string name="shortcuts_music_video">فيديو موسيقي</string>
     <string name="duration">المدة</string>
     <string name="token_login_sensitive_warning_generic">لا تشارك الرمز.</string>
-    <string name="credits_license_desc">Metrolist مرخص تحت GPL-3.0</string>
+    <string name="credits_license_desc">يعتمد Noctone على Metrolist ومرخص تحت GPL-3.0</string>
     <string name="update_pending">تحديث معلّق</string>
     <string name="token_login_title">رمز تسجيل الدخول</string>
     <string name="metroeq_preset_rock">روك</string>
@@ -2284,7 +2284,7 @@
     <string name="search_episodes">ابحث عن حلقات</string>
     <string name="duration_three_units">%1$s، %2$s، %3$s</string>
     <string name="switch_to_video">التبديل إلى الفيديو</string>
-    <string name="matugen_colors_description">استخدام لوحة ألوان الخلفية التي يولّدها Matugen في ~/.config/metrolist/matugen.properties</string>
+    <string name="matugen_colors_description">استخدام لوحة ألوان الخلفية التي يولّدها Matugen في ~/.config/noctone/matugen.properties</string>
     <string name="duration_two_units">%1$s، %2$s</string>
     <string name="matugen_colors">ألوان Matugen</string>
     <string name="connect">اتصال</string>
@@ -2418,11 +2418,11 @@
     <string name="download_desc">اجعلها متاحة للتشغيل دون اتصال</string>
     <string name="varispeed">سرعة متغيرة</string>
     <string name="support_prompt_title">هل تستمتع باستخدام التطبيق؟</string>
-    <string name="support_prompt_message">ادعم تطوير Metrolist من خلال دعم المطورين القائمين عليه. انقر على أحدهم لفتح صفحة دعمه.</string>
+    <string name="support_prompt_message">ادعم تطوير Noctone من خلال دعم المطورين القائمين عليه. انقر على أحدهم لفتح صفحة دعمه.</string>
     <string name="support_prompt_never_show">عدم إظهار هذا مرة أخرى</string>
     <string name="classic_recommendations">المقترحات الكلاسيكية</string>
-    <string name="classic_recommendations_desc">إنشاء اختيارات سريعة من سجل استماعك وتشغيل قائمة «التالي» في YouTube بالترتيب، كما في Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">شغّل قائمة «التالي» على YouTube بالترتيب، كما في Metrolist 13</string>
+    <string name="classic_recommendations_desc">إنشاء اختيارات سريعة من سجل استماعك وتشغيل قائمة «التالي» في YouTube بالترتيب، كما في الإصدار الكلاسيكي 13</string>
+    <string name="classic_recommendations_desc_desktop">شغّل قائمة «التالي» على YouTube بالترتيب، كما في الإصدار الكلاسيكي 13</string>
     <string name="clearing_search_history">جارٍ مسح سجل البحث…</string>
     <string name="credits_license_name">الرخصة</string>
     <string name="devtools_playback_log_title">سجل أحداث التطبيق</string>

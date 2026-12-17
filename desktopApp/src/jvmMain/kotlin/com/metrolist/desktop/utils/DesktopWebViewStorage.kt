@@ -12,7 +12,7 @@ internal fun windowsWebViewDataDirectory(
     userHome: String,
 ): File {
     val baseDirectory = localAppData?.takeIf(String::isNotBlank)?.let(::File) ?: File(userHome, "AppData/Local")
-    return File(baseDirectory, "Metrolist/WebView2")
+    return File(baseDirectory, "Noctone/WebView2")
 }
 
 internal fun desktopWebViewDataDirectory(
@@ -27,7 +27,7 @@ internal fun desktopWebViewDataDirectory(
         }
 
         osName.contains("mac", ignoreCase = true) -> {
-            File(userHome, "Library/Application Support/Metrolist/WebView")
+            File(userHome, "Library/Application Support/Noctone/WebView")
         }
 
         else -> {

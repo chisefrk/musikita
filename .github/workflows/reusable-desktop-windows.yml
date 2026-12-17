@@ -69,7 +69,7 @@ jobs:
         arch: ${{ fromJSON(inputs.architectures) }}
     env:
       SIGNING_VERSION: ${{ inputs.test-signing-version }}
-      PACKAGE_ZIP: dist/${{ matrix.arch == 'arm64' && 'Metrolist-Desktop-Windows-arm64.zip' || 'Metrolist-Desktop-Windows.zip' }}
+      PACKAGE_ZIP: dist/${{ matrix.arch == 'arm64' && 'Noctone-Desktop-Windows-arm64.zip' || 'Noctone-Desktop-Windows.zip' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -180,20 +180,20 @@ jobs:
           LYPRIO_HMAC_KEY: ${{ secrets.LYPRIO_HMAC_KEY }}
         run: |
           set -euo pipefail
-          rm -f "$PACKAGE_ZIP" dist/Metrolist-Desktop-Windows.zip
+          rm -f "$PACKAGE_ZIP" dist/Noctone-Desktop-Windows.zip
           verification=()
           if [[ '${{ inputs.run-verification }}' == 'true' ]]; then
             verification+=(:desktopApp:jvmTest)
           fi
           ./gradlew "${verification[@]}" \
             :desktopApp:assembleWindowsRelease \
-            -Pmetrolist.debug=false \
-            -Pmetrolist.verifyPackaging=${{ inputs.run-verification }} \
-            -Pmetrolist.desktop.arch=${{ matrix.arch == 'arm64' && 'aarch64' || 'x86_64' }} \
+            -Pnoctone.debug=false \
+            -Pnoctone.verifyPackaging=${{ inputs.run-verification }} \
+            -Pnoctone.desktop.arch=${{ matrix.arch == 'arm64' && 'aarch64' || 'x86_64' }} \
             --no-daemon \
             --no-configuration-cache
-          if [[ "dist/Metrolist-Desktop-Windows.zip" != "$PACKAGE_ZIP" ]]; then
-            mv dist/Metrolist-Desktop-Windows.zip "$PACKAGE_ZIP"
+          if [[ "dist/Noctone-Desktop-Windows.zip" != "$PACKAGE_ZIP" ]]; then
+            mv dist/Noctone-Desktop-Windows.zip "$PACKAGE_ZIP"
           fi
 
       # The artifact quota can be full, so failed test details go to the log.
@@ -224,22 +224,22 @@ jobs:
         run: |
           npm ci --prefix scripts/build_windows_launcher --ignore-scripts --no-audit --no-fund
           if ($LASTEXITCODE -ne 0) { throw 'Failed to install Windows resource tools' }
-          $launcher = "$env:RUNNER_TEMP/Metrolist.exe"
+          $launcher = "$env:RUNNER_TEMP/Noctone.exe"
           Write-Host "Opening $env:PACKAGE_ZIP"
           $archive = [IO.Compression.ZipFile]::Open((Resolve-Path $env:PACKAGE_ZIP).Path, 'Update')
           try {
-            $entry = $archive.GetEntry('Metrolist.exe')
-            if (!$entry) { throw 'Portable ZIP is missing Metrolist.exe' }
+            $entry = $archive.GetEntry('Noctone.exe')
+            if (!$entry) { throw 'Portable ZIP is missing Noctone.exe' }
             [IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $launcher, $true)
             node scripts/build_windows_launcher/version.mjs $launcher
             if ($LASTEXITCODE -ne 0) { throw 'Failed to prepare ARM64 launcher version' }
             $info = (Get-Item -LiteralPath $launcher).VersionInfo
-            if ($info.ProductName -cne 'Metrolist' -or $info.ProductVersion -cne $env:SIGNING_VERSION) {
+            if ($info.ProductName -cne 'Noctone' -or $info.ProductVersion -cne $env:SIGNING_VERSION) {
               throw "Unexpected ARM64 product: $($info.ProductName) $($info.ProductVersion)"
             }
             Write-Host "Repacking $($info.ProductName) $($info.ProductVersion)"
             $entry.Delete()
-            [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $launcher, 'Metrolist.exe') | Out-Null
+            [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $launcher, 'Noctone.exe') | Out-Null
           } finally {
             $archive.Dispose()
           }
@@ -253,11 +253,11 @@ jobs:
           $zip = [System.IO.Compression.ZipFile]::OpenRead((Resolve-Path $archive))
           try {
             $manifest = $zip.Entries | Where-Object FullName -eq "install-manifest.json"
-            $launcher = $zip.Entries | Where-Object FullName -eq "Metrolist.exe"
+            $launcher = $zip.Entries | Where-Object FullName -eq "Noctone.exe"
             $helper = @($zip.Entries | Where-Object { $_.FullName -match '(^|/)resources/(windows/)?metro-wv2-helper\.exe$' })
             $helperChecksum = @($zip.Entries | Where-Object { $_.FullName -match '(^|/)resources/(windows/)?metro-wv2-helper\.exe\.sha256$' })
             if ($null -eq $manifest) { throw "Portable ZIP is missing install-manifest.json" }
-            if ($null -eq $launcher) { throw "Portable ZIP is missing Metrolist.exe" }
+            if ($null -eq $launcher) { throw "Portable ZIP is missing Noctone.exe" }
             if ($helper.Count -ne 1) { throw "Portable ZIP must contain exactly one Windows login helper, found $($helper.Count)" }
             if ($helperChecksum.Count -ne 1) { throw "Portable ZIP must contain exactly one Windows login helper checksum, found $($helperChecksum.Count)" }
             $jvm = $zip.Entries | Where-Object { $_.FullName -match '(^|/)runtime/bin/server/jvm\.dll$' }

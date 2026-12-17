@@ -76,7 +76,7 @@ import com.metrolist.shared.generated.resources.discord_button2_url
 import com.metrolist.shared.generated.resources.discord_example_album_name
 import com.metrolist.shared.generated.resources.discord_example_artist_name
 import com.metrolist.shared.generated.resources.discord_example_song_title
-import com.metrolist.shared.generated.resources.discord_listen_to_metrolist
+import com.metrolist.shared.generated.resources.discord_listen_to_noctone
 import com.metrolist.shared.generated.resources.discord_logout
 import com.metrolist.shared.generated.resources.discord_position_duration
 import com.metrolist.shared.generated.resources.discord_presence_competing_in
@@ -754,7 +754,7 @@ internal fun DiscordTemplateEditorDialog(
                     }
                 val placeholder =
                     when (target) {
-                        DiscordEditTarget.ACTIVITY_NAME -> stringResource(Res.string.discord_listen_to_metrolist)
+                        DiscordEditTarget.ACTIVITY_NAME -> stringResource(Res.string.discord_listen_to_noctone)
                         DiscordEditTarget.STATE -> DiscordDefaults.STATE_TEMPLATE
                         DiscordEditTarget.ALBUM -> stringResource(Res.string.discord_token_album_name)
                         else -> DiscordDefaults.DETAILS_TEMPLATE

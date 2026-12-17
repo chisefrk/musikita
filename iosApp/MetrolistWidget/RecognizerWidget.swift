@@ -64,7 +64,7 @@ struct RecognizerWidget: Widget {
     }
 }
 
-/// Opens Metrolist to identify the song playing nearby, then shows the latest result.
+/// Opens Noctone to identify the song playing nearby, then shows the latest result.
 private struct RecognizerWidgetView: View {
     let entry: RecognitionEntry
     @Environment(\.widgetFamily) private var family

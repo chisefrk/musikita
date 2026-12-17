@@ -81,7 +81,7 @@ internal class MacOsPhysicalKeyCapture : PlatformPhysicalKeyCapture {
                         }
                     }
                 },
-                "Metrolist macOS shortcut key capture",
+                "Noctone macOS shortcut key capture",
             ).apply {
                 isDaemon = true
                 start()
