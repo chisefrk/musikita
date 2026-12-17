@@ -425,6 +425,10 @@ def main():
     ensure_home()
     if open_settings() or (ensure_home() and open_settings()):
         c, label = find_scrolling(ABOUT, tries=9)
+        if c and c[1] > 1850:
+            # Entry sits under the mini-player overlay; scroll it clear.
+            swipe_up()
+            c, label = find_scrolling(ABOUT, tries=3)
         if c:
             tap(c, label)
             shot(f"{step:02d}-about.png")
