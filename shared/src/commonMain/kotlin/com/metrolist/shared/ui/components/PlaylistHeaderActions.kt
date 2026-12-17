@@ -21,6 +21,7 @@ import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.ToggleButton
 import androidx.compose.material3.ToggleButtonDefaults
@@ -28,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -35,6 +37,9 @@ import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.add_to_favorites
 import com.metrolist.shared.generated.resources.remove_from_favorites
 import com.metrolist.shared.ui.icons.MetrolistIcons
+import com.metrolist.shared.ui.theme.MusikitaClay
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
 import com.metrolist.shared.ui.tv.tvFocusHighlight
 import org.jetbrains.compose.resources.stringResource
 
@@ -129,13 +134,19 @@ internal fun HeaderPlaybackButtons(
                         Spacer(Modifier.width(8.dp))
                         Text(label, maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis)
                     }
-                    if (tonalShuffle && index == if (playFirst) 1 else 0) {
+                    val isPlayButton = index == if (playFirst) 0 else 1
+                    if (tonalShuffle && !isPlayButton) {
                         FilledTonalButton(
                             onClick = callbacks[index],
                             enabled = enabled,
                             interactionSource = interactionSource,
-                            modifier = buttonModifier,
+                            modifier = buttonModifier.musikitaClay(shapes.shape, MusikitaClayVariant.SOFT, elevation = 4.dp),
                             shapes = buttonShapes,
+                            colors =
+                                ButtonDefaults.filledTonalButtonColors(
+                                    containerColor = Color.Transparent,
+                                    disabledContainerColor = Color.Transparent,
+                                ),
                             contentPadding = PaddingValues(horizontal = 12.dp),
                             content = content,
                         )
@@ -144,8 +155,19 @@ internal fun HeaderPlaybackButtons(
                             onClick = callbacks[index],
                             enabled = enabled,
                             interactionSource = interactionSource,
-                            modifier = buttonModifier,
+                            modifier =
+                                buttonModifier.musikitaClay(
+                                    shapes.shape,
+                                    if (isPlayButton && enabled) MusikitaClayVariant.LIME else MusikitaClayVariant.SOFT,
+                                    elevation = 4.dp,
+                                ),
                             shapes = buttonShapes,
+                            colors =
+                                ButtonDefaults.buttonColors(
+                                    containerColor = Color.Transparent,
+                                    contentColor = if (isPlayButton) MusikitaClay.OnLime else MaterialTheme.colorScheme.onSurface,
+                                    disabledContainerColor = Color.Transparent,
+                                ),
                             contentPadding = PaddingValues(horizontal = 12.dp),
                             content = content,
                         )

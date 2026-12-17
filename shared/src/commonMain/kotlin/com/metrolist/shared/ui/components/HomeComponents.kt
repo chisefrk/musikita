@@ -24,6 +24,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
@@ -35,6 +36,9 @@ import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.see_all
 import com.metrolist.shared.ui.components.images.AsyncImage
 import com.metrolist.shared.ui.icons.MetrolistIcons
+import com.metrolist.shared.ui.theme.MusikitaClay
+import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.musikitaClay
 import com.metrolist.shared.ui.utils.artistArtworkShape
 import org.jetbrains.compose.resources.stringResource
 
@@ -47,10 +51,10 @@ fun GenreCard(
 ) {
     Surface(
         onClick = onClick,
-        modifier = modifier.height(52.dp),
+        modifier = modifier.height(52.dp).musikitaClay(shape, MusikitaClayVariant.SOFT, elevation = 4.dp),
         shape = shape,
-        color = MaterialTheme.colorScheme.secondaryContainer,
-        tonalElevation = 1.dp,
+        color = Color.Transparent,
+        contentColor = MaterialTheme.colorScheme.onSurface,
     ) {
         Box(
             modifier = Modifier.fillMaxSize(),
@@ -198,24 +202,27 @@ private fun SectionActionButton(
                 Icon(
                     imageVector = icon,
                     contentDescription = contentDescription,
-                    tint = MaterialTheme.colorScheme.onPrimary,
+                    tint = MusikitaClay.OnLime,
                     modifier = Modifier.size(iconSize),
                 )
             }
         }
+        val pillShape = RoundedCornerShape(100.dp)
         if (onClick != null) {
             Surface(
-                modifier = surfaceSize,
-                shape = RoundedCornerShape(100.dp),
-                color = MaterialTheme.colorScheme.primary,
+                modifier = surfaceSize.musikitaClay(pillShape, MusikitaClayVariant.LIME, elevation = 4.dp),
+                shape = pillShape,
+                color = Color.Transparent,
+                contentColor = MusikitaClay.OnLime,
                 onClick = onClick,
                 content = content,
             )
         } else {
             Surface(
-                modifier = surfaceSize,
-                shape = RoundedCornerShape(100.dp),
-                color = MaterialTheme.colorScheme.primary,
+                modifier = surfaceSize.musikitaClay(pillShape, MusikitaClayVariant.LIME, elevation = 4.dp),
+                shape = pillShape,
+                color = Color.Transparent,
+                contentColor = MusikitaClay.OnLime,
                 content = content,
             )
         }
