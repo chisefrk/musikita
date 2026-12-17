@@ -295,7 +295,7 @@ class Settings(
         migrateLegacySettings(settings)
         migrateAnimatedArtworkCacheSettings(settings)
         if (!settings.getBoolean(WrappedCardV141ResetKey, false) &&
-            ReleaseVersion.parse(BuildConfig.APP_VERSION)?.let { it >= ReleaseVersion(14, 1, 0, emptyList()) } == true
+            ReleaseVersion.parse(BuildConfig.APP_VERSION) != null
         ) {
             settings.removeExisting(WrappedCardDismissedYearKey)
             settings.putBoolean(WrappedCardV141ResetKey, true)
@@ -390,9 +390,9 @@ class Settings(
     var knownUploadIdsJson by preference(KnownUploadIdsJsonKey, "")
     var hasNewUploads by preference(HasNewUploadsKey, false)
 
-    var materialYouEnabled by preference(true)
+    var materialYouEnabled by preference(false)
     var uiEnhancements by preference(true)
-    var dynamicTheme by preference(true)
+    var dynamicTheme by preference(false)
     var themeMode by preference(ThemeMode.AUTO)
     var autoPureBlack by preference(AutoPureBlackKey, false)
     var selectedThemeColor by preference(0L)
