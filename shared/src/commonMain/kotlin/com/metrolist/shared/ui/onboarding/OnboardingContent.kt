@@ -76,6 +76,7 @@ import androidx.compose.ui.unit.sp
 import com.metrolist.shared.ui.theme.NoctoneClayVariant
 import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.theme.noctoneClayBackground
+import com.metrolist.shared.ui.theme.noctoneWordmarkText
 import androidx.graphics.shapes.Morph
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -217,14 +218,14 @@ private fun OnboardingPageLayout(
                                     modifier =
                                         Modifier
                                             .size(42.dp)
-                                            .noctoneClay(RoundedCornerShape(14.dp), NoctoneClayVariant.LIME, elevation = 6.dp),
+                                            .noctoneClay(RoundedCornerShape(14.dp), NoctoneClayVariant.INDIGO, elevation = 6.dp),
                                     contentAlignment = Alignment.Center,
                                 ) {
                                     welcomeContent(Modifier.size(26.dp))
                                 }
                                 Column {
                                     Text(
-                                        stringResource(Res.string.app_name),
+                                        noctoneWordmarkText(stringResource(Res.string.app_name)),
                                         style = MaterialTheme.typography.titleLarge,
                                         fontWeight = FontWeight.Bold,
                                     )

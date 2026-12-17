@@ -280,7 +280,7 @@
     <string name="settings_search_placeholder">Cari pengaturan</string>
     <string name="settings_search_no_results">Tidak ada pengaturan yang ditemukan</string>
     <string name="settings_search_no_results_desc">Tidak menemukan kecocokan untuk %1$s</string>
-    <string name="search_no_results">Belum ketemu. Coba judul atau artis lain ya.</string>
+    <string name="search_no_results">Belum ketemu malam ini. Coba judul atau artis lain ya.</string>
     <string name="back">Kembali</string>
     <string name="appearance_title">Tampilan</string>
     <string name="appearance_theme">Tema</string>
@@ -604,7 +604,7 @@
     <string name="history_delete_item_title">Hapus item riwayat?</string>
     <string name="history_deleting_message">Menghapus entri riwayat…</string>
     <string name="history_deleting_title">Menghapus item riwayat</string>
-    <string name="history_empty">Belum ada riwayat dengar. Tekan putar, nanti lagu-lagumu berkumpul di sini.</string>
+    <string name="history_empty">Belum ada riwayat dengar. Tekan putar, nanti malam-malam berikutnya tercatat di sini.</string>
     <string name="history_just_now">baru saja</string>
     <string name="history_refresh">Muat ulang riwayat</string>
     <string name="history_remove_item_message">Hapus %1$s dari riwayat pemutaran Anda.</string>
@@ -767,7 +767,7 @@
     <string name="video">Video</string>
     <string name="you">Anda</string>
     <string name="library_sort_updated">Diperbarui</string>
-    <string name="library_empty">Belum ada lagu di sini. Cari lagu favoritmu, lalu simpan di sini.</string>
+    <string name="library_empty">Malam ini masih sepi di sini. Cari lagu favoritmu, lalu simpan di sini.</string>
     <string name="new_playlist">Playlist baru</string>
     <string name="new_label">Baru</string>
     <string name="sort_options">Opsi sortir</string>
@@ -1067,10 +1067,10 @@
     <string name="liked_songs_title">Lagu yang disukai</string>
     <string name="liked_songs_subtitle">Lagu favorit Anda</string>
     <string name="liked_songs_empty">Belum ada lagu yang disukai</string>
-    <string name="liked_songs_empty_hint">Ketuk ikon hati di lagu mana pun, nanti lagu itu tinggal di sini.</string>
+    <string name="liked_songs_empty_hint">Ketuk ikon hati di lagu mana pun, nanti lagu itu tinggal di sini menemanimu.</string>
     <string name="top_playlist_subtitle">Berdasarkan riwayat pemutaran Anda</string>
     <string name="top_playlist_empty">Masih kosong</string>
-    <string name="top_playlist_empty_hint">Putar lagu kesukaanmu, 100 teratasmu terbentuk sendiri.</string>
+    <string name="top_playlist_empty_hint">Putar lagu kesukaanmu, 100 teratasmu terbentuk sendiri seiring malam.</string>
     <string name="downloaded_songs_title">Lagu yang diunduh</string>
     <string name="downloaded_songs_subtitle">Tersedia offline</string>
     <string name="downloaded_songs_empty">Belum ada unduhan</string>
@@ -1253,7 +1253,7 @@
     <string name="uploaded_songs_empty_hint">Lagu yang kamu unggah ke YouTube Music akan menetap di sini.</string>
     <string name="upload_action">Unggah</string>
     <string name="cached_songs_title">Lagu yang di-cache</string>
-    <string name="cached_songs_empty_hint">Lagu yang kamu putar berkumpul diam-diam di sini selagi mengalir.</string>
+    <string name="cached_songs_empty_hint">Lagu yang kamu putar berkumpul diam-diam di sini, siap menemani malam berikutnya.</string>
     <string name="uploading_action">Mengunggah</string>
     <string name="menu">Menu</string>
     <string name="remove_from_device_desc">Hapus dari perangkat</string>
@@ -1330,7 +1330,7 @@
     <string name="edit_sidebar">Edit bilah sisi</string>
     <string name="downloading_percent">Mengunduh... %1$d%2$s</string>
     <string name="downloading_count">Mengunduh (%1$d)</string>
-    <string name="downloaded_songs_empty_hint">Simpan lagu untuk didengar offline, nanti ia menunggumu di sini.</string>
+    <string name="downloaded_songs_empty_hint">Simpan lagu untuk didengar offline, nanti ia menunggumu di sini kapan pun.</string>
     <string name="download_desc">Sediakan untuk pemutaran offline</string>
     <string name="shortcut_open_search">Buka pencarian</string>
     <string name="share_as_text">Bagikan sebagai teks</string>
@@ -1571,7 +1571,7 @@
     <string name="recognition_history_save_failed">Lagu ini tidak dapat disimpan ke riwayat pengenalan.</string>
     <string name="device_connect_server_failed">Device Connect tidak dapat dimulai. Periksa jaringan Anda dan coba lagi.</string>
     <string name="device_connect_discovery_failed">Pencarian perangkat gagal. Periksa akses jaringan lokal dan pindai ulang.</string>
-    <string name="home_offline_empty">Kamu sedang offline dan belum ada yang tersimpan di sini. Sambungkan lagi lalu muat ulang, rekomendasimu kembali.</string>
+    <string name="home_offline_empty">Kamu sedang offline dan malam ini belum ada yang tersimpan di sini. Sambungkan lagi lalu muat ulang, rekomendasimu kembali.</string>
     <string name="home_load_failed">Tidak dapat memuat Beranda. Periksa koneksi Anda dan coba lagi.</string>
     <string name="library_load_failed">Tidak dapat memuat koleksi Anda. Periksa koneksi Anda dan coba lagi.</string>
     <string name="recognition_microphone_permission_description">Izinkan akses mikrofon untuk mengenali musik. Jika permintaan izin tidak lagi muncul, aktifkan di setelan aplikasi.</string>

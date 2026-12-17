@@ -999,7 +999,7 @@
     <!-- Translators: Supporting text beneath the no results option in the settings. %1$s is the search query. -->
     <string name="settings_search_no_results_desc">No matches for "%1$s"</string>
     <!-- Translators: Empty-state message for no results in the search. -->
-    <string name="search_no_results">Nothing turned up. Try another title or artist.</string>
+    <string name="search_no_results">Nothing found tonight. Try another title or artist.</string>
     <!-- Translators: Label for back in the multiple app screens. -->
     <string name="back">Back</string>
 
@@ -2371,7 +2371,7 @@
     <string name="history_deleting_title">Deleting history item</string>
     <!-- Translators: Heading for edit metadata; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Empty-state message for empty in the listening history. -->
-    <string name="history_empty">No listening history yet. Press play and your songs will gather here.</string>
+    <string name="history_empty">No listening history yet. Press play and your nights will gather here.</string>
     <!-- Translators: Label for just now in the listening history. -->
     <string name="history_just_now">just now</string>
     <!-- Translators: Heading for listening; retained for translation compatibility but not currently referenced by app code. -->
@@ -2899,7 +2899,7 @@
     <!-- Translators: Label for sort updated in the Library. -->
     <string name="library_sort_updated">Updated</string>
     <!-- Translators: Empty-state message for empty in the Library. -->
-    <string name="library_empty">No songs here yet. Find a favorite and save it here.</string>
+    <string name="library_empty">It is quiet here tonight. Find a favourite song and keep it here.</string>
     <!-- Translators: Empty-state message on the Library Albums page when the Liked filter has no albums. "Library" is the filter chip name. -->
     <string name="library_albums_liked_empty">No liked albums yet. Like an album and it will wait for you here.</string>
     <!-- Translators: Label for new playlist in the Library. -->

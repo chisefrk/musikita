@@ -370,8 +370,10 @@ import com.metrolist.shared.ui.settings.SettingsPageId
 import com.metrolist.shared.generated.resources.app_name
 import com.metrolist.shared.ui.theme.NoctoneClay
 import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.NoctoneMark
 import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.theme.noctoneClayBackground
+import com.metrolist.shared.ui.theme.noctoneWordmarkText
 import com.metrolist.shared.ui.theme.resolveThemeSeedColor
 import com.metrolist.shared.ui.tv.tvFocusHighlight
 import com.metrolist.shared.ui.utils.LocalMouseScrollFactors
@@ -2226,7 +2228,7 @@ private fun TopBarProfileAvatar(
     }
 }
 
-/** Noctone wordmark for the home top bar: a clay-lime note tile beside the app name. */
+/** Noctone wordmark for the home top bar: an indigo clay tile with the crescent mark beside the app name. */
 @Composable
 private fun NoctoneWordmark(showWarning: Boolean) {
     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -2234,22 +2236,18 @@ private fun NoctoneWordmark(showWarning: Boolean) {
             modifier =
                 Modifier
                     .size(32.dp)
-                    .noctoneClay(RoundedCornerShape(11.dp), NoctoneClayVariant.LIME, elevation = 5.dp),
+                    .noctoneClay(RoundedCornerShape(11.dp), NoctoneClayVariant.INDIGO, elevation = 5.dp),
             contentAlignment = Alignment.Center,
         ) {
-            Icon(
-                MetrolistIcons.Filled.MusicNote,
-                contentDescription = null,
-                tint = NoctoneClay.OnLime,
-                modifier = Modifier.size(19.dp),
-            )
+            NoctoneMark(Modifier.size(22.dp))
         }
         Spacer(Modifier.width(10.dp))
         Text(
-            text = stringResource(Res.string.app_name),
+            text = noctoneWordmarkText(stringResource(Res.string.app_name)),
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             style = MaterialTheme.typography.titleLargeEmphasized,
+            fontWeight = FontWeight.Bold,
         )
         if (showWarning) {
             Text(
