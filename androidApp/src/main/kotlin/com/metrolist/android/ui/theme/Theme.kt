@@ -45,7 +45,7 @@ import com.metrolist.shared.ui.theme.LocalPlayerDarkThemeColorScheme
 import com.metrolist.shared.ui.theme.MetrolistShapes
 import com.metrolist.shared.ui.theme.ThemeColorExtractor
 import com.metrolist.shared.ui.theme.animateColorScheme
-import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.theme.orIfIllegible
 import com.metrolist.shared.ui.theme.pureBlack
 import com.metrolist.shared.ui.theme.shouldUseSystemDynamicColors
@@ -151,13 +151,13 @@ fun MetrolistTheme(
             }
         }
 
-    // Musikita clay is the fork default: it applies on the default seed path
+    // Noctone clay is the fork default: it applies on the default seed path
     // only, so system dynamic colours, artwork seeds and custom seed colours
     // keep their generated schemes (mirrors the shared theme).
     val clayDefault = !useSystemDynamicColor && themeColor == DefaultThemeColor && !themeColorFromArtwork
-    val themedBaseColorScheme = if (clayDefault) baseColorScheme.musikitaClay(darkTheme) else baseColorScheme
+    val themedBaseColorScheme = if (clayDefault) baseColorScheme.noctoneClay(darkTheme) else baseColorScheme
     val themedPlayerDarkColorScheme =
-        if (clayDefault) playerDarkColorScheme.musikitaClay(true) else playerDarkColorScheme
+        if (clayDefault) playerDarkColorScheme.noctoneClay(true) else playerDarkColorScheme
 
     val colorScheme =
         remember(themedBaseColorScheme, pureBlack, darkTheme) {

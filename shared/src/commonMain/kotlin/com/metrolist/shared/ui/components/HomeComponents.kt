@@ -36,9 +36,9 @@ import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.see_all
 import com.metrolist.shared.ui.components.images.AsyncImage
 import com.metrolist.shared.ui.icons.MetrolistIcons
-import com.metrolist.shared.ui.theme.MusikitaClay
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
-import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.NoctoneClay
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.utils.artistArtworkShape
 import org.jetbrains.compose.resources.stringResource
 
@@ -51,7 +51,7 @@ fun GenreCard(
 ) {
     Surface(
         onClick = onClick,
-        modifier = modifier.height(52.dp).musikitaClay(shape, MusikitaClayVariant.SOFT, elevation = 4.dp),
+        modifier = modifier.height(52.dp).noctoneClay(shape, NoctoneClayVariant.SOFT, elevation = 4.dp),
         shape = shape,
         color = Color.Transparent,
         contentColor = MaterialTheme.colorScheme.onSurface,
@@ -202,7 +202,7 @@ private fun SectionActionButton(
                 Icon(
                     imageVector = icon,
                     contentDescription = contentDescription,
-                    tint = MusikitaClay.OnLime,
+                    tint = NoctoneClay.OnLime,
                     modifier = Modifier.size(iconSize),
                 )
             }
@@ -210,19 +210,19 @@ private fun SectionActionButton(
         val pillShape = RoundedCornerShape(100.dp)
         if (onClick != null) {
             Surface(
-                modifier = surfaceSize.musikitaClay(pillShape, MusikitaClayVariant.LIME, elevation = 4.dp),
+                modifier = surfaceSize.noctoneClay(pillShape, NoctoneClayVariant.LIME, elevation = 4.dp),
                 shape = pillShape,
                 color = Color.Transparent,
-                contentColor = MusikitaClay.OnLime,
+                contentColor = NoctoneClay.OnLime,
                 onClick = onClick,
                 content = content,
             )
         } else {
             Surface(
-                modifier = surfaceSize.musikitaClay(pillShape, MusikitaClayVariant.LIME, elevation = 4.dp),
+                modifier = surfaceSize.noctoneClay(pillShape, NoctoneClayVariant.LIME, elevation = 4.dp),
                 shape = pillShape,
                 color = Color.Transparent,
-                contentColor = MusikitaClay.OnLime,
+                contentColor = NoctoneClay.OnLime,
                 content = content,
             )
         }

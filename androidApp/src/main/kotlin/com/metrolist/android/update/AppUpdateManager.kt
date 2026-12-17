@@ -78,7 +78,7 @@ data class GitHubRelease(
                         BLOCKED_APK_MARKERS.none { marker -> asset.name.contains(marker, ignoreCase = true) }
                 }
             val preferredNames =
-                PREFERRED_APK_NAMES + listOf("Musikita-fork-v$version.apk", "Musikita-fork-$version.apk")
+                PREFERRED_APK_NAMES + listOf("Noctone-fork-v$version.apk", "Noctone-fork-$version.apk")
             return preferredNames.firstNotNullOfOrNull { preferred ->
                 candidates.singleOrNull { it.name.equals(preferred, ignoreCase = true) }
             }
@@ -300,7 +300,7 @@ object AppUpdateManager {
                             .url(RELEASES_URL)
                             .header("Accept", "application/vnd.github+json")
                             .header("X-GitHub-Api-Version", "2022-11-28")
-                            .header("User-Agent", "Musikita/${BuildConfig.VERSION_NAME}")
+                            .header("User-Agent", "Noctone/${BuildConfig.VERSION_NAME}")
                             .build()
                     val allReleases =
                         client.newCall(request).execute().use { response ->
@@ -368,7 +368,7 @@ object AppUpdateManager {
                 .url(NIGHTLY_RELEASE_URL)
                 .header("Accept", "application/vnd.github+json")
                 .header("X-GitHub-Api-Version", "2022-11-28")
-                .header("User-Agent", "Musikita/${BuildConfig.VERSION_NAME}")
+                .header("User-Agent", "Noctone/${BuildConfig.VERSION_NAME}")
                 .build()
         return client
             .newCall(request)
@@ -405,13 +405,13 @@ object AppUpdateManager {
                 check(asset.size in 1..MAX_APK_BYTES) { "Invalid update size" }
                 val updateDir = File(context.cacheDir, "updates").apply { mkdirs() }
                 updateDir.listFiles()?.forEach(File::delete)
-                val partial = File(updateDir, "Musikita-${release.version}.apk.part")
-                val output = File(updateDir, "Musikita-${release.version}.apk")
+                val partial = File(updateDir, "Noctone-${release.version}.apk.part")
+                val output = File(updateDir, "Noctone-${release.version}.apk")
                 val request =
                     Request
                         .Builder()
                         .url(asset.downloadUrl)
-                        .header("User-Agent", "Musikita/${BuildConfig.VERSION_NAME}")
+                        .header("User-Agent", "Noctone/${BuildConfig.VERSION_NAME}")
                         .build()
                 var downloaded = 0L
                 val call = client.newCall(request).also { activeDownload = it }
@@ -1054,11 +1054,11 @@ object AppUpdateManager {
 }
 
 private const val CHECK_INTERVAL_MILLIS = 60 * 60 * 1_000L
-private const val CACHE_SOURCE = "github-releases-musikita-v1"
+private const val CACHE_SOURCE = "github-releases-noctone-v1"
 private val PREFERRED_APK_NAMES =
     listOf(
-        "Musikita.apk",
-        "Musikita-Android-release.apk",
+        "Noctone.apk",
+        "Noctone-Android-release.apk",
         "androidApp-release.apk",
     )
 private val BLOCKED_APK_MARKERS = listOf("debug", "unsigned", "unaligned", "test", "benchmark")

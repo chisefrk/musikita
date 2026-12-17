@@ -27,13 +27,13 @@ private val LightColors =
 
 private val DarkColors =
     darkColorScheme(
-        primary = MusikitaClay.Accent,
-        onPrimary = MusikitaClay.OnLime,
-        secondary = MusikitaClay.LimeDark,
-        onSecondary = MusikitaClay.OnLime,
+        primary = NoctoneClay.Accent,
+        onPrimary = NoctoneClay.OnLime,
+        secondary = NoctoneClay.LimeDark,
+        onSecondary = NoctoneClay.OnLime,
         background = Color(0xFF101010),
         onBackground = Color(0xFFF2F2ED),
-        surface = MusikitaClay.ClayBottom,
+        surface = NoctoneClay.ClayBottom,
         onSurface = Color(0xFFF2F2ED),
         error = Color(0xFFCF6679),
         onError = Color.Black,

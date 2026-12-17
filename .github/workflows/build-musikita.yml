@@ -1,4 +1,4 @@
-name: Build Musikita APK
+name: Build Noctone APK
 on:
   push:
     branches: [main]

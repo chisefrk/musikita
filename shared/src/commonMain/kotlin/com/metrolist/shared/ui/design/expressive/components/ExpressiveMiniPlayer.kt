@@ -93,8 +93,8 @@ import com.metrolist.shared.ui.components.rememberTrackMarquee
 import com.metrolist.shared.ui.haptics.HapticEvent
 import com.metrolist.shared.ui.haptics.rememberMetrolistHaptics
 import com.metrolist.shared.ui.icons.MetrolistIcons
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
-import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.theme.rememberReducedMotion
 import com.metrolist.shared.ui.tv.tvFocusHighlight
 import kotlinx.coroutines.launch
@@ -219,7 +219,7 @@ fun ExpressiveMiniPlayer(
                 modifier =
                     Modifier
                         .fillMaxSize()
-                        .musikitaClay(RoundedCornerShape(ExpressiveMiniPlayerCornerRadius), MusikitaClayVariant.CLAY, elevation = 6.dp),
+                        .noctoneClay(RoundedCornerShape(ExpressiveMiniPlayerCornerRadius), NoctoneClayVariant.CLAY, elevation = 6.dp),
             )
             BoxWithConstraints(Modifier.fillMaxWidth().padding(start = 10.dp, end = 12.dp)) {
             val controlsMaxWidth = maxWidth * 0.5f

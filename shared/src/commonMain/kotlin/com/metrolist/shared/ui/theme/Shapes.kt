@@ -30,7 +30,7 @@ private val EnhancedAlbumArtShape = RoundedCornerShape(32.dp)
 private val LegacyGridCellShape = RoundedCornerShape(ThumbnailCornerRadius)
 
 object ComponentShapes {
-    val CardShape = RoundedCornerShape(MusikitaClay.CardRadius)
+    val CardShape = RoundedCornerShape(NoctoneClay.CardRadius)
     val BottomSheetShape = RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp)
     val SmallThumbnailShape get() = uiEnhanced(LegacySmallThumbnailShape, EnhancedSmallThumbnailShape)
     val ThumbnailShape get() = uiEnhanced(LegacyThumbnailShape, EnhancedThumbnailShape)

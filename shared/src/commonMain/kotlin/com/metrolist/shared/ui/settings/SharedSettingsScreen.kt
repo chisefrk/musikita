@@ -112,8 +112,8 @@ import com.metrolist.shared.ui.components.RefreshIndicator
 import com.metrolist.shared.ui.components.SwipeBackLayout
 import com.metrolist.shared.ui.components.focusOutline
 import com.metrolist.shared.ui.components.singleLineMarquee
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
-import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.equalizer.MetroEqScreen
 import com.metrolist.shared.ui.haptics.rememberMetrolistHaptics
 import com.metrolist.shared.ui.icons.MetrolistIcons
@@ -1028,7 +1028,7 @@ internal fun SettingsNavigationRow(
                 .fillMaxWidth()
                 .heightIn(min = 72.dp)
                 .then(focusModifier(shape))
-                .musikitaClay(shape, if (pressed) MusikitaClayVariant.INSET else MusikitaClayVariant.SOFT, elevation = 4.dp)
+                .noctoneClay(shape, if (pressed) NoctoneClayVariant.INSET else NoctoneClayVariant.SOFT, elevation = 4.dp)
                 .focusOutline(shape)
                 .clickable(interactionSource = interactionSource, indication = ripple(), onClick = onClick)
                 .padding(horizontal = 16.dp, vertical = 16.dp),
@@ -1151,7 +1151,7 @@ private fun SettingsItemRow(
             modifier =
                 Modifier
                     .fillMaxWidth()
-                    .musikitaClay(connectedShape(first, last, outer = 20.dp, inner = 5.dp), MusikitaClayVariant.SOFT, elevation = 4.dp),
+                    .noctoneClay(connectedShape(first, last, outer = 20.dp, inner = 5.dp), NoctoneClayVariant.SOFT, elevation = 4.dp),
         ) {
             Box(Modifier.alpha(if (item.enabled) 1f else 0.38f)) {
                 item.customContent?.invoke(onSettingValueChanged)
@@ -1195,9 +1195,9 @@ private fun SettingsItemRow(
                         if (highlighted) {
                             Modifier.clip(shape).background(MaterialTheme.colorScheme.primaryContainer)
                         } else {
-                            Modifier.musikitaClay(
+                            Modifier.noctoneClay(
                                 shape,
-                                if (pressed) MusikitaClayVariant.INSET else MusikitaClayVariant.SOFT,
+                                if (pressed) NoctoneClayVariant.INSET else NoctoneClayVariant.SOFT,
                                 elevation = 4.dp,
                             )
                         },
@@ -1357,7 +1357,7 @@ private fun NavigationPaneItem(
                     if (selected) {
                         Modifier.clip(shape).background(MaterialTheme.colorScheme.secondaryContainer)
                     } else {
-                        Modifier.musikitaClay(shape, MusikitaClayVariant.SOFT, elevation = 4.dp)
+                        Modifier.noctoneClay(shape, NoctoneClayVariant.SOFT, elevation = 4.dp)
                     },
                 ).selectable(selected = selected, role = Role.Tab, onClick = onClick)
                 .padding(horizontal = 16.dp, vertical = 12.dp),

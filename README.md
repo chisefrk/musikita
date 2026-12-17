@@ -1,8 +1,8 @@
 <div style="display: flex; gap: 1rem;">
-  <img src="fastlane/metadata/android/en-US/images/icon.png" alt="Musikita app icon" width="200" height="200" />
+  <img src="fastlane/metadata/android/en-US/images/icon.png" alt="Noctone app icon" width="200" height="200" />
   <div>
-      <h1>Musikita</h1>
-      <h3>Your music, your way — a Material Design YouTube Music client for Android, iOS and desktop</h3>
+      <h1>Noctone</h1>
+      <h3>Made for the Midnight Mind — a Material Design YouTube Music client for Android, iOS and desktop</h3>
       <div style="display: flex; gap: 1rem;">
         <a href="https://github.com/chisefrk/musikita/releases"><img src="https://img.shields.io/github/v/release/chisefrk/musikita?style=for-the-badge&labelColor=0d1117" alt="Latest release" /></a>
         <a href="https://github.com/chisefrk/musikita/blob/main/LICENSE"><img src="https://img.shields.io/github/license/chisefrk/musikita?style=for-the-badge&labelColor=0d1117" alt="License" /></a>
@@ -13,14 +13,14 @@
 
 <br>
 
-**Musikita** is a fork of [Metrolist](https://github.com/MetrolistGroup/Metrolist), the Material Design YouTube Music client by the Metrolist development team. Musikita keeps Metrolist's playback engine and feature set, and adds its own identity on top: the Musikita name and icon, a claymorphism theme with lime accents that is on from the first launch, and warmer copy throughout the app. Musikita is free and open-source under the [GPL-3.0](LICENSE), the same license as upstream; all upstream attribution, license notices and credits are preserved below.
+**Noctone** is a fork of [Metrolist](https://github.com/MetrolistGroup/Metrolist), the Material Design YouTube Music client by the Metrolist development team. Noctone keeps Metrolist's playback engine and feature set, and adds its own identity on top: the Noctone name and icon, a claymorphism theme with lime accents that is on from the first launch, and warmer copy throughout the app. Noctone is free and open-source under the [GPL-3.0](LICENSE), the same license as upstream; all upstream attribution, license notices and credits are preserved below.
 
 <br>
 
 > [!WARNING]
 > <details>
->   <summary>The use of Musikita to access YouTube Music may violate YouTube's Terms of Service.</summary>
->   <p>You use Musikita at your own risk. You are solely responsible for any consequences. Musikita's and Metrolist's contributors are not liable for damages, claims or actions against your account. We have received no reports of bans or restrictions for using Metrolist, but that does not guarantee your account's safety.</p>
+>   <summary>The use of Noctone to access YouTube Music may violate YouTube's Terms of Service.</summary>
+>   <p>You use Noctone at your own risk. You are solely responsible for any consequences. Noctone's and Metrolist's contributors are not liable for damages, claims or actions against your account. We have received no reports of bans or restrictions for using Metrolist, but that does not guarantee your account's safety.</p>
 > </details>
 >
 > YouTube Music is region-restricted. If the service is unavailable in your region, you need a [VPN or proxy in a supported region](https://one.one.one.one/) to use the app. [Changing your DNS](https://developers.cloudflare.com/1.1.1.1/setup/) can bypass some blocks.
@@ -65,7 +65,7 @@
 <h1>Features</h1>
 </div>
 
-- Musikita clay theme with lime accents, on by default from the first launch (Material You dynamic color stays available in settings)
+- Noctone clay theme with lime accents, on by default from the first launch (Material You dynamic color stays available in settings)
 - YouTube Music playback with or without signing in
 - Android 7+, iOS 15+, Windows 10+, macOS 15+ and Linux support
 - Material 3 Expressive design
@@ -95,12 +95,12 @@
 <p>Setup guides: <a href="docs/install/android.md">Android</a> · <a href="docs/install/ios.md">iOS</a> · <a href="docs/install/windows.md">Windows</a> · <a href="docs/install/macos.md">macOS</a> · <a href="docs/install/linux.md">Linux</a></p>
 
 <h3>Android</h3>
-<p><sub>Android 7+ · Musikita releases are published on GitHub</sub></p>
+<p><sub>Android 7+ · Noctone releases are published on GitHub</sub></p>
 <p>
-  <a href="https://github.com/chisefrk/musikita/releases/latest"><img alt="Download the Musikita Android APK" src="assets/badges/platform/android-stable.svg"></a>
+  <a href="https://github.com/chisefrk/musikita/releases/latest"><img alt="Download the Noctone Android APK" src="assets/badges/platform/android-stable.svg"></a>
 </p>
 
-<p>Musikita currently publishes Android builds. The iOS and desktop builds below are published by upstream Metrolist and carry the Metrolist name and identity.</p>
+<p>Noctone currently publishes Android builds. The iOS and desktop builds below are published by upstream Metrolist and carry the Metrolist name and identity.</p>
 
 <h3>iOS (upstream Metrolist)</h3>
 <p><sub>iPhone and iPad · iOS 15+ · sideload with AltStore, SideStore, TrollStore or Sideloadly</sub></p>
@@ -176,7 +176,7 @@ brew install metrolistgroup/tap/metrolist
 
 <h1><a id="support-the-project"></a>Support the project</h1>
 
-Musikita is free and open-source (GPL-3.0), built on Metrolist. The donation links below support the upstream Metrolist developers whose work Musikita stands on.
+Noctone is free and open-source (GPL-3.0), built on Metrolist. The donation links below support the upstream Metrolist developers whose work Noctone stands on.
 
 <p>
   <a href="https://github.com/sponsors/nyxiereal"><img src="https://img.shields.io/badge/Sponsor-nyxiereal-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor nyxiereal" /></a>
@@ -202,7 +202,7 @@ Musikita is free and open-source (GPL-3.0), built on Metrolist. The donation lin
 
 <h1>Special thanks</h1>
 
-Musikita builds on Metrolist, which uses these projects and services.
+Noctone builds on Metrolist, which uses these projects and services.
 
 <table>
   <thead>
@@ -248,7 +248,7 @@ Musikita builds on Metrolist, which uses these projects and services.
 
 [![Translation status](https://img.shields.io/weblate/progress/metrolist?style=for-the-badge&labelColor=0d1117)](https://hosted.weblate.org/engage/metrolist/)
 
-<p>Musikita inherits Metrolist's translations through Weblate. <a href="https://hosted.weblate.org/projects/Metrolist/">Contribute a translation upstream</a>.</p>
+<p>Noctone inherits Metrolist's translations through Weblate. <a href="https://hosted.weblate.org/projects/Metrolist/">Contribute a translation upstream</a>.</p>
 
 <a href="https://hosted.weblate.org/projects/Metrolist/">
   <img src="https://hosted.weblate.org/widget/Metrolist/horizontal-auto.svg" alt="Translation status" />
@@ -277,9 +277,9 @@ Musikita builds on Metrolist, which uses these projects and services.
 
 <div align="center">
 
-**Musikita is a fork of Metrolist, developed by [the Metrolist development team](https://github.com/MetrolistGroup)**
+**Noctone is a fork of Metrolist, developed by [the Metrolist development team](https://github.com/MetrolistGroup)**
 
-**Musikita fork maintained by [chisefrk](https://github.com/chisefrk)**
+**Noctone fork maintained by [chisefrk](https://github.com/chisefrk)**
 
 **This project stands with Palestine 🇵🇸**
 

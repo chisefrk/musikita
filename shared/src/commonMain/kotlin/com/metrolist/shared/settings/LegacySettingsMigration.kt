@@ -24,7 +24,7 @@ import com.russhwolf.settings.Settings as MultiplatformSettings
 
 private const val LEGACY_MIGRATION_VERSION_KEY = "settingsMigrationVersion"
 private const val LEGACY_VALUE_MIGRATION_VERSION = 2
-private const val LEGACY_MIGRATION_VERSION = 15
+private const val LEGACY_MIGRATION_VERSION = 16
 
 private val localeSettingKeys = setOf("appLanguage", "contentLanguage", "contentCountry")
 
@@ -335,7 +335,8 @@ internal fun migrateLegacySettings(settings: MultiplatformSettings) {
         normalizeStringSetting(settings, key) { normalizeLegacyStringSetting(key, it).takeIf { normalized -> normalized != it } }
     }
     val migrationVersion = settings.readIntOrNull(LEGACY_MIGRATION_VERSION_KEY) ?: 0
-    if (migrationVersion < LEGACY_MIGRATION_VERSION) applyMusikitaClayDefaults(settings)
+    if (migrationVersion < 15) applyNoctoneClayDefaults(settings)
+    if (migrationVersion < LEGACY_MIGRATION_VERSION) applyNoctoneRenameDefaults(settings)
     if (migrationVersion < LEGACY_MIGRATION_VERSION) removedUnusedSettingsKeys.forEach(settings::remove)
     if (migrationVersion in 11 until LEGACY_MIGRATION_VERSION) restoreCanvasToggle(settings)
     if (migrationVersion == 11) {
@@ -553,16 +554,24 @@ internal fun convertLegacyValue(
         }
     }
 
-// Musikita fork: clay is the default identity, so Material You and artwork colours start off.
+// Noctone fork: clay is the default identity, so Material You and artwork colours start off.
 // One-time flip for stores created before the fork defaults; the toggles stay available in Settings.
-private fun applyMusikitaClayDefaults(settings: MultiplatformSettings) {
+private fun applyNoctoneClayDefaults(settings: MultiplatformSettings) {
     settings.putBoolean("materialYouEnabled", false)
     settings.putBoolean("dynamicTheme", false)
     if (settings.readStringOrNull("discordButton2Text") == "Visit Metrolist") {
-        settings.putString("discordButton2Text", "Visit Musikita")
+        settings.putString("discordButton2Text", "Visit Noctone")
     }
     if (settings.readStringOrNull("discordButton2Url") == "https://github.com/MetrolistGroup/Metrolist") {
         settings.putString("discordButton2Url", "https://github.com/chisefrk/musikita")
+    }
+}
+
+// Noctone rename: rewrite the fork-era Discord button label stored by earlier builds,
+// leaving user-customised labels untouched.
+private fun applyNoctoneRenameDefaults(settings: MultiplatformSettings) {
+    if (settings.readStringOrNull("discordButton2Text") == "Visit Musikita") {
+        settings.putString("discordButton2Text", "Visit Noctone")
     }
 }
 

@@ -37,9 +37,9 @@ import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.add_to_favorites
 import com.metrolist.shared.generated.resources.remove_from_favorites
 import com.metrolist.shared.ui.icons.MetrolistIcons
-import com.metrolist.shared.ui.theme.MusikitaClay
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
-import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.NoctoneClay
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.tv.tvFocusHighlight
 import org.jetbrains.compose.resources.stringResource
 
@@ -140,7 +140,7 @@ internal fun HeaderPlaybackButtons(
                             onClick = callbacks[index],
                             enabled = enabled,
                             interactionSource = interactionSource,
-                            modifier = buttonModifier.musikitaClay(shapes.shape, MusikitaClayVariant.SOFT, elevation = 4.dp),
+                            modifier = buttonModifier.noctoneClay(shapes.shape, NoctoneClayVariant.SOFT, elevation = 4.dp),
                             shapes = buttonShapes,
                             colors =
                                 ButtonDefaults.filledTonalButtonColors(
@@ -156,16 +156,16 @@ internal fun HeaderPlaybackButtons(
                             enabled = enabled,
                             interactionSource = interactionSource,
                             modifier =
-                                buttonModifier.musikitaClay(
+                                buttonModifier.noctoneClay(
                                     shapes.shape,
-                                    if (isPlayButton && enabled) MusikitaClayVariant.LIME else MusikitaClayVariant.SOFT,
+                                    if (isPlayButton && enabled) NoctoneClayVariant.LIME else NoctoneClayVariant.SOFT,
                                     elevation = 4.dp,
                                 ),
                             shapes = buttonShapes,
                             colors =
                                 ButtonDefaults.buttonColors(
                                     containerColor = Color.Transparent,
-                                    contentColor = if (isPlayButton) MusikitaClay.OnLime else MaterialTheme.colorScheme.onSurface,
+                                    contentColor = if (isPlayButton) NoctoneClay.OnLime else MaterialTheme.colorScheme.onSurface,
                                     disabledContainerColor = Color.Transparent,
                                 ),
                             contentPadding = PaddingValues(horizontal = 12.dp),

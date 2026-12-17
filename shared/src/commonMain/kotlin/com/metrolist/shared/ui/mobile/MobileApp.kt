@@ -293,10 +293,10 @@ import com.metrolist.shared.ui.settings.rememberIosFontActions
 import com.metrolist.shared.ui.settings.rememberIosLogExportAction
 import com.metrolist.shared.ui.theme.MdSpacing
 import com.metrolist.shared.ui.theme.MetrolistTheme
-import com.metrolist.shared.ui.theme.MusikitaClay
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
-import com.metrolist.shared.ui.theme.musikitaClay
-import com.metrolist.shared.ui.theme.musikitaClayBackground
+import com.metrolist.shared.ui.theme.NoctoneClay
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.noctoneClay
+import com.metrolist.shared.ui.theme.noctoneClayBackground
 import com.metrolist.shared.ui.theme.rememberArtworkSeedColor
 import com.metrolist.shared.ui.theme.resolveThemeSeedColor
 import com.metrolist.shared.ui.utils.rememberFileSizeFormatter
@@ -937,7 +937,7 @@ fun MobileApp(
                         }
                     },
                     // The floating bar already reserves the bottom system inset.
-                    modifier = Modifier.musikitaClayBackground().consumeWindowInsets(PaddingValues(bottom = floatingContentInset)),
+                    modifier = Modifier.noctoneClayBackground().consumeWindowInsets(PaddingValues(bottom = floatingContentInset)),
                     containerColor = Color.Transparent,
                     topBar = {
                         if (isTopLevelRoute) {
@@ -949,13 +949,13 @@ fun MobileApp(
                                                 modifier =
                                                     Modifier
                                                         .size(32.dp)
-                                                        .musikitaClay(RoundedCornerShape(11.dp), MusikitaClayVariant.LIME, elevation = 5.dp),
+                                                        .noctoneClay(RoundedCornerShape(11.dp), NoctoneClayVariant.LIME, elevation = 5.dp),
                                                 contentAlignment = Alignment.Center,
                                             ) {
                                                 Icon(
                                                     MetrolistIcons.Filled.MusicNote,
                                                     contentDescription = null,
-                                                    tint = MusikitaClay.OnLime,
+                                                    tint = NoctoneClay.OnLime,
                                                     modifier = Modifier.size(19.dp),
                                                 )
                                             }

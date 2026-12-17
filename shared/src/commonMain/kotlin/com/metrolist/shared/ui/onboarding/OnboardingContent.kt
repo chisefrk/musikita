@@ -73,9 +73,9 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
-import com.metrolist.shared.ui.theme.musikitaClay
-import com.metrolist.shared.ui.theme.musikitaClayBackground
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.noctoneClay
+import com.metrolist.shared.ui.theme.noctoneClayBackground
 import androidx.graphics.shapes.Morph
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -205,7 +205,7 @@ private fun OnboardingPageLayout(
                     val pageWelcome = pageContent.page == OnboardingPage.WELCOME
                     val scrollState = rememberScrollState()
                     Column(
-                        Modifier.fillMaxSize().then(if (pageWelcome) Modifier.background(Color.Transparent) else Modifier.musikitaClayBackground()),
+                        Modifier.fillMaxSize().then(if (pageWelcome) Modifier.background(Color.Transparent) else Modifier.noctoneClayBackground()),
                     ) {
                         if (pageWelcome) {
                             Row(
@@ -217,7 +217,7 @@ private fun OnboardingPageLayout(
                                     modifier =
                                         Modifier
                                             .size(42.dp)
-                                            .musikitaClay(RoundedCornerShape(14.dp), MusikitaClayVariant.LIME, elevation = 6.dp),
+                                            .noctoneClay(RoundedCornerShape(14.dp), NoctoneClayVariant.LIME, elevation = 6.dp),
                                     contentAlignment = Alignment.Center,
                                 ) {
                                     welcomeContent(Modifier.size(26.dp))

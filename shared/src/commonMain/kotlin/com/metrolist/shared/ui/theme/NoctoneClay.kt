@@ -1,5 +1,5 @@
 /*
- * Musikita Project (C) 2026
+ * Noctone Project (C) 2026
  * Licensed under GPL-3.0 | See git history for contributors
  */
 
@@ -25,12 +25,12 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
 /**
- * Musikita claymorphism tokens, ported from the original Musikita design
- * (musikita-preview/src/index.css). Inflated soft-clay surfaces: light
+ * Noctone claymorphism tokens, ported from the original clay design.
+ * Inflated soft-clay surfaces: light
  * catches the top-left inner edge, shadow pools at the bottom-right inner
  * edge, over a 145 degree body gradient with a soft drop shadow.
  */
-object MusikitaClay {
+object NoctoneClay {
     val Accent = Color(0xFFA8E63A)
     val LimeLight = Color(0xFFC8F56A)
     val LimeDark = Color(0xFF8FD11F)
@@ -49,7 +49,7 @@ object MusikitaClay {
     val LargeRadius = 28.dp
 }
 
-enum class MusikitaClayVariant {
+enum class NoctoneClayVariant {
     CLAY,
     SOFT,
     INSET,
@@ -64,23 +64,23 @@ private data class ClayPaint(
 )
 
 private fun clayPaint(
-    variant: MusikitaClayVariant,
+    variant: NoctoneClayVariant,
     dark: Boolean,
 ): ClayPaint =
     when (variant) {
-        MusikitaClayVariant.LIME -> {
+        NoctoneClayVariant.LIME -> {
             ClayPaint(
-                body = listOf(MusikitaClay.LimeLight, MusikitaClay.Accent, MusikitaClay.LimeDark),
+                body = listOf(NoctoneClay.LimeLight, NoctoneClay.Accent, NoctoneClay.LimeDark),
                 highlight = Color.White.copy(alpha = 0.55f),
                 innerShadow = Color(0xFF5A820A).copy(alpha = 0.45f),
                 dropShadow = Color.Black.copy(alpha = 0.4f),
             )
         }
 
-        MusikitaClayVariant.INSET -> {
+        NoctoneClayVariant.INSET -> {
             if (dark) {
                 ClayPaint(
-                    body = listOf(MusikitaClay.InsetTop, MusikitaClay.InsetBottom),
+                    body = listOf(NoctoneClay.InsetTop, NoctoneClay.InsetBottom),
                     highlight = Color.White.copy(alpha = 0.08f),
                     innerShadow = Color.Black.copy(alpha = 0.65f),
                     dropShadow = Color.Black.copy(alpha = 0.3f),
@@ -95,10 +95,10 @@ private fun clayPaint(
             }
         }
 
-        MusikitaClayVariant.SOFT -> {
+        NoctoneClayVariant.SOFT -> {
             if (dark) {
                 ClayPaint(
-                    body = listOf(MusikitaClay.SoftTop, MusikitaClay.SoftMid, MusikitaClay.SoftBottom),
+                    body = listOf(NoctoneClay.SoftTop, NoctoneClay.SoftMid, NoctoneClay.SoftBottom),
                     highlight = Color.White.copy(alpha = 0.14f),
                     innerShadow = Color.Black.copy(alpha = 0.5f),
                     dropShadow = Color.Black.copy(alpha = 0.42f),
@@ -113,10 +113,10 @@ private fun clayPaint(
             }
         }
 
-        MusikitaClayVariant.CLAY -> {
+        NoctoneClayVariant.CLAY -> {
             if (dark) {
                 ClayPaint(
-                    body = listOf(MusikitaClay.ClayTop, MusikitaClay.ClayMid, MusikitaClay.ClayBottom),
+                    body = listOf(NoctoneClay.ClayTop, NoctoneClay.ClayMid, NoctoneClay.ClayBottom),
                     highlight = Color.White.copy(alpha = 0.17f),
                     innerShadow = Color.Black.copy(alpha = 0.55f),
                     dropShadow = Color.Black.copy(alpha = 0.5f),
@@ -133,20 +133,20 @@ private fun clayPaint(
     }
 
 /**
- * Applies the Musikita clay surface recipe: 145 degree body gradient,
+ * Applies the Noctone clay surface recipe: 145 degree body gradient,
  * top-left inset highlight, bottom-right inset shadow and a soft drop
- * shadow. [MusikitaClayVariant.INSET] swaps the inner edges so the surface
+ * shadow. [NoctoneClayVariant.INSET] swaps the inner edges so the surface
  * reads as pressed in instead of inflated.
  */
 @Composable
-fun Modifier.musikitaClay(
+fun Modifier.noctoneClay(
     shape: Shape,
-    variant: MusikitaClayVariant = MusikitaClayVariant.CLAY,
+    variant: NoctoneClayVariant = NoctoneClayVariant.CLAY,
     elevation: Dp = 8.dp,
 ): Modifier {
     val dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
     val paint = clayPaint(variant, dark)
-    val inset = variant == MusikitaClayVariant.INSET
+    val inset = variant == NoctoneClayVariant.INSET
     return this
         .shadow(
             elevation = elevation,
@@ -225,7 +225,7 @@ fun Modifier.musikitaClay(
  * hues and only borrow the depth.
  */
 @Composable
-fun Modifier.musikitaClayBackground(): Modifier {
+fun Modifier.noctoneClayBackground(): Modifier {
     val scheme = MaterialTheme.colorScheme
     return drawBehind {
         drawRect(
@@ -247,7 +247,7 @@ fun Modifier.musikitaClayBackground(): Modifier {
 
 /** Radial white knob from the original design (.clay-ball). */
 @Composable
-fun Modifier.musikitaClayBall(shape: Shape): Modifier {
+fun Modifier.noctoneClayBall(shape: Shape): Modifier {
     val dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
     val dropShadow = Color.Black.copy(alpha = if (dark) 0.55f else 0.25f)
     return this
@@ -271,24 +271,24 @@ fun Modifier.musikitaClayBall(shape: Shape): Modifier {
 }
 
 /**
- * Musikita clay palette over a generated scheme. Applied only on the
+ * Noctone clay palette over a generated scheme. Applied only on the
  * default seed path; artwork-driven Material You schemes keep their own
  * colours and only borrow the clay surface recipe.
  */
-fun ColorScheme.musikitaClay(dark: Boolean): ColorScheme =
+fun ColorScheme.noctoneClay(dark: Boolean): ColorScheme =
     if (dark) {
         copy(
-            primary = MusikitaClay.Accent,
-            onPrimary = MusikitaClay.OnLime,
+            primary = NoctoneClay.Accent,
+            onPrimary = NoctoneClay.OnLime,
             primaryContainer = Color(0xFF2E4A22),
             onPrimaryContainer = Color(0xFFDFF5B8),
             inversePrimary = Color(0xFF4A7A12),
-            secondary = MusikitaClay.LimeDark,
-            onSecondary = MusikitaClay.OnLime,
+            secondary = NoctoneClay.LimeDark,
+            onSecondary = NoctoneClay.OnLime,
             secondaryContainer = Color(0xFF2E3324),
             onSecondaryContainer = Color(0xFFE4F0C8),
-            tertiary = MusikitaClay.LimeLight,
-            onTertiary = MusikitaClay.OnLime,
+            tertiary = NoctoneClay.LimeLight,
+            onTertiary = NoctoneClay.OnLime,
             tertiaryContainer = Color(0xFF3A4426),
             onTertiaryContainer = Color(0xFFEAF7C8),
             background = Color(0xFF101010),
@@ -297,26 +297,26 @@ fun ColorScheme.musikitaClay(dark: Boolean): ColorScheme =
             onSurface = Color(0xFFF2F2ED),
             surfaceVariant = Color(0xFF2A2A2A),
             onSurfaceVariant = Color(0xFFC9C9C2),
-            surfaceTint = MusikitaClay.Accent,
+            surfaceTint = NoctoneClay.Accent,
             inverseSurface = Color(0xFFF2F2ED),
             inverseOnSurface = Color(0xFF1B1B1B),
             outline = Color(0xFF55554E),
             outlineVariant = Color(0xFF33332E),
-            surfaceBright = MusikitaClay.ClayTop,
+            surfaceBright = NoctoneClay.ClayTop,
             surfaceDim = Color(0xFF121212),
             surfaceContainerLowest = Color(0xFF0D0D0D),
-            surfaceContainerLow = MusikitaClay.ClayBottom,
-            surfaceContainer = MusikitaClay.ClayMid,
-            surfaceContainerHigh = MusikitaClay.SoftTop,
-            surfaceContainerHighest = MusikitaClay.ClayTop,
+            surfaceContainerLow = NoctoneClay.ClayBottom,
+            surfaceContainer = NoctoneClay.ClayMid,
+            surfaceContainerHigh = NoctoneClay.SoftTop,
+            surfaceContainerHighest = NoctoneClay.ClayTop,
         )
     } else {
         copy(
             primary = Color(0xFF4A7A12),
             onPrimary = Color.White,
             primaryContainer = Color(0xFFD9F2B0),
-            onPrimaryContainer = MusikitaClay.OnLime,
-            inversePrimary = MusikitaClay.Accent,
+            onPrimaryContainer = NoctoneClay.OnLime,
+            inversePrimary = NoctoneClay.Accent,
             secondary = Color(0xFF5C8A1E),
             onSecondary = Color.White,
             secondaryContainer = Color(0xFFE2EAD2),
@@ -331,7 +331,7 @@ fun ColorScheme.musikitaClay(dark: Boolean): ColorScheme =
             onSurface = Color(0xFF1D2018),
             surfaceVariant = Color(0xFFE4E4DA),
             onSurfaceVariant = Color(0xFF4A4D42),
-            surfaceTint = MusikitaClay.Accent,
+            surfaceTint = NoctoneClay.Accent,
             inverseSurface = Color(0xFF1D2018),
             inverseOnSurface = Color(0xFFF2F2ED),
             outline = Color(0xFF8A8D7E),

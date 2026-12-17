@@ -99,9 +99,9 @@ import com.metrolist.shared.ui.components.images.AsyncImage
 import com.metrolist.shared.ui.design.expressive.components.ExpressiveMiniPlayer
 import com.metrolist.shared.ui.haptics.rememberMetrolistHaptics
 import com.metrolist.shared.ui.icons.MetrolistIcons
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
 import com.metrolist.shared.ui.theme.getGradientColors
-import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.theme.rememberArtworkSeedColor
 import com.metrolist.shared.ui.utils.artworkBlur
 import com.metrolist.shared.ui.utils.supportsNativeBlur
@@ -258,7 +258,7 @@ fun MiniPlayer(
         Box(modifier = Modifier.fillMaxSize()) {
             if (!useBlur && !useGradient && !useSolidBlack) {
                 Box(
-                    modifier = Modifier.fillMaxSize().musikitaClay(RoundedCornerShape(cornerRadius), MusikitaClayVariant.CLAY, elevation = 8.dp),
+                    modifier = Modifier.fillMaxSize().noctoneClay(RoundedCornerShape(cornerRadius), NoctoneClayVariant.CLAY, elevation = 8.dp),
                 )
             }
             if (useBlur) {

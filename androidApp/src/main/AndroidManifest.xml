@@ -61,7 +61,7 @@
     <uses-permission
         android:name="android.permission.REQUEST_INSTALL_PACKAGES"
         tools:ignore="RequestInstallPackagesPolicy" />
-    <!-- Lets updates install without a prompt once Musikita is its own installer (Android 12+). -->
+    <!-- Lets updates install without a prompt once Noctone is its own installer (Android 12+). -->
     <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
 
     <queries>

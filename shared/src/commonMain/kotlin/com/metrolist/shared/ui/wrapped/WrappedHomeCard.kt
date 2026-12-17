@@ -40,9 +40,9 @@ import com.metrolist.shared.settings.Settings
 import com.metrolist.shared.ui.components.rememberArtworkShapeRotation
 import com.metrolist.shared.ui.icons.MetrolistIcons
 import com.metrolist.shared.ui.playback.LocalPlaybackController
-import com.metrolist.shared.ui.theme.MusikitaClay
-import com.metrolist.shared.ui.theme.MusikitaClayVariant
-import com.metrolist.shared.ui.theme.musikitaClay
+import com.metrolist.shared.ui.theme.NoctoneClay
+import com.metrolist.shared.ui.theme.NoctoneClayVariant
+import com.metrolist.shared.ui.theme.noctoneClay
 import com.metrolist.shared.ui.utils.toPolygonShape
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
@@ -96,9 +96,9 @@ private fun WrappedHomeCardContent(
     year: String,
     onClick: () -> Unit,
 ) {
-    val content = MusikitaClay.OnLime
-    val badge = MusikitaClay.OnLime
-    val onBadge = MusikitaClay.LimeLight
+    val content = NoctoneClay.OnLime
+    val badge = NoctoneClay.OnLime
+    val onBadge = NoctoneClay.LimeLight
     val playback = LocalPlaybackController.current
     val isPlaying by remember(playback) { playback.state.map { it.isPlaying }.distinctUntilChanged() }
         .collectAsState(playback.state.value.isPlaying)
@@ -110,7 +110,7 @@ private fun WrappedHomeCardContent(
             Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 16.dp, vertical = 8.dp)
-                .musikitaClay(RoundedCornerShape(28.dp), MusikitaClayVariant.LIME, elevation = 8.dp),
+                .noctoneClay(RoundedCornerShape(28.dp), NoctoneClayVariant.LIME, elevation = 8.dp),
         shape = RoundedCornerShape(28.dp),
         color = Color.Transparent,
         contentColor = content,
