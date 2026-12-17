@@ -320,9 +320,20 @@ def main():
                 if c:
                     tap(c, label)
             time.sleep(3)
-            root = dump()
-            state = switch_state_near(root, ["material you", "warna dari artwork"])
-            after = state[0] if state else None
+            # Reopen Appearance from the top so the recorded switch row is
+            # on screen again before reading its state.
+            back()
+            back()
+            after = None
+            if open_settings_appearance():
+                for _ in range(3):
+                    root = dump()
+                    state = switch_state_near(root, ["material you", "warna dari artwork"])
+                    if state:
+                        after = state[0]
+                        break
+                    sh("adb", "shell", "input", "swipe", "540", "700", "540", "1800", "300")
+                    time.sleep(2)
             log(f"PASS choice retained after icon toggle both ways: {recorded is not None and after == recorded} (after={after})")
             shot("io-07-after-icon-toggle-back.png")
     else:

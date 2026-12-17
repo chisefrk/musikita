@@ -260,25 +260,34 @@ def onboarding_step(root):
     return label
 
 
+def at_home(lab):
+    """Bottom nav visible and not inside a settings subpage."""
+    if "beranda" not in lab or "koleksi" not in lab:
+        return False
+    return "ikon aplikasi" not in lab and "warna tema" not in lab and "pengaturan" not in lab
+
+
 def ensure_home():
-    """Relaunch if needed and finish onboarding until the bottom nav shows."""
-    for _ in range(16):
+    """Back out of subpages, relaunch if needed, finish onboarding."""
+    for _ in range(20):
         root = dump()
         lab = labels_of(root)
-        if "beranda" in lab and "koleksi" in lab:
+        if at_home(lab):
             return True
-        if root is None or ("mulai penyiapan" not in lab and "langkah" not in lab and "step" not in lab):
-            sh("adb", "shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-            time.sleep(12)
-            root = dump()
-            lab = labels_of(root)
-            if "beranda" in lab and "koleksi" in lab:
-                return True
-        if onboarding_step(root) is None:
-            time.sleep(5)
+        if "langkah" in lab or "mulai penyiapan" in lab:
+            if onboarding_step(root) is None:
+                time.sleep(5)
+            continue
+        in_app = root is not None and any(
+            el.attrib.get("package") == PKG for el in root.iter("node")
+        )
+        if in_app or "tampilan" in lab or "pengaturan" in lab:
+            back()
+            continue
+        sh("adb", "shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+        time.sleep(12)
     root = dump()
-    lab = labels_of(root)
-    return "beranda" in lab and "koleksi" in lab
+    return at_home(labels_of(root))
 
 
 def main():
@@ -333,6 +342,7 @@ def main():
                     sh("adb", "shell", "input", "swipe", "540", "1800", "540", "700", "300")
                     time.sleep(2)
                     shot(f"{step:02d}-appearance-scrolled.png")
+                    step += 1
                 else:
                     print("appearance entry not found on settings screen")
         else:
@@ -376,16 +386,28 @@ def main():
             card = first_card(root) if root is not None else None
         if card:
             tap(card, "home-card")
-            time.sleep(10)
+            time.sleep(8)
+            # Album/playlist page: start playback via its play control or
+            # the first song row, then capture player + mini-player.
+            root = dump()
+            c, label = find(root, ["putar semua", "play all", "putar", "play"], clickable_only=False)
+            if c is None and root is not None:
+                c = first_card(root)
+                label = "song-row"
+            if c:
+                tap(c, label)
+                time.sleep(12)
             shot(f"{step:02d}-player-attempt.png")
             step += 1
             played = True
             root = dump()
             lab = labels_of(root)
-            if "jeda" in lab or "pause" in lab or "putar" in lab:
-                # Mini-player bar sits above the bottom nav; tap to expand.
-                tap((540, 2050), "mini-player")
+            if "jeda" in lab or "pause" in lab or "putar" in lab or "berikutnya" in lab:
                 shot(f"{step:02d}-player-expanded.png")
+                step += 1
+                back()
+                time.sleep(3)
+                shot(f"{step:02d}-mini-player.png")
                 step += 1
             sh("adb", "shell", "input", "swipe", "540", "0", "540", "1200", "300")
             time.sleep(2)
