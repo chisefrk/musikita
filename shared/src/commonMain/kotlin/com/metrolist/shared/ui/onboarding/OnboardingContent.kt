@@ -239,6 +239,7 @@ private fun OnboardingPageLayout(
                         }
                         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
                             val viewportHeight = maxHeight
+                            val viewportWidth = maxWidth
                             Column(
                                 Modifier
                                     .fillMaxWidth()
@@ -251,7 +252,7 @@ private fun OnboardingPageLayout(
                                 if (pageWelcome) {
                                     // Key visual: the Miyu mark large and centred,
                                     // filling the middle of the welcome screen.
-                                    val keySize = minOf(maxWidth * 0.66f, viewportHeight * 0.36f, 300.dp)
+                                    val keySize = minOf(viewportWidth * 0.66f, viewportHeight * 0.36f, 300.dp)
                                     Box(
                                         modifier =
                                             Modifier
