@@ -127,6 +127,12 @@ def main():
         if "beranda" in labels and "koleksi" in labels:
             print("home reached (bottom nav visible)")
             break
+        if "isn't responding" in labels or "isnt responding" in labels:
+            c, label = find(root, ["wait", "tunggu"], clickable_only=False)
+            if c:
+                tap(c, "anr-wait")
+                time.sleep(10)
+                continue
         c, label = find(root, PERMISSION)
         if c is None:
             c, label = find(root, ADVANCE)
