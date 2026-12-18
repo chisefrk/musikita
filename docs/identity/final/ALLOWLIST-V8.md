@@ -77,3 +77,30 @@ Sisa penyebutan desktop yang terklasifikasi sah (bukan user-facing):
 
 Perubahan addendum ini hanya menyentuh desktop/iOS-share dan dokumen; APK
 Android v8 (8.0.0/159, d839b84) tidak berubah.
+
+## Addendum G — cleanup flake.nix + AUR (catatan non-penghalang Miyu, 2026-12-18)
+
+Dikerjakan di branch terpisah setelah PR #1 merge, sesuai urutan aman catatan
+Miyu:
+
+- `flake.nix`: description menjadi "Noctone desktop release packages", paket
+  `metrolist` menjadi `noctone`, dan program `bin/metrolist` menjadi
+  `bin/noctone` (recipe `packaging/nix/package.nix` dan `darwin.nix` sudah
+  menghasilkan `bin/noctone`; path lama tidak akan pernah ada).
+- `packaging/aur/noctone-bin/PKGBUILD`: ikon kini terpasang sebagai
+  `noctone.png` (sebelumnya `metrolist.png` padahal `Icon=noctone`), dan
+  maintainer menjadi chisefrk dengan atribusi paket upstream nyxiereal.
+- `packaging/aur/noctone-bin/.SRCINFO`: diregenerasi mengikuti PKGBUILD
+  (pkgbase/pkgname `noctone-bin`, url repo fork, provides/conflicts noctone).
+
+Klasifikasi tersisa di permukaan packaging:
+
+- `packaging/release.json` masih menunjuk aset rilis stabil upstream
+  (MetrolistGroup/Metrolist v14.1.0). File ini hasil generate
+  `scripts/generate_distribution.py` dari sebuah rilis stabil; fork belum
+  memotong rilis desktop sendiri, jadi pointer ini dipertahankan apa adanya
+  dan wajib diregenerasi dari rilis fork sebelum distribusi desktop pertama.
+  Sha256 di PKGBUILD/.SRCINFO juga masih milik aset upstream dan harus
+  diperbarui pada regenerasi yang sama.
+
+APK Android v8 tidak tersentuh addendum ini.
