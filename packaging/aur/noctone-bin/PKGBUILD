@@ -1,4 +1,5 @@
-# Maintainer: nyxiereal <98595166+nyxiereal@users.noreply.github.com>
+# Maintainer: chisefrk <chisefrk@users.noreply.github.com>
+# Fork packaging based on the upstream Metrolist AUR package by nyxiereal.
 pkgname=noctone-bin
 pkgver=14.0.0
 pkgrel=1
@@ -33,6 +34,6 @@ package() {
   cp -a bin lib "$pkgdir/opt/noctone/"
   chmod -R u+rwX,go+rX,go-w "$pkgdir/opt/noctone"
   ln -s /opt/noctone/bin/Noctone "$pkgdir/usr/bin/noctone"
-  install -Dm644 Noctone.png "$pkgdir/usr/share/icons/hicolor/512x512/apps/metrolist.png"
+  install -Dm644 Noctone.png "$pkgdir/usr/share/icons/hicolor/512x512/apps/noctone.png"
   install -Dm644 Noctone.desktop "$pkgdir/usr/share/applications/Noctone.desktop"
 }
