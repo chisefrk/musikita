@@ -95,3 +95,10 @@ HANDOFF.md
 .opencode
 .mcp.json
 /*.flatpak
+
+# Noctone local build/gate artifacts (archived outside repo)
+/*.apk
+/apk-out*/
+/gate-*/
+/gate-*.png
+/gate-*.json
